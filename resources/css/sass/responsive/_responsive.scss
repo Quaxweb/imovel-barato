@@ -1,0 +1,2331 @@
+/************************* WIDESCREEN **************************/
+
+// @media only screen and (min-width: 1500px) and (max-width: 1660px) {
+// }
+
+
+
+/************************* NOTEBOOK **************************/
+
+ @media only screen and (min-width: 1025px) and (max-width: 1499px) {
+
+   header .links a{
+      font-size: 1.3em;
+   }
+
+   .btn{
+      min-width: auto;
+   }
+ }
+
+
+
+
+
+/*
+  ________________________________________
+/|                                        |\
+||    ______________                      ||
+||                                        ||
+||    ______________                      ||
+||    ______________                      ||
+||    ______________                      ||
+||    ______________                      ||
+||                                        ||
+||                                        ||
+||________________________________________||
+\|________________________________________|/
+*/
+
+/*********************** TABLET LANDSCAPE ***********************/
+
+@media only screen and (min-width: 577px) and (max-width: 1024px){
+
+   $header-height: 75px;
+   .marginTopHead{ margin-top: $header-height; }
+
+   body{ font-size: 53%; }
+
+   .wrap{
+      padding: 0 30px;
+
+      &.wide{ padding: 0 30px; }
+   }
+
+   section{ padding: 60px 0; }
+
+
+   // TITLES
+   h1, h2{
+      font-size: 3.2em;
+      margin-bottom: 20px;
+
+      &.big{ font-size: 4.2em; }
+      // &.small{ font-size: 22px; }
+   }
+
+   h3{ font-size: 2.2em; }
+   // h4{ font-size: 16px; }
+
+
+   .fs-20{ font-size: 1.9em !important; }
+
+   // MENU
+   // .menu .menu-item{ font-size: 2.7vh; }
+
+
+   header{
+      height: $header-height;
+
+      .logo{ max-width: 175px; }
+
+      .links{
+         justify-content: center;
+
+         a{ font-size: 1.6em; }
+
+         & > a{ display: none; }
+      }
+
+      &.is-compact .logo{
+         max-width: 175px;
+      }
+
+      .menu-user{ left: -120px !important; }
+   }
+
+
+   .box-entrar{
+      top: 70px;
+      right: 40px;
+   }
+
+   .btn{
+      font-size: 1.6em;
+      min-width: auto;
+      padding-left: 15px;
+      padding-right: 15px;
+      max-height: none;
+   }
+
+
+   // BANNER
+   .section-banners{
+      .cycle-slideshow .li{ min-height: 615px; }
+
+      .cycle-next, .cycle-prev{
+         height: 80px;
+         width: 80px;
+      }
+
+      .txt-banner{
+         top: 160px;
+         left: 35px;
+      }
+   }
+
+   .banner-sub{
+      height: 370px;
+      background-size: cover;
+      padding-top: 150px;
+
+      .txt{ width: 340px; }
+   }
+
+
+
+
+   // VARIOUS ELEMENTS
+
+   .line-top{
+      left: 25px;
+      width: 100%;
+   }
+
+   .group-btns button{
+      padding: 7px 9px;
+      min-width: auto;
+   }
+
+   .box-special{
+      padding: 8px 0 5px 13px;
+   }
+
+   .banner-promo{ background-size: 1160px; }
+
+   .section-keywords a{
+      display: block;
+      line-height: 1.4;
+   }
+
+
+   
+   // HOME
+
+   :root {
+      --swiper-scrollbar-bottom: -75px;
+      --swiper-scrollbar-sides-offset: 14%;
+   }
+
+   .section-imoveis{
+
+      .card-imovel.card-imovel--vertical .box-img-imovel{ height: auto; }
+      .card-imovel.card-imovel--horizontal .box-img-imovel{ height: auto; }
+
+      .swiper.slide-imoveis .btn-all{ bottom: -90px; }
+      .swiper.slide-imoveis .outer-prev{ right: 190px; }
+      .swiper.slide-imoveis .outer-next{ right: 138px; }
+
+      --swiper-navigation-top-offset: calc(100% + 60px);
+
+      .card-construtora figure{
+         height: 205px;
+
+         img{ max-width: 130px; width: 100%; height: auto; }
+      }
+
+
+      // SIDEBAR
+
+      &.page-imoveis .wrap{ padding: 0 25px; }
+
+      .label{ font-size: 0.9rem; }
+
+      aside{
+         top: 125px;
+         width: calc(100% / 3 + 10px);
+      }
+   }
+
+
+   
+
+
+   // EMPRESA
+
+   .page-empresa{
+
+      &.intro .img1{
+         left: -400px;
+      }
+
+      &.mvv .bg-red{
+         top: -60px;
+         left: -50px;
+      }
+   }
+
+
+   // BUSQUE NO MAPA
+
+   .section-imoveis.page-busque-mapa{
+      .container-map-list{
+         gap: 20px;
+
+         .list-imoveis{
+            flex: 0 0 58%;
+            width: 58%;
+         }
+      }
+   }
+
+
+   // CONSTRUTORAS
+   
+   .page-construtoras .logo-construtora{
+      max-width: 190px;
+      width: 100%;
+      height: auto;
+   }
+
+
+   // CONTATO
+
+   .page-contato .img1{
+      max-width: 600px;
+   }
+
+
+   // CADASTRO
+
+   .page-cadastro .img1{
+      max-width: 600px;
+   }
+
+
+   // ANUNCIE
+
+   .page-anuncie .card-plan .card-head{
+      padding-left: 25px;
+      padding-right: 25px;
+   }
+
+
+   // BLOG
+
+   .section-blog.post h1{
+      font-size: 2.8em;
+   }
+
+   .section-blog.post .share-post a{
+      font-size: 1.7em;
+      margin-right: 20px;
+   }
+
+
+   // IMOVEL
+
+   .section-imovel .breadcrumb a{ font-size: .74em; }
+
+   .section-imovel{
+
+      &.gallery{
+         height: 376px;
+
+         .swiper-slide .box-img{ height: auto; }
+      }
+
+      .swiper.slide-gallery .outer-next{ right: 348px; }
+      .swiper.slide-gallery .outer-prev{ right: 400px; }
+
+      &.details{
+         background-image: linear-gradient(to bottom, #f1f2f0 441px, #FFF 0);
+      }
+   }
+
+   .modal-fullscreen{
+      width: 100%;
+      padding: 2vw 25px;
+
+      .tabs-modal{ min-width: auto; }
+
+      .bt-close-modal{
+         top: 12px;
+         right: 20px;
+      }
+   }
+
+
+   // DASHBOARD
+
+   .anuncio-card__image{
+      padding: 20px 20px 0 !important;
+      gap: 20px;
+   }
+
+   button .icon, .button .icon{
+      height: 21px;
+   }
+
+
+   footer{
+      .logo{ max-width: 75%; }
+   }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*
+  __________________________
+/|                          |\
+||                          ||
+||      ______________      ||
+||                          ||
+||      ______________      ||
+||      ______________      ||
+||      ______________      ||
+||                          ||
+||                          ||
+||                          ||
+||                          ||
+||                          ||
+||                          ||
+||                          ||
+||                          ||
+||__________________________||
+\|__________________________|/
+*/
+
+/*********************** TABLET PORTRAIT **********************/
+
+@media only screen and (min-width: 577px) and (max-width: 768px){
+
+   $header-height: 75px;
+   .marginTopHead{ margin-top: $header-height; }
+
+
+   body{ font-size: 50%; }
+
+   section{ padding: 50px 0; }
+
+
+
+   // TITLES
+   h1, h2{
+      font-size: 2.8em;
+
+      // &.small{ font-size: 20px; }
+   }
+
+
+   input, .input, textarea{
+      font-size: 12px;
+      padding-top: 10px;
+      padding-bottom: 8px;
+   }
+
+
+   header{
+      .logo{
+         max-width: 150px;
+      }
+
+      .menu-user{ left: -130px !important; }
+   }
+
+
+   .btn{
+      font-size: 1.4em;
+      padding-left: 13px;
+      padding-right: 13px;
+   }
+
+   .section-banners{
+      .cycle-slideshow .li{ min-height: 500px; }
+      .txt-banner{ top: 135px; }
+   }
+
+      
+   .banner-sub{
+      .txt{ width: 270px; }
+   }
+   
+
+
+
+
+   // VARIOUS ELEMENTS
+
+   .banner-promo{ background-size: 1100px; }
+
+   .group-btns button{ padding: 5px 7px; }
+
+   .spacing { gap: 5px; }
+
+
+
+   // HOME
+
+   :root {
+      // --swiper-scrollbar-bottom: -75px;
+      --swiper-scrollbar-sides-offset: 18%;
+   }
+
+   .section-search .bg{
+      right: -34px;
+      width: 110%;
+   }
+
+   .section-search .box-checkboxs input[type=checkbox]+label:before{
+      margin-right: 8px;
+   }
+
+   .section-search .carac-imovel .box-checkboxs input[type=checkbox]+label{
+      padding: 6px 0;
+   }
+
+
+
+   .section-imoveis{
+
+      .card-construtora figure{
+         height: 165px;
+
+         img{ max-width: 130px; width: 100%; height: auto; }
+      }
+
+
+      // SIDEBAR
+
+      .box-filters .form-filters{ padding: 20px; }
+
+      .label{ font-size: 0.8rem; }
+
+      aside{ width: calc(41% - 30px); }
+
+      .list-imoveis{ padding-left: 20px !important; }
+   }
+
+
+
+   // IMOVEL
+
+   .section-imovel{
+
+      &.gallery{
+         height: 315px;
+
+         .swiper-slide .box-img{ height: auto; }
+      }
+
+      .swiper.slide-gallery .outer-next{ right: 238px; }
+      .swiper.slide-gallery .outer-prev{ right: 290px; }
+
+      &.details{
+         background-image: linear-gradient(to bottom, #f1f2f0 441px, #FFF 0);
+      }
+
+      .nav{ font-size: 1.4em; }
+
+      .box-form-interesse .box-form-contato .line-hor{ left: -25px; }
+
+      .construtora-card-footer{
+         .column{ text-align: center !important; }
+      }
+
+      .section-table .fs-16{ font-size: 1.4em !important; }
+   }
+
+   .modal-fullscreen{
+      .tabs-modal{
+         .tab{ line-height: 1.2; }
+      }
+   }
+
+
+
+   // EMPRESA
+
+   .page-empresa{
+
+      &.intro .img-sofa{ max-width: 85%; }
+
+      &.intro .img1{
+         left: -469px;
+         max-width: 1770px;
+      }
+
+      &.mvv .bg-red{ left: -35px; }
+   }
+
+
+   // CONSTRUTORAS
+   
+   .page-construtoras{
+      .logo-construtora{
+         max-width: 85%;
+         max-height: 60px;
+         width: 100%;
+         height: auto;
+      }
+   }
+   
+
+   // CONTATO
+
+   .page-contato .img1{
+      max-width: 450px;
+   }
+
+
+   // BUSQUE NO MAPA
+
+   .section-imoveis.page-busque-mapa{
+      .container-map-list{
+         gap: 5px;
+
+         .list-imoveis{
+            flex: 0 0 43%;
+            width: 43%;
+            max-height: calc(100vh - 260px);
+         }
+
+         .map-imoveis{
+            height: calc(100vh - 270px);
+         }
+      }
+   }
+
+
+
+
+
+   footer{
+      padding-top: 30px;
+
+      .redes-sociais{
+         a{ height: auto; }
+      }
+   }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*
+  __________________
+/|__________________|\
+||                  ||
+||                  ||
+||                  ||
+||    __________    ||
+||    __________    ||
+||    __________    ||
+||    __________    ||
+||                  ||
+||                  ||
+||                  ||
+||                  ||
+||                  ||
+||                  ||
+||                  ||
+||__________________||
+\|__________________|/
+*/
+
+/************************* SMARTPHONE **************************/
+
+@media only screen and (max-width: 576px) {
+
+   html{ scroll-behavior: initial; }
+
+   ::-webkit-scrollbar{ height: 5px; }
+
+   $header-height: 65px;
+   .marginTopHead{ margin-top: $header-height; }
+
+   // BODY
+   body{
+      font-size: 50%;
+      line-height: 1.5;
+      // font-size: 15px;
+   }
+
+
+   // DISABLE ANIMATION
+   // .waypoint{ opacity: 1; }
+
+   p{ font-size: 2.0em; }
+   .fs-10{ font-size: 1.4em !important; }
+   .fs-12{ font-size: 1.5em !important; }
+   .fs-14{ font-size: 1.6em !important; }
+   .fs-15{ font-size: 1.7em !important; }
+   .fs-16{ font-size: 2.0em !important; }
+   .fs-18{ font-size: 2.1em !important; }
+   .fs-20{ font-size: 2.4em !important; }
+   .fs-24{ font-size: 3.0em !important; }
+
+   .fs-16-mobile{ font-size: 1.6em !important; }
+   .fs-20-mobile{ font-size: 2.0em !important; }
+
+   section{ padding: 50px 0; }
+   hr{ margin: 20px 0; }
+
+
+
+   input, .input, textarea, .textarea{
+      font-size: 16px;
+      padding: 12px 15px 9px;
+   }
+
+   .select select{
+      font-size: 16px;
+   }
+
+   .control.has-icons-left .icon.is-left{
+      top: 3px;
+   }
+
+
+   // CONTAINER
+   .wrap{
+      padding: 0 25px;
+      
+      &.wide{ padding: 0 25px; }
+   }
+
+   
+
+
+   // HEADER
+   header{
+      position: absolute;
+      height: $header-height;
+      z-index: 1;
+
+      .logo{
+         max-width: 180px;
+         margin: 0 auto;
+      }
+
+      &.is-compact .logo{ max-width: 180px; }
+   }
+   
+  
+   // TITLES
+   h1, h2{
+      font-size: 3.1em;
+      margin-bottom: 20px;
+   }
+   
+   h3{ font-size: 2.2em; }
+   // h4{ font-size: 15px; letter-spacing: 9px; }
+
+
+
+
+   // MENU FIXED
+   .menu-fixed{
+      .bt-close-menu{ right: 30px; }
+
+      .container-menu{ 
+         height: 100dvh;
+
+         &.is-active{ width: 95vw; }
+
+         .menu-item{
+            font-size: 1.8em;
+            margin-bottom: 23px;
+         }
+
+         .submenu-parent .submenu-mobile .menu-item{ margin-bottom: 18px; }
+
+         .badge-plano{ font-size: .8em !important; }
+      }
+   } 
+
+
+
+   // BUTTON
+   .btn{
+      font-size: 14px;
+      margin: 20px auto;
+      max-height: none;
+      min-width: auto;
+      padding: 12px 18px 11px;
+      box-sizing: border-box;
+
+      &.is-small{ font-size: 12px; }
+
+      &.is-small-mobile{
+         font-size: 12px;
+         padding: 10px 20px 9px;
+      }
+
+      &:hover{
+         color: initial !important;
+         span{ transform: translateY(0); }
+
+         &:before{ transform: translateY(0); }
+      }
+   }
+
+   a,
+   button,
+   .button,
+   .btn{
+      -webkit-tap-highlight-color: transparent;
+   }
+
+   button, .button{
+      padding-left: 15px;
+      padding-right: 15px;
+   }
+
+   button[type='button']:hover, .button[type='button']:hover{
+      background: none;
+      color: $primary-color;
+
+      &:focus{
+         box-shadow: none;
+      }
+   }
+
+   .group-btns button{ font-size: 2.1em; }
+
+
+   body.swal2-toast-shown .swal2-container{
+      width: 100% !important;
+   }
+
+   .swal2-popup.swal2-toast{
+      background-color: #ffe7eb !important;
+   }
+
+   .swal2-toast button:where(.swal2-close){
+      color: $primary-color !important;
+   }
+
+   .swal2-title{
+      font-size: 1.2em !important;
+   }
+
+
+   .fancybox__slide{
+      padding: 20px 20px 10px !important;
+   }
+   
+   .fancybox__content{
+      padding: 25px;
+   }
+
+
+   .field:not(:last-child){
+      margin-bottom: 6px;
+   }
+
+
+   // BANNERS
+   .section-banners{
+      min-height: 530px;
+
+      .txt-banner{
+         top: 110px;
+         left: 0;
+         padding: 0 30px;
+         width: 100%;
+      }
+
+      h3{
+         width: 100%;
+         font-size: 2.2em;
+      }
+
+      .cycle-slideshow .li{
+         min-height: 530px;
+         padding-bottom: 0;
+      }    
+   }
+
+   .banner-sub{
+      height: auto;
+      background-size: cover;
+      padding-top: 120px;
+      padding-bottom: calc(600 / 767 * 105%);
+
+      .txt{
+         text-align: center;
+         margin: 0 auto;
+         max-width: 80%;
+         font-size: 2.9em;
+      }
+   }
+
+   
+
+   .box-entrar{
+      right: 20px;
+      width: calc(100% - 40px);
+
+      .forgot-link{ font-size: 1.7em; }
+   }
+
+   .password-field__toggle{
+      right: 16px;
+
+      i{ font-size: 1.7em; }
+   }
+
+   .box-entrar-close i{ font-size: 2.6em; }
+
+
+   .box-special{ padding-left: 15px; }
+
+
+   .line-top{
+      left: 25px;
+      // top: -5px;
+      width: calc(100% - 25px);
+      height: 2px;
+   }
+
+   .line-hor{
+      width: 150%;
+      height: 2px;
+   }
+   
+
+
+   // MODAL FALE CONOSCO
+
+   .modal-fale-conosco__slide{
+      padding: 0 22px;
+   }
+
+   .modal-fale-conosco__content{
+      padding: 12px;
+   }
+   
+
+
+
+
+
+
+
+
+   // HOME *************************************
+
+   .section-search{
+      margin-top: 0;
+      transition: max-height .35s ease, box-shadow .35s ease, transform .35s ease;
+
+
+      .btn{
+         transform: none;
+         max-height: none;
+      }
+
+      &.is-simple-search{
+         .btn{
+            padding-top: 13px;
+            font-size: 16px;
+         }
+
+         .bt-open-down{
+            display: none;
+            align-items: center;
+            justify-content: center;
+         }
+
+
+         .bg{
+            top: 12px;
+            right: -30px;
+            width: calc(100% + 60px);
+         }
+
+         h3{
+            font-size: 2.8em;
+            font-weight: 600;
+         }
+
+
+         &.collapse{
+            position: fixed !important;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1100;
+            overflow: hidden;
+            height: 84px;
+            box-shadow: 0 10px 25px rgba(0,0,0, .3);
+            @include transition;
+
+            .title-search{
+               margin-bottom: 13px !important;
+            }
+
+            .bt-open-down{
+               display: inline-flex;
+               @include transition;
+            }
+
+            .columns.is-vcentered > .column:nth-child(n + 3){
+               opacity: 0;
+               transition: all 0.3s linear;
+            }
+
+            &.is-open{
+               height: 280px;
+
+               .bt-open-down{ transform: rotate(180deg); }
+
+               .columns.is-vcentered > .column:nth-child(n + 3){ opacity: 1; }
+            }
+         }
+
+         .icon.icon-search.is-active{ top: 3px; }
+      }
+
+
+      
+
+      
+
+      
+
+      .icon-right.bt-close.is-active{
+         top: 11px;
+         right: 6px;
+      }
+
+      .icon-right .arrow-down, .icon-right .arrow-down-diferenciais{
+         font-size: 3em;
+         margin-top: -1px;
+      }
+
+
+      .box-checkboxs input[type=checkbox]+label{
+         font-size: 13px;
+         padding: 8px 0;
+      }
+
+      .box-select{
+         transform: scale(0.9);
+         width: 100vw !important;
+         max-width: 100%;
+         top: 0 !important;
+         // font-size: 1.9em;
+
+         &.box-diferenciais {
+            font-size: 1.8em;
+            top: 50px !important;
+            height: 252px;
+         }
+      }
+
+
+      &.is-location-open{ z-index: 1000; }
+
+      &.is-type-open{ z-index: 1000; }
+
+      
+
+      .box-type{
+         position: fixed;
+         inset: 0;
+         height: 100dvh;
+         border-radius: 0;
+         padding: 15px 20px 24px;
+         box-shadow: none;
+         font-size: 1.5em;
+
+         &.is-active{
+            z-index: 1002;
+         }
+
+         .box-type-mobile-head{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid rgba(0,0,0,.1);
+         }
+
+         .box-type-mobile-title{
+            font-size: 1.5em;
+            font-weight: 700;
+         }
+
+         .bt-close-type-mobile{
+            position: relative;
+            top: auto;
+            right: auto;
+            flex: 0 0 auto;
+            padding: 0;
+            border: 0;
+            background: none;
+            cursor: pointer;
+            z-index: 2;
+         }
+
+         .box-select-into{
+            height: calc(100dvh - 139px);
+            padding: 0;
+            overflow-y: auto;
+            font-size: 1.3em;
+         }
+
+         .box-type-mobile-footer{
+            display: block;
+            @include fixed($b: 0, $l: 20px);
+            width: calc(100% - 40px);
+         }
+      }
+
+      .count-cat{
+         font-size: 1.5em;
+         top: 13px;
+         right: 52px;
+      }
+
+
+
+
+      .box-location{
+         position: fixed;
+         inset: 0;
+         height: 100dvh;
+         border-radius: 0;
+         padding: 15px 20px 24px;
+         box-shadow: none;
+         visibility: hidden;
+
+         &.is-active{
+            z-index: 1000;
+            visibility: visible;
+         }
+
+         .box-location-mobile-head{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid rgba(0,0,0,.1);
+         }
+
+         .box-location-mobile-title{
+            font-size: 1.5em;
+            font-weight: 700;
+         }
+
+         .box-location-mobile-search{
+            margin-bottom: 12px;
+
+            .icon{ top: 4px; }
+         }
+
+         // .input-location-mobile{
+         //    width: 100%;
+         //    padding-right: 42px;
+         // }
+
+         .bt-close-mobile{
+            position: relative;
+            top: auto;
+            right: auto;
+            flex: 0 0 auto;
+            padding: 0;
+            border: 0;
+            background: none;
+            cursor: pointer;
+            z-index: 2;
+         }
+
+         .box-select-into{
+            height: calc(100dvh - 135px);
+            padding: 0;
+            font-size: 1.3em;
+
+            .my-location{
+               font-size: 1.2em;
+            }
+         }
+      }
+
+      .box-select ul li{
+         padding: 10px 0;
+         margin-bottom: 0;
+      }
+
+      &.box-filters .box-select{
+         top: 0;
+      }
+
+      &.box-filters .box-location .box-location-mobile-search .icon {
+         top: 9px;
+         right: 5px;
+      }
+
+   }
+
+
+
+
+
+
+
+   // LINKS QUICK
+
+   .quick-links .links{ flex-direction: column; }
+   .quick-links.is-search-offset{ margin-top: 300px !important; }
+
+   
+
+
+
+   // IMOVEIS
+
+   :root {
+      --swiper-scrollbar-bottom: -37px;
+      --swiper-scrollbar-sides-offset: 0%;
+   }
+
+   .section-imoveis{
+      .card-imovel.card-imovel--vertical .box-img-imovel{ height: auto; }
+      .card-imovel .tags{
+         font-size: 1.1em;
+         gap: 8px;
+         white-space: nowrap;
+         flex-wrap: wrap;
+      }
+      .card-imovel .tags .tag{
+         padding: 0 12px;
+         height: 22px;
+         letter-spacing: 0.5px;
+         box-shadow: none;
+      }
+      
+      // .card-imovel.card-imovel--horizontal .box-img-imovel{ height: auto; }
+
+      .card-imovel.card-imovel--vertical .title-card{
+         font-size: 1.8em;
+         min-height: auto;
+      }
+
+      .card-imovel .btn{
+         padding: 9px 10px 8px;
+         font-size: 14px;
+         width: calc(50% - 6px);
+      }
+
+      .card-price{ font-size: 2.4em !important; }
+
+      .card-imovel.card-imovel--vertical .bt-favorite{
+         font-size: 1.3em;
+      }
+
+      .swiper.slide-imoveis{
+         .btn-all{
+            left: 50%;
+            transform: translateX(-50%);
+            padding: 10px 15px 8px;
+         }
+
+         .swiper-horizontal>.swiper-scrollbar, .swiper-scrollbar.swiper-scrollbar-horizontal{
+            left: var(--swiper-scrollbar-sides-offset, 1%)
+         }
+
+         .outer-prev{ left: 0; }
+         .outer-next{ right: 0; }
+      }
+
+
+      
+
+      .box-filters .form-filters .control.has-icons-left .icon.is-left{
+         top: 13px;
+         left: 7px;
+
+         i{ font-size: 1.6em; }
+      }
+
+
+      .list-imoveis{
+         padding-left: 36px !important;
+         padding-right: 36px !important;
+
+         &.offset-top{
+            margin-top: 111px;
+         }
+
+         .list-imoveis-results{
+            .card-container{
+               .card-imovel{
+                  display: block;
+                  margin-bottom: 40px;
+               }
+            }
+         }
+
+         .ordenacao{
+            font-size: 14px;
+         }
+      }
+
+      
+
+
+      // SIDEBAR
+      
+      .box-filters{
+         .group-btns button{
+            padding: 9px 18px !important;
+         }
+      }
+
+      aside.box-filters{
+         position: relative;
+         top: 0;
+         width: 100%;
+         max-height: 161px;
+         transition: none;
+         box-shadow: 0 3px 8px rgba(0,0,0, .35);
+
+         &.is-fixed{
+            position: fixed;
+            top: 0;
+            height: 90px;
+            z-index: 10;
+         }
+
+         .form-filters{
+            padding: 23px 23px 21px !important;
+         }
+
+
+         .list-types{
+            .tag{ font-size: 1.5em; }
+
+            &.is-active{ margin-bottom: 20px; }
+         }
+
+         .control-location{
+            width: calc(71.4% - 5px);
+            display: inline-block;
+            margin-right: 5px;
+
+            input{
+               font-size: 14.5px;
+               height: 45px;
+            }
+         }
+
+         .btn-open-filters{
+            position: relative;
+            overflow: visible;
+            width: 28%;
+            height: 42px;
+            padding-left: 12px;
+            padding-right: 12px;
+            transform: translateY(-2px);
+
+            .btn-open-filters__count{
+               @include absolute($t: -10px, $l: calc(50% + 39px));
+               display: inline-flex;
+               align-items: center;
+               justify-content: center;
+               min-width: 20px;
+               height: 20px;
+               padding: 0 5px;
+               border-radius: 99px;
+               font-size: 11px;
+               line-height: 1;
+               font-weight: 700;
+               box-shadow: 0 2px 8px rgba(#000, .3);
+            }
+         }
+
+         .filters-modal-mobile{
+            background-color: $l-gray;
+            // display: none;
+            position: fixed;
+            opacity: 0;
+            inset: 0;
+            z-index: 35;
+            // padding-bottom: 108px;
+            -webkit-overflow-scrolling: touch;
+            transform: scale(0.9);
+            visibility: hidden;
+            @include transition(.5s);
+
+            &.is-active{
+               // display: block;
+               z-index: 1000;
+               opacity: 1;
+               visibility: visible;
+               transform: scale(1);
+            }
+
+            &__head{
+               display: flex;
+               align-items: center;
+               justify-content: space-between;
+               // margin-bottom: 18px;
+
+               padding: 15px 20px 12px;
+
+               border-bottom: 1px solid rgba(110, 100, 94, .12);
+            }
+
+            .bt-close-filters-mobile{
+               display: inline-flex;
+               align-items: center;
+               justify-content: center;
+               width: 23px;
+               padding: 0;
+               background: transparent;
+               font-size: 2.1em;
+               cursor: pointer;
+            }
+
+            .filters-modal-mobile__content{
+               height: calc(100dvh - 136px);
+               overflow-y: auto;
+               overflow-x: hidden;
+               padding: 16px 20px 24px;
+            }
+
+            .filters-modal-mobile__foot{
+               padding: 19px 20px calc(16px + env(safe-area-inset-bottom));
+               box-shadow: 0 -6px 24px rgba(24, 31, 23, .08);
+
+               #btn-search-filters{
+                  margin-top: 0;
+               }
+            }
+         }
+      }
+
+      body.filters-mobile-open{
+         overflow: hidden;
+      }
+
+   } 
+
+
+
+
+
+   // BANNER PROMO
+
+   .banner-promo{
+      margin: 0 auto;
+      background-size: contain;
+      max-width: 330px;
+   }
+
+   .banner-promo.is-busca-regiao{
+      background-image: url("../img/bg-busca-regiao-mobile.webp");
+      min-height: calc((100vw - 60px) * 650 / 743);
+   }
+
+   .banner-promo.is-financiamento{
+      background-image: url("../img/bg-financiamento-mobile.webp");
+      min-height: calc((100vw - 60px) * 500 / 637);
+
+      .line-hor{
+         @include absolute($b: -10px, $r: -25px);
+      }
+   }
+
+   .banner-promo.is-junte-se{
+      background-image: url("../img/bg-junte-se-mobile.webp");
+      min-height: calc((100vw - 60px) * 500 / 636);
+
+      .wrap{ min-height: 417px; }
+
+      .line-hor{
+         @include absolute($b: -130px, $r: -39px);
+      }
+   }
+
+
+   // HOME - CONSTRUTORAS
+
+   .section-imoveis .card-construtora{
+      figure{
+         height: 157px;
+
+         img{
+            max-width: 65%;
+            width: 100%;
+            height: auto;
+            margin: 0 auto;
+         }
+      }
+
+      h3{ font-size: 1.8em !important; }
+      address{ font-size: 0.8em; }
+   }
+
+
+
+   .section-newsletter .box-form input{
+      font-size: 15px;
+   }
+
+   .section-keywords{
+      a{
+         font-size: 15px;
+      }
+   }
+
+
+   
+
+
+
+
+
+
+
+
+   // SUB PAGINAS **************************
+
+
+   // EMPRESA
+
+   .page-empresa{
+
+      &.mvv{
+         .bg-red{
+            top: -40px;
+            left: -28px;
+            width: 116%;
+            height: calc(100% + 730px);
+         }
+
+         .img2{ max-width: 116%; }
+      }
+
+      &.vantagens .bg{
+         top: -30px;
+         left: -28px;
+         width: 115%;
+         height: calc(100% + 65px);
+      }
+
+      .img3-mobile{
+         margin-left: -25px;
+         max-width: 107%;
+      }
+   }
+
+
+
+   // CONSTRUTORAS
+
+   .page-construtoras .logo-construtora{
+      max-width: 180px;
+      max-height: 100px;
+      width: 100%;
+      height: auto;
+   }
+
+
+   // FINANCIAMENTO
+
+   .page-financiamento {
+      .header-form .header-pagination{
+         padding: 9px 15px;
+      }
+
+      .box-form .leg{
+         font-size: 2.0em;
+         margin-bottom: 10px;
+         color: #777;
+      }
+
+      .box-form input{
+         font-size: 2.2em;
+      }
+
+      .toggle-label{
+         font-size: 1.9em;
+         top: 9px;
+      }
+   }
+
+
+   // ANUNCIE
+
+   .page-anuncie{
+
+      .card-plan{
+         .card-body{
+            padding-top: 35px;
+            padding-bottom: 20px;
+            border-radius: var(--radius-lg);
+         }
+
+         h3{ font-size: 2.8em; }
+
+         li{ font-size: 1.8em; }
+
+         .fs-14{ font-size: 1.8em !important; }
+
+         &.card-plan--featured{
+            margin-top: 0;
+
+            .card-body{ padding-top: 55px; }
+
+            li{ font-size: 2em; }
+
+            .card-plan__tag{ font-size: 1.4em; }
+         }
+      }
+
+      .box-bene{
+         top: 25px;
+         width: 100%;
+         height: calc(100% - 20px);
+      }
+   }
+
+   .page-contato.anuncie .img1{ left: -50px; }
+
+
+
+
+
+
+   // BUSQUE NO MAPA
+
+   .section-imoveis.page-busque-mapa{
+
+      .section-search{
+         
+         .control-location .input-location{
+            font-size: 14.5px;
+            height: 45px;
+         }
+
+         .input-location{
+            background: #fff !important;
+            border: 1px solid $l-gray !important;
+            border-radius: var(--radius-sm) !important;
+         }
+
+         .input-location-mobile{
+            padding: 14px 16px 12px;
+         }
+
+         .control.has-icons-left .icon.is-left{
+            top: 1px !important;
+            left: -3px;
+
+            i{ font-size: .8em; }
+         }
+
+         .icon-right.bt-close.is-active{
+            top: 12px !important;
+            right: 8px;
+         }
+
+         .column.form-location{
+            padding-right: 3px !important;
+            width: 69.9% !important;
+         }
+
+         .column.has-text-right{
+            padding-left: 3px !important;
+            width: 30.1% !important;
+         }
+      }
+
+      .btn-open-filters{
+         // Mesmo visual do is-primary do sidebar
+         background: $primary-color !important;
+         color: #fff !important;
+         border-color: $primary-color !important;
+         height: 43px;
+         width: 100%;
+         min-width: initial;
+         font-size: 14px !important;
+         padding-left: 11px;
+         padding-right: 11px;
+         transform: none;
+         overflow: visible;
+
+         .btn-open-filters__count{
+            @include absolute($t: -10px, $l: calc(50% + 39px));
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-width: 20px;
+            height: 20px;
+            padding: 0 5px;
+            border-radius: 99px;
+            font-size: 11px;
+            line-height: 1;
+            font-weight: 700;
+            box-shadow: 0 2px 8px rgba(#000, .3);
+         }
+      }
+
+      #price-range{ font-size: 1.7em !important; }
+
+      #title-page{ font-size: 1.9em !important; }
+
+      .cluster-filter-header{
+         display: grid !important;
+         grid-template-columns: minmax(0, 1fr) auto;
+         align-items: center;
+         column-gap: 14px;
+         width: 100%;
+         padding-left: 12px;
+         padding-right: 12px;
+      }
+
+      .cluster-filter-title{
+         font-size: 1.9em !important;
+         white-space: normal !important;
+         line-height: 1.15;
+         min-width: 0;
+      }
+
+      .cluster-filter-clear{
+         justify-self: end;
+         margin: 0 !important;
+      }
+
+      #modal-filters{
+         position: fixed;
+         inset: 0;
+         width: 100%;
+         height: 100dvh;
+         background-color: $l-gray;
+
+         // form e modal-card ocupam toda a altura
+         .modal-card,
+         .form-filters{
+            height: 100%;
+         }
+
+         .filters-modal-mobile__head{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 15px 20px 12px;
+            border-bottom: 1px solid rgba(110, 100, 94, .12);
+         }
+
+         .bt-close-filters-mobile{
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 23px;
+            padding: 0;
+            background: transparent;
+            font-size: 2.1em;
+            cursor: pointer;
+         }
+
+         // O __content scroll entre head (~49px) e foot (~87px) = 136px
+         .filters-modal-mobile__content{
+            height: calc(100dvh - 136px);
+            overflow-y: auto;
+            overflow-x: hidden;
+            padding: 22px 20px 24px;
+         }
+
+         .filters-modal-mobile__foot{
+            padding: 19px 20px calc(16px + env(safe-area-inset-bottom));
+            box-shadow: 0 -6px 24px rgba(24, 31, 23, .08);
+
+            .btn{ margin-top: 0; }
+
+            .columns{ margin: 0; }
+         }
+      }
+
+      .container-map-list{
+         
+         .list-imoveis{
+            padding-left: 25px !important;
+            padding-right: 25px !important;
+            width: 100%;
+            max-height: initial;
+            display: none;
+         }
+
+         .map-imoveis{
+            position: fixed !important;
+            inset: 0;
+            top: 199px;
+            height: calc(100dvh - 199px);
+            z-index: 1;
+
+            // height: calc(100vh - 200px);
+            border-radius: 0;
+         }
+
+         &.show-list{
+            .list-imoveis{ display: block; }
+            .map-imoveis{ display: none; }
+         }
+      }
+
+      .btn-toggle-map-list{
+         position: fixed;
+         bottom: 22px;
+         left: 50%;
+         transform: translateX(-50%);
+         z-index: 500;
+         background: $primary-color;
+         color: #fff;
+         border: none;
+         border-radius: 99px;
+         padding: 13px 28px 12px;
+         font-size: 1.6em;
+         font-weight: 700;
+         font-family: $primary-font;
+         box-shadow: 0 6px 20px rgba(0,0,0, .35);
+         cursor: pointer;
+         white-space: nowrap;
+         @include transition(.2s);
+
+         i{ font-size: 1em; }
+
+         &:active{ transform: translateX(-50%) scale(.96); }
+      }
+
+      // No mobile, imagem do InfoWindow vertical ocupa toda a largura
+      .gmaps-info-window.vertical .image{
+         max-width: none;
+         width: 100%; max-height: 180px; object-fit: cover;
+      }
+   }
+
+
+   
+   .box-share-float .box-share-into{
+      padding: 16px 16px;
+      box-shadow: 0 8px 20px rgba(0,0,0, .35);
+   }
+
+   
+
+   // IMOVEL
+
+   .section-imovel{
+
+      .breadcrumb .bc-ellipsis a{ text-decoration: underline; }
+      .breadcrumb a{ font-size: .8em; }
+
+      h1{ font-size: 2.3em; }
+
+      .construct{ font-size: 1.8em !important; }
+
+      .price{ font-weight: 700; }
+
+      .box-carac{
+         flex-wrap: wrap;
+         row-gap: 10px;
+
+         .columns{
+            width: 35%;
+
+            .leg{ font-size: 0.9em;}
+         }
+      }
+
+      &.details{
+         background-image: linear-gradient(to bottom, #f1f2f0 500px, #FFF 0);
+
+         &.otimo-preco{
+            background-image: linear-gradient(to bottom, #f1f2f0 580px, #FFF 0);
+         }
+
+         .tags .tag{
+            font-size: 1.25em;
+            padding: 5px 11px 4px;
+            margin-right: 6px;
+         }
+
+         .box-share-float{
+            left: initial;
+            right: 4px;
+            top: 40px;
+            width: calc(100vw - 50px);
+         }
+
+         .btn-expand-descricao{ font-size: 1.5em; }
+
+         .box-descricao{ line-height: 1.6; }
+
+         .carac-items{
+            columns: 2;
+            column-gap: 15px;
+            font-size: 1.75em !important;
+            line-height: 1.4;
+
+            img{ max-width: 14px; }
+         }
+
+         .links-fotos-mapa .links .item img{
+            max-width: 18px;
+            max-height: 17px;
+            margin-right: 8px;
+         }
+      }
+
+      &.gallery{
+         height: auto;
+
+         .swiper-slide .box-img{ height: auto; }
+      }
+
+
+      --swiper-scrollbar-sides-offset: 17%;
+
+      .swiper.slide-gallery{
+         .swiper-horizontal>.swiper-scrollbar, 
+         .swiper-scrollbar.swiper-scrollbar-horizontal{
+            left: 60px;
+         }
+
+         .outer-next{ right: 0; }
+         .outer-prev{ right: initial; left: 0; }
+      }
+
+
+      .section-andamento-obras{
+         .circle{ left: 11px; }
+
+         .circle.c2{ left: calc(50% + 5px) }
+         .circle.c3{ left: calc(100% - 22px) }
+      }
+
+      
+
+
+      .section-plantas .plantas-slide{
+         .box-img img{
+            max-width: 67%;
+            max-height: 350px;
+         }
+
+         .swiper-button-prev{ left: 15px; }
+         .swiper-button-next{ right: 15px; }
+      }
+
+      .section-proximidades .box-special{
+         img{ width: 16px; }
+
+         .cat{
+            width: 45%;
+            font-size: 1.1em;
+         }
+      }
+
+      .section-financiamento .leg{
+         margin-bottom: 6px;
+      }
+
+      
+
+
+      .box-form-interesse{
+         @include fixed($b: 0, $l: 0, $r: 0, $t: auto, $z: 350);
+         width: 100%;
+         max-width: none;
+         max-height: 100dvh;
+         overflow: hidden;
+         margin: 0;
+         background-color: #fff;
+         // border-radius: 18px 18px 0 0;
+         box-shadow: 0 -10px 28px rgba(#000, 0.16);
+         transform: translateY(100%);
+         @include transition(.4s);
+
+         &.is-mobile-open{
+            transform: translateY(0);
+            box-shadow: 0 -22px 40px rgba(#000, 0.5);
+         }
+
+         &.is-mobile-collapsed{
+            transform: translateY(100%);
+         }
+
+         .box-form-interesse-topbar{
+            height: 54px;
+            display: flex;
+            align-items: flex-end;
+            justify-content: space-between;
+            background: linear-gradient(to bottom, #f1f2f0, #e7e6e0);
+            border-bottom: 1px solid rgba(#000, 0.06);
+         }
+
+         .box-form-interesse-mobile-close{
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            height: 36px;
+            padding: 0 10px;
+            border: 0;
+            border-radius: 6px;
+            background: transparent;
+            color: $primary-color;
+            font-size: 1.5em;
+            font-weight: 600;
+            cursor: pointer;
+         }
+
+         .box-form-interesse-content{
+            max-height: calc(100dvh - 54px);
+            overflow-y: auto;
+            -webkit-overflow-scrolling: touch;
+         }
+
+         .box-form-contato,
+         .box-construtora-card{
+            max-width: none;
+         }
+
+         .box-form-contato{
+            padding-bottom: 18px !important;
+            border-radius: 0;
+         }
+
+         .box-construtora-card{
+            margin-top: 0;
+            padding-bottom: calc(18px + env(safe-area-inset-bottom));
+         }
+      }
+
+
+      .barra-cta-mobile{
+         @include fixed($b: 0, $l: 0, $r: 0, $t: auto, $z: 200);
+         display: flex;
+         height: 67px;
+         gap: 10px;
+         padding: 0 10px;
+         padding-bottom: env(safe-area-inset-bottom);
+         align-items: center;
+         box-shadow: 0 -4px 20px rgba(#000, 0.15);
+
+         .btn-whatsapp-barra,
+         .btn-contatar-barra{
+            flex: 1;
+            height: 46px;
+            gap: 7px;
+            font-weight: 700;
+            font-size: 1.9em;
+         }
+
+         .btn-whatsapp-barra{
+            background-color: #28a745;
+            color: #fff;
+         }
+      }
+
+
+      .box-construtora-card .construtora-plano-badge{
+         font-size: 1.5em;
+      }
+
+      .box-construtora-card .construtora-card-logo .logo{
+         max-width: 42%;
+         max-height: 40px;
+      }
+
+
+      .section-table table .tb-imovel{
+         margin-right: 0;
+         width: 90px;
+      }
+
+      .table-similares-regiao.section-table table td img{
+         width: 90px;
+      }
+
+      .table-similares-regiao table thead tr th:first-child{
+         height: 131px;
+      }
+
+      .table-mesmo-endereco-mobile{
+
+         table{
+            display: flex;
+            flex-flow: column;
+            position: relative;
+            padding-left: 120px;
+
+            thead{
+               width: 120px;
+               display: flex;
+               flex-flow: column;
+
+               tr{
+                  @include absolute($t: 0, $l: 0, $z: 10);
+                  display: flex;
+                  flex-flow: column;
+                  height: 100%;
+                  border-right: 1px solid #EEE;
+                  background-color: #f5f5f5;
+
+                  th{
+                     width: 120px;
+                     height: 52px;
+                     border-color: #EEE;
+                     display: flex;
+                     align-items: center;
+                     padding-bottom: 0.5em;
+
+                     &:first-child{
+                        height: 156px;
+                     }
+                  }
+               }
+            }
+
+            tbody{
+               display: flex;
+               flex-flow: row;
+
+               tr{
+                  display: flex;
+                  flex-flow: column;
+                  width: calc(100% - 120px);
+                  flex-shrink: 0;
+                  text-align: center;
+
+                  &:last-child{
+                     td{
+                        border-bottom-width: 1px;
+                     }
+                  }
+               }
+            }
+         }
+
+         --swiper-navigation-top-offset: 50px;
+
+         .outer-next, .outer-prev{
+            @include size(30px);
+
+            &:after{ font-size: .8em; }
+         }
+
+         .outer-prev{ left: 24px; }
+         .outer-next{ left: 65px; }
+
+
+         // Garante que o Swiper controle o comportamento de scroll no mobile
+         .swiper-wrapper{
+            display: flex !important;
+            flex-flow: row !important;
+            width: 100%;
+         }
+
+         .swiper-slide{
+            flex-shrink: 0;
+            width: 100%;
+         }
+      }
+
+      .map-similares-regiao{
+         .gmaps-info-window{
+            width: 300px !important;
+
+            .image{ max-width: 75px; }
+         }
+      }
+
+   }
+   
+
+   // Scroll-lock quando o modal mobile de interesse está aberto
+   // position: fixed é necessário para iOS Safari (overflow:hidden sozinho não funciona)
+   body.is-modal-mobile-open{
+      position: fixed;
+      left: 0;
+      right: 0;
+      overflow: hidden;
+   }
+
+
+   // MODAL IMOVEL
+
+   .modal-fullscreen{
+      width: 100% !important;
+      padding: 20px !important;
+
+      .address-imovel{ font-size: .9em; }
+
+      .tabs-modal .tab{
+         font-size: 2.0em;
+         padding: 12px 0 9px 16px;
+      }
+
+      .gallery-map-column .fs-16{ font-size: 1.6em !important; }
+
+      .modal-content{
+         height: calc(100dvh - 232px);
+
+         .map-container .map-galeria-imovel{
+            position: fixed !important;
+            inset: 0;
+            top: 203px;
+            height: calc(100dvh - 203px);
+         }
+      }
+
+      .bt-close-modal{
+         top: 11px;
+         right: 12px;
+      }
+
+      .box-share-float{
+         left: initial;
+         right: 12px;
+         top: -9px;
+         width: calc(100vw - 40px);
+      }
+
+
+      &.proximidades .tabs-modal {
+         .tab{
+            padding-left: 8px;
+            font-size: 1.7em;
+         }
+
+         img{
+            max-width: 17px;
+            max-height: 15px;
+         }
+      }
+   }
+
+
+   .fancybox__caption{
+      font-size: 2em !important;
+      // text-align: center;
+   }
+
+
+
+
+
+
+
+   // BLOG / POST
+
+   .section-blog{
+      .blog-item h3{
+         font-size: 2.6em;
+         min-height: auto;
+      }
+
+      .box-categoria{ font-size: 1.2em; }
+      
+      .blog-item{
+         .resumo{ min-height: auto; }
+         .data{ font-size: 1.6em; }
+      }
+
+      &.post{
+         h1{ font-size: 2.8em; }
+         .resumo{ font-size: 2.1em; }
+         .conteudo p{
+            font-size: 2.1em;
+            color: $root-color;
+            line-height: 1.6;
+         }
+         .conteudo h3{ font-size: 2.6em; }
+         .share-post a i{ font-size: 2em; }
+      }
+   }
+
+
+   // CAADASTRO
+
+   .page-cadastro .img1{
+      position: relative;
+      max-width: 100%;
+      left: 0;
+      bottom: 0;
+   }
+
+
+   // CONTATO
+
+   .page-contato .img1{
+      position: relative;
+      max-width: 100%;
+      bottom: 0;
+      left: 0;
+   }
+
+
+   // DASHBOARD
+
+   .dashboard-page-header p{ font-size: 1.75em !important; }
+
+   .page-dashboard-corretor-construtoras{
+      .corretor-construtoras-header__actions{
+         text-align: left !important;
+      }
+
+      .corretor-construtoras-list__column{
+         width: 100%;
+      }
+   }
+
+   .dashboard-card{
+      .card-head h3{ font-size: 1.8em !important; }
+      .card-body label, .card-body .label{ font-size: 1.7em !important; }
+      .mapa-container{ height: 270px; }
+      .subtitle{ font-size: 1.6em !important; }
+   }
+
+   .box-checkboxs-dashboard .box-checkboxs{
+      .title{ font-size: 1.7em !important; }
+
+      input[type=checkbox]+label{ font-size: 1.1em !important; }
+   }
+
+   .box-radios-dashboard input[type=radio]+label span{ font-size: 1.0em !important; }
+
+
+
+
+   // FOOTER
+
+   footer{
+      text-align: center;
+      padding-top: 45px;
+
+      .logo{ max-width: 56%; }
+      
+      .h3{ font-size: 1.9em; }
+
+      p.fs-16{ font-size: 1.7em !important; }
+
+      nav{
+         a{
+            font-size: 1.9em;
+            margin-bottom: 13px;
+         }
+      }
+
+      .redes-sociais{
+         justify-content: center;
+
+         a{
+            margin: 0 7px;
+            i{ font-size: 2.3em; }
+         }
+      }
+
+      .direitos{ font-size: 1.6em; }
+
+      .line-hor{
+         width: 100%;
+         left: 17px;
+      }
+   }
+
+}
+
+// Scroll-lock para modal fullscreen (galeria, mapa, proximidades)
+// Funciona em qualquer viewport — position:fixed é necessário para iOS Safari
+body.is-modal-fullscreen-open{
+   position: fixed;
+   left: 0;
+   right: 0;
+   overflow: hidden;
+}

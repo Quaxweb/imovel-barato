@@ -1,0 +1,1 @@
+<?=getImg('publicidade/pub1.webp', 'publicidade', '', null, null, 'publicidade/pub1-mobile.webp'); ?>

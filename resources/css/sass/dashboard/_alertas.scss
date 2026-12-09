@@ -1,0 +1,99 @@
+// Alertas page styles
+
+.page-dashboard-alertas {
+
+    .dashboard-alertas-grid {
+        margin-top: -6px;
+    }
+
+    .alerta-card {
+        height: 100%;
+        border: 1px solid $l-gray;
+        border-radius: 10px;
+        background: #fff;
+        display: flex;
+        flex-direction: column;
+        transition: all 0.2s linear;
+
+        &:hover {
+            border-color: $primary-color;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+        }
+
+        &.is-inativo {
+            opacity: 0.8;
+
+            .alerta-card__status {
+                background: rgba($d-gray, 0.18);
+                color: $d-gray;
+            }
+        }
+    }
+
+    .alerta-card__head {
+        padding: 18px 20px 0;
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 8px;
+
+        h4 {
+            margin: 0;
+            font-size: 1.8em;
+            line-height: 1.4;
+            color: $primary-color;
+            font-weight: 600;
+        }
+    }
+
+    .alerta-card__status {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-width: 68px;
+        height: 26px;
+        padding: 0 10px;
+        border-radius: 14px;
+        background: rgba($primary-color, 0.1);
+        color: $primary-color;
+        font-size: 1.1em;
+        font-weight: 700;
+        line-height: 1;
+        flex-shrink: 0;
+    }
+
+    .alerta-card__body {
+        padding: 16px 20px 16px;
+        flex: 1;
+
+        p {
+            font-size: 1.25em;
+            color: $secondary-color;
+            line-height: 1.6;
+            margin-bottom: 10px;
+        }
+
+        p:last-child {
+            margin-bottom: 0;
+            color: $d-gray;
+        }
+
+        i {
+            width: 14px;
+            text-align: center;
+            color: $primary-color;
+            margin-right: 7px;
+            transform: translateY(-1px);
+        }
+    }
+
+    .alerta-card__footer {
+        border-top: 1px solid $l-gray;
+        padding: 16px 20px;
+
+        .btn {
+            margin: 0;
+            max-height: unset;
+        }
+    }
+}

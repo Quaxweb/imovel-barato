@@ -1,0 +1,54 @@
+name: Deploy production
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7.0.1
+
+      - name: Deploy over explicit FTPS
+        uses: SamKirkland/FTP-Deploy-Action@v4.4.0
+        with:
+          server: ${{ secrets.FTP_HOST_DIRETO_NA_PLANTA }}
+          username: ${{ secrets.FTP_USER_DIRETO_NA_PLANTA }}
+          password: ${{ secrets.FTP_PASS_DIRETO_NA_PLANTA }}
+          port: 21
+          protocol: ftps
+          security: strict
+          server-dir: ./
+          exclude: |
+            **/.git*
+            **/.git*/**
+            **/node_modules/**
+            **/.github/**
+            resources/**
+            sitemap.xml
+            **/.htaccess
+            **/uploads/**
+            **/temp_file/**
+            **/_src/**
+            **/app/config.php
+            **/app/Cache/maps-local-nearby/**
+            **/app/Cache/maps-local-nearby.php
+            **/app/cache/maps-local-nearby/**
+            **/app/cache/maps-local-nearby.php
+            **/app/Logs/**
+            **/app/logs-debug.txt
+            **/*.sql
+            **/update-db.txt
+            **/.ftp-deploy-sync-state.json

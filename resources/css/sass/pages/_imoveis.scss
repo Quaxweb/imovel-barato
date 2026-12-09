@@ -1,0 +1,550 @@
+
+.section-imoveis{
+
+    aside{
+        position: fixed;
+        top: 145px;
+        width: calc(min(100%, 1280px) / 3 - 12px);
+        overflow-y: auto;
+        overflow-x: hidden;
+        max-height: calc(100vh - 145px);
+        scrollbar-width: none;
+        transition: all .5s ease;
+        scroll-behavior: smooth;
+
+        &.is-fixed {
+            top: 120px;
+            max-height: calc(100vh - 120px);
+        }
+
+        &.is-bottom {
+            position: absolute;
+            bottom: 50px;
+            top: auto;
+            max-height: calc(100vh - 120px);
+        }
+
+        &.is-loading {
+            pointer-events: none;
+            opacity: 0.6;
+        }
+    }
+
+        
+
+    .box-filters{
+
+        .form-filters{
+            padding: 30px 30px;
+            border-radius: var(--radius-md);
+
+            .field{
+                margin-top: 27px;
+
+                .label{ color: #6e645e; }
+            }
+
+            .input{ padding: 9px 12px 7px; }
+
+            .select select{ padding: 10px 20px 6px 12px; }
+
+            .input-loc{
+                border: none;
+                border-left: 2px solid $primary-color;
+                border-bottom: 2px solid $primary-color;
+                background: none;
+                border-radius: 0 0 0 5px;
+                padding: 8px 0 8px 2.3em;
+            }
+
+            .control{ font-size: inherit; }
+
+            .control.has-icons-left .icon.is-left{
+                top: 5px;
+                left: 8px;
+
+                i{ font-size: 1.5em; }
+            }
+        }
+
+        &.section-search .box-select{
+            top: 50px;
+            left: 0;
+            width: 355px;
+        }
+
+        // &.section-search .category .icon-right{ top: 13px; }
+        &.section-search .diff .icon-right{ top: 12px; }
+
+        &.section-search .box-select.box-type{ width: 355px; }
+
+
+
+
+
+        .list-types {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            transition: all 0.3s ease;
+
+            &.is-active { margin-bottom: 25px; }
+
+            .tag {
+                display: inline-flex;
+                align-items: center;
+                gap: 7px;
+                padding: 6px 12px 5px;
+                background: #fff;
+                border-radius: 20px;
+                font-size: 1.2em;
+
+                .bt-remove {
+                    cursor: pointer;
+                    color: var(--primary-color);
+                    transition: color 0.3s ease;
+
+                    &:hover { color: var(--secondary-color); }
+
+                    i {
+                        font-size: 1.2em;
+                        transform: translateY(1px);
+                    }
+                }
+            }
+        }
+
+        .box-checkboxs .item {
+            .differential-label {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                width: 100%;
+
+                &__text {
+                    flex: 1 1 auto;
+                }
+
+                &__info {
+                    position: relative;
+                    flex: 0 0 auto;
+                    display: inline-flex;
+                    align-items: center;
+                    color: var(--primary-color);
+                    cursor: help;
+
+                    svg {
+                        display: block;
+                    }
+                }
+
+                &__tooltip {
+                    @include absolute($t: calc(100% + 14px), $r: -7px, $z: 15);
+                    width: 250px;
+                    padding: 11px 14px 10px;
+                    // background: rgba(30, 30, 30, 0.96);
+                    background: #403b37;
+                    border-radius: var(--radius-md);
+                    color: #fff;
+                    font-size: 0.9em;
+                    line-height: 1.45;
+                    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.22);
+                    opacity: 0;
+                    visibility: hidden;
+                    transform: translateY(6px);
+                    transition: all 0.2s ease;
+                    pointer-events: none;
+
+                    &::before {
+                        content: '';
+                        position: absolute;
+                        top: -6px;
+                        right: 12px;
+                        width: 12px;
+                        height: 12px;
+                        background: #403b37;
+                        // background: rgba(30, 30, 30, 0.96);
+                        transform: rotate(45deg);
+                    }
+                }
+            }
+
+            .differential-label__info:hover .differential-label__tooltip,
+            .differential-label__info:focus-within .differential-label__tooltip {
+                opacity: 1;
+                visibility: visible;
+                transform: translateY(0);
+            }
+        }
+    }
+
+
+    .list-imoveis {
+        min-height: 100vh;
+
+        .imoveis-list-banner-cliente {
+            width: 100%;
+            clear: both;
+
+            .banner-cliente-item {
+                overflow: hidden;
+                border-radius: var(--radius-md);
+
+                picture,
+                img {
+                    display: block;
+                    width: 100%;
+                    height: auto;
+                }
+            }
+        }
+
+        h1{
+            font-size: 2.5em;
+            letter-spacing: -0.05em;
+        }
+
+        .bt-open-alerta-imoveis {
+            min-width: 280px;
+        }
+    }
+
+
+    .modal-alerta-imoveis {
+        position: fixed;
+        inset: 0;
+        z-index: 10020;
+        @include flex(center, center);
+        padding: 20px;
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+        transition: all 0.25s ease;
+
+        &.is-active {
+            opacity: 1;
+            visibility: visible;
+            pointer-events: all;
+        }
+
+        &__overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(#000, $opacity-overlay);
+            opacity: 0;
+            transition: all 0.25s ease;
+        }
+
+        &.is-active .modal-alerta-imoveis__overlay {
+            opacity: 1;
+        }
+
+        &__dialog {
+            position: relative;
+            width: 100%;
+            max-width: 700px;
+            box-shadow: 0 35px 50px rgba(#000, 0.28);
+            overflow: hidden;
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.3s var(--ease-animation);
+        }
+
+        &.is-active .modal-alerta-imoveis__dialog {
+            opacity: 1;
+            transform: translateY(0px);
+        }
+
+        &__close {
+            @include absolute($t: 18px, $r: 18px);
+            @include size(30px);
+            @include flex(center, center);
+            background: none;
+            color: $gray-color;
+            padding: initial;
+            transition: all 0.2s;
+
+            &:hover {
+                color: $primary-color;
+            }
+
+            i {
+                font-size: 2em;
+            }
+        }
+
+        &__content {
+            padding: 30px 36px 34px;
+
+            i{
+                @include size(50px);
+                @include flex(center, center);
+                border-radius: 50%;
+                font-size: 2em;
+            }
+        }
+
+        &__rows {
+            border-top: 1px solid $gray-color;
+            border-bottom: 1px solid $gray-color;
+        }
+
+        &__row {
+            padding: 14px 0;
+            border-bottom: 1px solid $l-gray;
+
+            .label {
+                font-size: 1.3em;
+                color: var(--primary-color);
+            }
+
+            &:last-child {
+                border-bottom: none;
+            }
+        }
+
+        &__value {
+            margin: 0;
+            line-height: 1.55;
+            font-weight: 500;
+        }
+
+        h3{
+            font-size: 2.2em;
+            line-height: 1.1;
+        }
+
+        .is-invalid {
+            color: #b14646;
+            font-weight: 600;
+        }
+
+        .bt-criar-alerta-imoveis[disabled] {
+            opacity: 0.5;
+            pointer-events: none;
+        }
+    }
+
+
+
+
+    &.page-busque-mapa{
+
+        .section-search{
+
+            .control.has-icons-left .icon.is-left{ top: -5px; }
+            .icon-right.bt-close{ right: 0; }
+            .icon-right.bt-close.is-active{ top: 6px; }
+
+            .input-location{
+                border: none;
+                border-left: 2px solid $primary-color;
+                border-bottom: 2px solid $primary-color;
+                background: none;
+                border-radius: 0 0 0 var(--radius-md);
+                padding: 8px 0 6px 2.3em;
+            }
+
+            .box-select{
+                left: 0;
+                width: 100% !important;
+            }
+        }
+
+        .container-map-list{
+            display: flex;
+            gap: 40px;
+
+            .map-imoveis{
+                flex: 1;
+                height: calc(100vh - 230px);
+                background: #eee;
+                border-radius: var(--radius-md);
+                overflow: hidden;
+                // position: sticky;
+                // top: 150px;
+            }
+
+            .list-imoveis{
+                flex: 0 0 850px;
+                width: 850px;
+                padding-right: 30px;
+                overflow-y: auto;
+                max-height: calc(100vh - 211px);
+                min-height: initial;
+
+                &.is-loading {
+                    opacity: 0.6;
+                    pointer-events: none;
+                }
+            }
+        }
+
+        .btn-open-filters{
+            min-width: 115px;
+            font-size: 1.3em;
+            transform: none;
+        }
+
+
+        /* ---- Cluster markers no mapa ---- */
+        // Variáveis de tamanho dos clusters (facilita ajustes futuros)
+        $cluster-small: 28px;
+        $cluster-medium: 36px;
+        $cluster-large: 48px;
+        $cluster-fs-small: 14px;
+        $cluster-fs-medium: 14px;
+        $cluster-fs-large: 13px;
+
+        .cluster-bubble{
+            width: $cluster-small;
+            height: $cluster-small;
+            border-radius: 50%;
+            background: $primary-color;
+            border: 2px solid #fff;
+            color: #fff;
+            font-family: Montserrat, Arial, sans-serif;
+            font-size: $cluster-fs-small;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 1px 4px rgba(0,0,0,.4);
+            line-height: 1;
+            cursor: pointer;
+
+            &--md{
+                width: $cluster-medium;
+                height: $cluster-medium;
+                font-size: $cluster-fs-medium;
+            }
+            &--lg{
+                width: $cluster-large;
+                height: $cluster-large;
+                font-size: $cluster-fs-large;
+            }
+        }
+
+        .cluster-pill{
+            background: #fff;
+            color: $primary-color;
+            font-family: Montserrat, Arial, sans-serif;
+            font-size: 12px;
+            font-weight: 700;
+            padding: 8px 14px;
+            border-radius: 18px;
+            box-shadow: 0 1px 5px rgba(0,0,0,.3);
+            white-space: nowrap;
+            line-height: 1.35;
+            text-align: center;
+            cursor: default;
+
+            span{
+                display: block;
+            }
+            .cluster-pill__count{
+                font-size: 14px;
+            }
+            .cluster-pill__label{
+                font-size: 11px;
+                font-weight: 600;
+                opacity: .85;
+            }
+        }
+
+        .cluster-filter-header{
+            display: flex;
+            align-items: center;
+            flex-wrap: nowrap;
+            gap: 16px 0;
+            padding: 12px 16px;
+            margin-bottom: 12px;
+        }
+
+        .cluster-filter-title{
+            color: $primary-color;
+            font-size: 20px;
+            letter-spacing: -0.03em;
+            white-space: nowrap;
+        }
+
+        .cluster-filter-clear{
+            margin: 0 0 0 20px;
+            flex-shrink: 0;
+        }
+
+        @at-root .cluster-filter-header{
+            display: flex;
+            align-items: center;
+            flex-wrap: nowrap;
+        }
+
+        @at-root .cluster-filter-title{
+            color: $primary-color !important;
+            font-size: 20px !important;
+            letter-spacing: -0.03em;
+            white-space: nowrap;
+        }
+
+        @at-root .cluster-filter-clear{
+            margin: 0 0 0 20px !important;
+            flex-shrink: 0;
+        }
+
+
+        // Modal Filters
+        #modal-filters {
+            display: none;
+            @include absolute($t: 65px, $l: -230px, $z: 9999);
+            width: 707px;
+            // height: calc(100vh - 211px);
+            height: 665px;
+            overflow-y: auto;
+            overflow-x: hidden;
+            transition: all .5s ease;
+            scroll-behavior: smooth;
+            box-shadow: 0 25px 25px rgba(0,0,0, 0.4);
+
+            &.is-active { display: block; }
+
+            .group-btns button{
+                min-width: 36px;
+                padding: 5px 9px;
+            }
+
+
+            .accor-item{
+                margin-top: 10px;
+
+                i{ margin-left: 10px; }
+            }
+
+            &.section-search .box-checkboxs input[type=checkbox]+label{
+                padding: 5px 0;
+            }
+        }
+    }
+
+
+    @media (max-width: 768px) {
+        .list-imoveis {
+            .bt-open-alerta-imoveis {
+                width: 100%;
+                min-width: initial;
+            }
+        }
+
+        .modal-alerta-imoveis {
+            padding: 15px;
+
+            &__content {
+                padding: 28px 20px 22px;
+            }
+
+            &__close {
+                top: 10px;
+                right: 10px;
+            }
+        }
+    }
+}

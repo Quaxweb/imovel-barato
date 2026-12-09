@@ -1,0 +1,295 @@
+/* ANIMATIONS */
+
+:root {
+   --ease-animation: cubic-bezier(0.38,0,.02,1);
+   --t0: 1.0s;
+   --t1: 1.5s;
+   --t2: 2.0s;
+   --t3: 2.5s;
+   --t4: 3.0s;
+
+   --anim-offset-right: 10%;
+}
+
+.waypoint{ opacity: 0; }
+
+.animation_fade.animated { opacity: 1; }
+
+.animation_bt_mask, .animation_bt_mask_dd1{
+   div{ overflow: hidden; }
+   span{ display: block; }
+}
+
+.animation_bt_mask.animated, .animation_bt_mask_dd1.animated { opacity: 1; }
+
+.animation_bt_mask.animated span{ animation: maskBottom var(--t0) 1 var(--ease-animation); }
+.animation_bt_mask.animated span{ animation: maskBottom var(--t0) 1 var(--ease-animation); }
+
+.animation_bt_mask_dd1.animated span{ animation: maskBottom_d1 var(--t1) 1 var(--ease-animation); }
+.animation_bt_mask_dd2.animated span{ animation: maskBottom_d2 var(--t2) 1 var(--ease-animation); }
+
+.animation_bottom.animated    { opacity: 1; animation: fadeBottom var(--t0) 1 var(--ease-animation); }
+.animation_bottom_d1.animated { opacity: 1; animation: fadeBottom var(--t1) 1 var(--ease-animation); }
+.animation_bottom_d2.animated { opacity: 1; animation: fadeBottom var(--t2) 1 var(--ease-animation); }
+.animation_bottom_d3.animated { opacity: 1; animation: fadeBottom var(--t3) 1 var(--ease-animation); }
+
+.animation_bottom_dd1.animated { opacity: 1; animation: fadeBottom_d1 var(--t2) 1 var(--ease-animation); }
+.animation_bottom_dd2.animated { opacity: 1; animation: fadeBottom_d2 var(--t2) 1 var(--ease-animation); }
+.animation_bottom_dd3.animated { opacity: 1; animation: fadeBottom_d2 var(--t4) 1 var(--ease-animation); }
+
+
+.animation_top.animated    { opacity: 1; animation: fadeTop var(--t0) 1 var(--ease-animation); }
+.animation_top_d1.animated { opacity: 1; animation: fadeTop var(--t1) 1 var(--ease-animation); }
+.animation_top_d2.animated { opacity: 1; animation: fadeTop var(--t2) 1 var(--ease-animation); }
+
+
+.animation_left.animated    { opacity: 1; animation: fadeLeft var(--t0) 1 var(--ease-animation); }
+.animation_left_d1.animated { opacity: 1; animation: fadeLeft var(--t1) 1 var(--ease-animation); }
+.animation_left_d2.animated { opacity: 1; animation: fadeLeft var(--t2) 1 var(--ease-animation); }
+.animation_left_d3.animated { opacity: 1; animation: fadeLeft var(--t3) 1 var(--ease-animation); }
+
+.animation_left_dd1.animated { opacity: 1; animation: fadeLeft_d1 var(--t2) 1 var(--ease-animation); }
+.animation_left_dd2.animated { opacity: 1; animation: fadeLeft_d2 var(--t2) 1 var(--ease-animation); }
+.animation_left_dd3.animated { opacity: 1; animation: fadeLeft_d3 var(--t4) 1 var(--ease-animation); }
+
+
+.animation_right.animated    { opacity: 1; animation: fadeRight var(--t0) 1 var(--ease-animation); }
+.animation_right_d1.animated { opacity: 1; animation: fadeRight var(--t1) 1 var(--ease-animation); }
+.animation_right_d2.animated { opacity: 1; animation: fadeRight var(--t2) 1 var(--ease-animation); }
+.animation_right_d3.animated { opacity: 1; animation: fadeRight var(--t3) 1 var(--ease-animation); }
+.animation_right_d4.animated { opacity: 1; animation: fadeRight var(--t4) 1 var(--ease-animation); }
+
+
+.animation_right_dd1.animated { opacity: 1; animation: fadeRight_d1 var(--t2) 1 var(--ease-animation); }
+.animation_right_dd2.animated { opacity: 1; animation: fadeRight_d2 var(--t2) 1 var(--ease-animation); }
+.animation_right_dd3.animated { opacity: 1; animation: fadeRight_d3 var(--t4) 1 var(--ease-animation); }
+
+
+.animation_scale.animated    { opacity: 1; animation: escale var(--t0) 1 var(--ease-animation); }
+.animation_scale_d1.animated { opacity: 1; animation: escale var(--t1) 1 var(--ease-animation); }
+.animation_scale_d2.animated { opacity: 1; animation: escale var(--t2) 1 var(--ease-animation); }
+.animation_scale_d3.animated { opacity: 1; animation: escale var(--t3) 1 var(--ease-animation); }
+.animation_scale_reverse.animated { opacity: 1; animation: escale_reverse 2.2s 1 var(--ease-animation); }
+
+
+.animation_scale_x.animated    { opacity: 1; transform-origin: center left; animation: scaleX var(--t0) 1 var(--ease-animation); }
+.animation_scale_x_d1.animated { opacity: 1; transform-origin: center left; animation: scaleX var(--t1) 1 var(--ease-animation); }
+.animation_scale_x_d2.animated { opacity: 1; transform-origin: center left; animation: scaleX var(--t2) 1 var(--ease-animation); }
+.animation_scale_x_d3.animated { opacity: 1; transform-origin: center left; animation: scaleX var(--t3) 1 var(--ease-animation); }
+
+.animation_scale_x_dd1.animated { opacity: 1; transform-origin: center left; animation: scaleX_d1 var(--t2) 1 var(--ease-animation); }
+.animation_scale_x_dd2.animated { opacity: 1; transform-origin: center left; animation: scaleX_d2 var(--t3) 1 var(--ease-animation); }
+
+.animation_scale_y.animated    { opacity: 1; transform-origin: top center; animation: scaleY var(--t0) 1 var(--ease-animation); }
+.animation_scale_y_d1.animated { opacity: 1; transform-origin: top center; animation: scaleY var(--t1) 1 var(--ease-animation); }
+.animation_scale_y_d2.animated { opacity: 1; transform-origin: top center; animation: scaleY var(--t2) 1 var(--ease-animation); }
+.animation_scale_y_d3.animated { opacity: 1; transform-origin: top center; animation: scaleY var(--t3) 1 var(--ease-animation); }
+
+.animation_scale_y_dd1.animated { opacity: 1; transform-origin: top center; animation: scaleY_d1 var(--t2) 1 var(--ease-animation); }
+.animation_scale_y_dd2.animated { opacity: 1; transform-origin: top center; animation: scaleY_d2 var(--t3) 1 var(--ease-animation); }
+
+.animation_elastic.animated    { opacity: 1; animation: escale var(--t0) 1 cubic-bezier(.74,.13,.42,1.21); }
+.animation_elastic_d1.animated { opacity: 1; animation: escale var(--t1) 1 cubic-bezier(.74,.13,.42,1.21); }
+
+
+
+
+/*------------------------------------------------*/
+/*------------------[TRANSITIONS]-----------------*/
+/*------------------------------------------------*/
+
+// @media only screen and (min-width: 768px) {
+
+   @-webkit-keyframes scaleX { 
+      0% { -webkit-transform: scaleX(0); }  
+      100% { -webkit-transform: scaleX(1); }
+   }
+
+   @keyframes scaleX { 
+      0% { transform: scaleX(0); } 
+      100% { transform: scaleX(1); }
+   }
+
+   @-webkit-keyframes scaleY { 
+      0% { -webkit-transform: scaleY(0); }  
+      100% { -webkit-transform: scaleY(1); }
+   }
+
+   @keyframes scaleY { 
+      0% { transform: scaleY(0); } 
+      100% { transform: scaleY(1); }
+   }
+
+   @-webkit-keyframes escale { 0% { opacity: 0; -webkit-transform: scale(0);} 100% { opacity: 1; -webkit-transform: scale(1);} }
+   @keyframes escale { 0% { opacity: 0; transform: scale(0); } 100% { opacity: 1; transform: scale(1); } }
+
+   @keyframes escale_reverse { 0% { opacity: 0; transform: scale(1.2); } 70% { opacity: 1; } 100% { transform: scale(1); } }
+
+   @-webkit-keyframes fadeBottom { 0% { opacity: 0; -webkit-transform: translateY(20%);} 100% { opacity: 1; -webkit-transform: translateY(0);} }
+   @keyframes fadeBottom { 0% { opacity: 0; transform: translateY(20%); } 100% { opacity: 1; transform: translateY(0); } }
+
+   @-webkit-keyframes fadeLeft { 0% { opacity: 0; -webkit-transform: translateX(-10%); } 100% { opacity: 1; -webkit-transform: translateX(0); } }
+   @keyframes fadeLeft { 0% { opacity: 0; transform: translateX(-10%); } 100% { opacity: 1; transform: translateX(0); } }
+
+   @-webkit-keyframes fadeLeftBt { 0% { opacity: 0; -webkit-transform: translateX(-10%) skewX(-15deg); } 100% { opacity: 1; -webkit-transform: translateX(0) skewX(-15deg); } }
+   @keyframes fadeLeftBt { 0% { opacity: 0; transform: translateX(-10%) skewX(-15deg); } 100% { opacity: 1; transform: translateX(0) skewX(-15deg); } }
+
+   @-webkit-keyframes fadeRight { 0% { opacity: 0; -webkit-transform: translateX(10%); } 100% { opacity: 1; -webkit-transform: translateX(0); } }
+   @keyframes fadeRight { 0% { opacity: 0; transform: translateX(var(--anim-offset-right)); } 100% { opacity: 1; transform: translateX(0); } }
+
+   @-webkit-keyframes fadeTop { 0% { opacity: 0; -webkit-transform: translateY(-10%); } 100% { opacity: 1; -webkit-transform: translateX(0); } }
+   @keyframes fadeTop { 0% { opacity: 0; transform: translateY(-10%); } 100% { opacity: 1; transform: translateX(0); } }
+
+
+
+   // DELAY
+
+
+   @keyframes scaleX_d1 {
+      0%   { transform: scaleX(0); }
+      25%  { transform: scaleX(0); } 
+      100% { transform: scaleX(1); }
+   }
+
+   @keyframes scaleY_d1 {
+      0%   { transform: scaleY(0); }
+      25%  { transform: scaleY(0); } 
+      100% { transform: scaleY(1); }
+   }
+
+   @keyframes scaleX_d2 {
+      0%   { transform: scaleX(0); }
+      50%  { transform: scaleX(0); } 
+      100% { transform: scaleX(1); }
+   }
+
+   @keyframes scaleY_d2 {
+      0%   { transform: scaleY(0); }
+      50%  { transform: scaleY(0); } 
+      100% { transform: scaleY(1); }
+   }
+   
+
+   @keyframes fadeBottom_d1 {
+      0%   { opacity: 0; transform: translateY(20%); }
+      25%  { opacity: 0; transform: translateY(20%); } 
+      100% { opacity: 1; transform: translateY(0); }
+   }
+
+   @keyframes fadeRight_d1 {
+      0%   { opacity: 0; transform: translateX(20%); }
+      25%  { opacity: 0; transform: translateX(20%); } 
+      100% { opacity: 1; transform: translateX(0); }
+   }
+
+   @keyframes fadeLeft_d1 {
+      0%   { opacity: 0; transform: translateX(-20%); }
+      25%  { opacity: 0; transform: translateX(-20%); } 
+      100% { opacity: 1; transform: translateX(0); }
+   }
+
+   @keyframes fadeBottom_d2 {
+      0%   { opacity: 0; transform: translateY(20%); }
+      50%  { opacity: 0; transform: translateY(20%); } 
+      100% { opacity: 1; transform: translateY(0); }
+   }
+
+   @keyframes fadeRight_d2 {
+      0%   { opacity: 0; transform: translateX(20%); }
+      50%  { opacity: 0; transform: translateX(20%); } 
+      100% { opacity: 1; transform: translateX(0); }
+   }
+
+   @keyframes fadeLeft_d2 {
+      0%   { opacity: 0; transform: translateX(-20%); }
+      50%  { opacity: 0; transform: translateX(-20%); } 
+      100% { opacity: 1; transform: translateX(0); }
+   }
+
+
+   @keyframes fadeBottom_d3 {
+      0%   { opacity: 0; transform: translateY(20%); }
+      75%  { opacity: 0; transform: translateY(20%); } 
+      100% { opacity: 1; transform: translateY(0); }
+   }
+
+   @keyframes fadeRight_d3 {
+      0%   { opacity: 0; transform: translateX(20%); }
+      75%  { opacity: 0; transform: translateX(20%); } 
+      100% { opacity: 1; transform: translateX(0); }
+   }
+
+   @keyframes fadeLeft_d3 {
+      0%   { opacity: 0; transform: translateX(-20%); }
+      75%  { opacity: 0; transform: translateX(-20%); } 
+      100% { opacity: 1; transform: translateX(0); }
+   }
+
+
+   // @keyframes fadeBottom_d3 {
+   //    0%   { opacity: 0; transform: translateY(20%); }
+   //    75%  { opacity: 0; transform: translateY(20%); } 
+   //    100% { opacity: 1; transform: translateY(0); }
+   // }
+
+   @keyframes fadeRight_d4 {
+      0%   { opacity: 0; transform: translateX(20%); }
+      75%  { opacity: 0; transform: translateX(20%); } 
+      100% { opacity: 1; transform: translateX(0); }
+   }
+
+   // @keyframes fadeLeft_d3 {
+   //    0%   { opacity: 0; transform: translateX(-20%); }
+   //    75%  { opacity: 0; transform: translateX(-20%); } 
+   //    100% { opacity: 1; transform: translateX(0); }
+   // }
+
+// }
+
+@keyframes pulse{
+   0% { box-shadow: 0 0 0 0 rgba(0,168,89,0.7); } 
+   70% { box-shadow: 0 0 0 15px rgba(0,168,89,0); } 
+   100% {  box-shadow: 0 0 0 0 rgba(0,168,89,0); }
+}
+
+.pulse{
+   animation: pulse 3s infinite;
+}
+
+
+@keyframes spin {
+   from{ transform: rotate(0deg); }
+   to{ transform: rotate(360deg); }
+}
+
+@keyframes spin-reverse {
+   from{ transform: rotate(0deg); }
+   to{ transform: rotate(-360deg); }
+}
+
+.spin{ animation: spin 20s linear infinite; }
+.spin-reverse{ animation: spin-reverse 20s linear infinite; }
+
+@keyframes rotateGoBack1{
+   0%   { transform: rotate(-35deg); }
+   50% { transform: rotate(35deg); }
+   100% { transform: rotate(-35deg); }
+}
+
+@keyframes rotateGoBack2{
+   0%   { transform: rotate(25deg); }
+   50% { transform: rotate(-25deg); }
+   100% { transform: rotate(25deg); }
+}
+
+@keyframes rotateInverse1{
+   0%   { transform: rotate(35deg); }
+   50% { transform: rotate(-35deg); }
+   100% { transform: rotate(35deg); }
+}
+
+@keyframes rotateInverse2{
+   0%   { transform: rotate(-25deg); }
+   50% { transform: rotate(25deg); }
+   100% { transform: rotate(-25deg); }
+}

@@ -1,0 +1,51 @@
+/* ------------------------|
+|          COOKIES         |
+| -------------------------|
+*/
+
+.cookies{
+   @include fixed($b: 20px);
+   font-size: 1.4em;
+   width: 1000px;
+   max-width: 100%; 
+   z-index: 202;
+   margin-left: 50%;
+   transform: translateX(-50%);
+
+   .cookies-warning-box{
+      border-radius: var(--radius-md);
+      box-shadow: 6px 2px 48px -10px rgba(0,0,0,1);
+      padding: 20px 35px;
+      background-color: rgba(red($primary-color), green($primary-color), blue($primary-color), 1);
+      // backdrop-filter: blur(10px);
+      // text-align: justify;
+
+      h3{ font-size: 1.7em; }
+   }
+
+   .cookies-warning-btn .btn{
+      font-size: .86em;
+      padding: 11px 25px 8px;
+   }
+}
+ 
+ 
+ @media screen and (max-width: 767px) {
+ 
+   .cookies{
+      width: 90%;
+      bottom: 20px;
+
+      .cookies-warning-box{
+         font-size: 13px;
+         padding: 30px 35px;
+
+         h3{ font-size: 1.5em; }
+      }
+
+      .cookies-warning-text{ margin-bottom: 0; }
+      
+      .btn{ min-width: 220px; }
+   }
+
+}

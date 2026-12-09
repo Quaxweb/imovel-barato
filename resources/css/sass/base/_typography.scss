@@ -1,0 +1,107 @@
+/* ------------------------|
+|       TYPOGRAPHY         |
+| -------------------------|
+*/
+
+h1, h2{ 
+    // @include fs-vw(5.6);
+    font-size: 3em;
+    line-height: 1.3;
+    font-weight: 600;
+    margin-bottom: 30px;
+    color: $primary-color;
+    // text-transform: uppercase;
+    // letter-spacing: .02em;
+    // font-family: $secondary-font;
+    // text-align: center;
+
+    span{ color: $primary-color; }
+
+    &.small{ font-size: 2.2em; }
+
+    &.big{ font-size: 4.9em; }
+}
+
+h3{
+    font-size: 2.5em;
+    // font-family: $secondary-font;
+    margin-bottom: 20px; 
+    line-height: 1.4;
+    font-weight: 400;
+    // transition: all 0.3s linear;
+}
+
+h4{
+    font-size: 2em;
+    margin-bottom: 15px;
+    line-height: 1.5;
+    // color: $primary-color;
+    // text-align: center;
+}
+
+.subtitle{
+    color: inherit;
+    font-size: 22px;
+    line-height: 1.5;
+
+    &.small{
+        font-size: 18px;
+        line-height: 1.9;
+    }
+
+    &.blog{
+        font-size: 30px;
+        line-height: 1.3;
+    }
+}
+
+
+ul{ list-style-type: none; }
+p{ font-size: 1.6em; }
+strong{
+    font-weight: 700;
+    color: inherit;
+}
+
+
+
+
+/* ------------------------|
+|      FONTS / COLORS      |
+| -------------------------|
+*/
+
+.font-primary{ font-family: $primary-font !important; }
+.font-secondary{ font-family: $secondary-font !important; }
+
+.lp-0{ letter-spacing: 0; }
+
+.fs-10{ font-size: 1.0em !important; }
+.fs-11{ font-size: 1.1em !important; }
+.fs-12{ font-size: 1.2em !important; }
+.fs-13{ font-size: 1.3em !important; }
+.fs-14{ font-size: 1.4em !important; }
+.fs-15{ font-size: 1.5em !important; }
+.fs-16{ font-size: 1.6em !important; }
+.fs-18{ font-size: 1.8em !important; }
+.fs-20{ font-size: 2em !important; }
+.fs-22{ font-size: 2.2em !important; }
+.fs-24{ font-size: 2.4em !important; }
+.fs-26{ font-size: 2.6em !important; }
+
+
+.color-root{ color: $root-color !important; }
+.color-primary{ color: $primary-color !important; }
+.color-secondary{ color: $secondary-color !important; }
+.color-green{ color: #28a745; }
+.color-white{ color: #FFF !important; }
+.color-gray{ color: $gray-color !important }
+.color-d-gray{ color: $d-gray !important }
+.color-black{ color: #000 !important }
+.color-light{ color: $lighter-color !important }
+// .color-red{ color: #CC0000 !important }
+
+// IF MOBILE
+@media (max-width: 768px) {
+    .color-d-gray{ color: #777 !important }
+}

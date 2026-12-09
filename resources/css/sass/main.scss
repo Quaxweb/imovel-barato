@@ -1,0 +1,40 @@
+@charset "utf-8";
+
+@import 'base/var-mix';
+@import 'base/base';
+@import 'base/typography';
+
+@import 'layout/header';
+@import 'layout/menu-fixed';
+@import 'layout/banner';
+@import 'layout/footer';
+
+@import 'pages/home';
+@import 'pages/imoveis';
+@import 'pages/imovel';
+@import 'pages/empresa';
+@import 'pages/construtoras';
+@import 'pages/financiamento';
+@import 'pages/anuncie';
+@import 'pages/blog';
+@import 'pages/contato';
+@import 'pages/cadastro';
+
+@import 'components/inputs';
+@import 'components/buttons';
+@import 'components/pagination';
+@import 'components/cookies';
+@import 'components/quax-sign';
+@import 'components/box-whatsapp';
+@import 'components/modal-fale-conosco';
+@import 'components/skeleton';
+// @import 'components/agent-virtual';
+// @import 'components/owl-nav';
+// @import 'components/tabs';
+// @import 'components/bt-whatsapp-fixed';
+// @import 'components/popup';
+// @import 'components/bts-fixed';
+
+@import 'base/global';
+// @import 'utils/animations';
+@import 'responsive/responsive';

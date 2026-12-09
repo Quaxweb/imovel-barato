@@ -1,0 +1,179 @@
+/* ------------------------|
+|       STYLE INPUT        |
+| -------------------------|
+*/
+
+
+input, .input{
+   // border: none;
+   // border: 1px solid #FFF;
+   border: 1px solid $l-gray;
+   border-radius: var(--radius-sm);
+   padding: 11px 16px 10px;
+   @include size(100%, auto);
+   @include text($secondary-color, 14px, 600);
+   outline: none;
+   background: #FFF;
+   font-family: $primary-font;
+   transition: all 0.2s linear;
+   // letter-spacing: 1px;
+   box-shadow: none;
+
+   &.border{
+      border-color: $gray-color;
+   }
+
+   @include placeholder{
+      color: $d-gray;
+   }
+}
+
+.select{
+   height: auto !important;
+   width: 100%;
+}
+.select select{
+   // border: none;
+   border: 1px solid $l-gray;
+   border-radius: var(--radius-sm);
+   padding: 11px 20px 10px 16px;
+   height: auto;
+   @include text($root-color, 14px, 600);
+   font-family: $primary-font !important;
+   background: none;
+   transition: all 0.2s linear;
+   width: 100%;
+   box-shadow: none !important;
+
+   &.border{
+      border-color: $gray-color;
+   }
+
+   &:hover{
+      border-color: $gray-color;
+   }
+}
+.select:not(.is-multiple):not(.is-loading)::after{
+   // border-color: $primary-color;
+   border-color: #a3958c;
+   border-width: 2px;
+   font-size: 15px;
+   right: 16px;
+}
+
+textarea, .textarea{
+   // border: none;
+   border: 1px solid $l-gray;
+   border-radius: var(--radius-sm);
+   padding: 16px 16px;
+   width: 100%;
+   @include text($root-color, 14px, 600);
+   outline: none; 
+   // background: none;
+   background: #FFF;
+   font-family: $primary-font;
+   letter-spacing: 0px;
+   line-height: 1.4;
+   transition: all 0.2s linear;
+
+   @include placeholder{
+      color: $d-gray;
+   }
+
+   &:hover{
+      border-color: $gray-color;
+   }
+}
+
+button, .button{
+   border: none;
+   background: $primary-color;
+   color: #FFF;
+   padding: 9px 23px 8px;
+   height: auto;
+   // border: 2px solid $primary-color;
+   // border-radius: 37px;
+   cursor: pointer;
+   transition: all 0.2s linear;
+   font-family: $primary-font;
+   font-weight: 600;
+   font-size: 1.4em;
+   // letter-spacing: 1px;
+
+   &.is-outlined{
+      background: none;
+      border: 1px solid $primary-color;
+      color: $primary-color;
+   }
+
+   &.is-active{
+      background: $primary-color;
+      color: #FFF;
+   }
+
+   &[type='button']{
+      &:hover{
+         background: $primary-color;
+         color: #FFF;
+      }
+   }
+
+   .icon{
+      height: 27px;
+   }
+}
+
+.input:focus, .textarea:focus, .select select:focus, .input:active, .textarea:active, .select select:active{
+   border-color: $primary-color !important;
+   box-shadow: none;
+}
+
+.check{
+   width: auto;
+   margin-right: 5px;
+}
+
+// .file-cta{
+//    background-color: $primary-color;
+//    color: #FFF;
+//    border-radius: 0;
+//    @include transition();
+// }
+// .file.has-name .file-name{
+//    border-radius: 0;
+// }
+
+
+.control.has-icons-left .icon, .control.has-icons-right .icon{
+   height: 2.9em;
+}
+
+
+/* Campo de senha com botão de visibilidade (reutilizável) */
+.password-field{
+   position: relative;
+}
+
+.password-field__input{
+   padding-right: 44px;
+}
+
+.password-field__toggle{
+   position: absolute;
+   top: 50%;
+   right: 12px;
+   transform: translateY(-50%);
+   border: none;
+   background: none;
+   padding: 0;
+   color: #8f8b87;
+   line-height: 1;
+   cursor: pointer;
+   font-size: 1.4em;
+   transition: color 0.2s linear;
+}
+
+.password-field__toggle:hover,
+.password-field__toggle:focus{
+   color: $primary-color;
+}

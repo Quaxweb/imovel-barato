@@ -1,0 +1,153 @@
+// Contatados page styles
+
+.page-dashboard-contatados {
+
+    .dashboard-contato-item {
+        display: flex;
+    }
+
+    .contatado-card {
+        width: 100%;
+        border: 1px solid $l-gray;
+        border-radius: 10px;
+        background: #fff;
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+        transition: all 0.2s linear;
+
+        &:hover {
+            border-color: $primary-color;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+        }
+    }
+
+    .contatado-card__main {
+        display: grid;
+        grid-template-columns: 124px 1fr;
+        gap: 16px;
+        padding: 16px;
+    }
+
+    .contatado-card__thumb {
+        width: 124px;
+        height: 124px;
+        border-radius: 10px;
+        overflow: hidden;
+        background: #f5f4f3;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+    }
+
+    .contatado-card__thumb-placeholder {
+        color: $d-gray;
+        font-size: 2.4em;
+    }
+
+    .contatado-card__content {
+        min-width: 0;
+
+        h3 {
+            margin: 0 0 6px;
+            font-size: 1.6em;
+            line-height: 1.35;
+            
+            &.has-min-height{
+                min-height: 43px;
+            }
+
+            a {
+                color: $primary-color;
+                font-weight: 600;
+            }
+        }
+
+        p {
+            margin: 0 0 6px;
+            font-size: 1.25em;
+            line-height: 1.45;
+            color: $secondary-color;
+        }
+    }
+
+    .contatado-card__empreendimento {
+        font-weight: 600;
+    }
+
+    .contatado-card__local,
+    .contatado-card__meta {
+        color: $d-gray !important;
+    }
+
+    .contatado-card__tag {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 28px;
+        padding: 4px 12px;
+        border-radius: 999px;
+        background: rgba($primary-color, 0.1);
+        color: $primary-color;
+        font-size: 1.05em;
+        font-weight: 700;
+        line-height: 1.2;
+        margin-top: 4px;
+
+        &.is-success {
+            background: rgba(#2f9e44, 0.1);
+            color: #2f9e44;
+        }
+
+        &.is-warning {
+            background: rgba(#e2a92e, 0.14);
+            color: #b07a00;
+        }
+
+        &.is-danger {
+            background: rgba(#ff3f34, 0.1);
+            color: #ff3f34;
+        }
+
+        &.is-ativo {
+            background: rgba(#2f9e44, 0.1);
+            color: #2f9e44;
+        }
+    }
+
+    .contatado-card__footer {
+        border-top: 1px solid $l-gray;
+        padding: 16px;
+    }
+
+    .contatado-card__question {
+        // margin: 0 0 10px;
+        color: $secondary-color;
+        font-size: 1.2em;
+        font-weight: 600;
+
+        &.is-success {
+            color: #2f9e44;
+        }
+
+        &.is-inline-status {
+            min-height: 40px;
+            margin: 0;
+            display: flex;
+            align-items: center;
+            line-height: 1.1;
+            gap: 5px;
+            color: $d-gray;
+        }
+
+        i{
+            margin-top: -2px;
+        }
+    }
+}

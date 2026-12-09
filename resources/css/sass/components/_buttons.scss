@@ -1,0 +1,202 @@
+/* ------------------------|
+|       STYLE BUTTONS      |
+| -------------------------|
+*/
+
+.btn{
+    position: relative;
+    background: none;
+    border: 1px solid $primary-color;
+    border-radius: 4px;
+    display: inline-block;
+    margin: 25px auto;
+    padding: 10px 23px 9px;
+    cursor: pointer;
+    transition: all .2s linear;
+    max-height: 42px;
+    min-width: 130px;
+    // max-width: 350px;
+    outline: none;
+    font-family: $primary-font;
+    // text-transform: uppercase;
+    letter-spacing: .5px;
+    overflow: hidden;
+    @include text($color: $primary-color, $size: 1.4em, $lh: 1.4, $weight: 600, $align: center);
+
+    span{
+        display: block;
+        transition: transform 0.3s ease;
+        color: inherit;
+        background: inherit;
+    }
+
+    &:before{
+        content: attr(data-text);
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        transform: translateY(0%);
+        transition: transform 0.3s ease;
+    }
+
+
+    &:hover{
+        color: #FFF !important;
+        background: $primary-color;
+
+        span{ transform: translateY(-170%); }
+        &:before{ transform: translateY(-150%); }
+    }
+
+    &.is-small{
+        font-size: 1.1em;
+        // min-width: 200px;
+
+        // &:hover{
+        //     &:before{ transform: translateY(-175%); }
+        // }
+    }
+
+    &.is-big{
+        font-size: 1.8em;
+        padding: 15px 30px 14px;
+        min-width: 200px;
+        max-height: none;
+
+        &:hover{
+            &:before{ transform: translateY(-155%); }
+        }
+    }
+
+
+    &.is-primary{
+        background: $primary-color;
+        color: #FFF;
+
+        &:hover{
+           background: darken( $primary-color, 20% );
+        }
+    }
+
+
+    i{
+        &.is-left{
+            margin-right: 3px;
+            margin-left: 0;
+        }
+
+        &.is-right{
+            margin-left: 3px;
+            margin-right: 0;
+        }
+    }
+
+    // &.is-secondary{
+    //     // background: $primary-color;
+    //     color: $secondary-color;
+    //     border-color: $secondary-color;
+        
+    //     &:hover{
+    //        background: $secondary-color;
+    //        box-shadow: 0px 0px 0px 4px rgba($secondary-color, 0.12);
+    //     }
+    // }
+
+
+    &.is-white{
+        // color: $primary-color;
+        border-color: #FFF;
+        background-color: #FFF;
+
+        &:hover{
+            border-color: $primary-color;
+            background-color: $primary-color;
+        }
+    }
+
+
+    &.is-gray{
+        background: $d-gray;
+        color: #FFF;
+        border-color: $d-gray;
+
+        &:hover{ background: darken( $d-gray, 20% ); }
+    }
+
+    &.is-transparent{
+        background: none;
+        color: #FFF;
+        // border-color: #FFF;
+    }
+
+    &.is-dark{
+       background: #c31230;
+       border-color: #c31230;
+       color: #FFF;
+    }
+
+    &.is-hover-white:hover{
+        color: $primary-color !important;
+        background: #FFF;
+    }
+
+    &.is-green{
+        border-color: #28a745;
+        color: #28a745;
+        
+        &:hover{
+            background: #28a745;
+            color: #FFF;
+        }
+    }
+
+    &.is-green-bg{
+        background: #28a745;
+        border-color: #28a745;
+        color: #FFF;
+        
+        &:hover{
+            background: #28a745;
+            color: #FFF;
+        }
+    }
+
+    &.is-orange{
+        border-color: #d89400;
+        color: #d89400;
+
+        &:hover{
+            background: #d89400;
+            color: #FFF;
+        }
+    }
+}
+
+
+
+.group-btns{
+    button{
+        background: none;
+        border: 2px solid $primary-color;
+        border-radius: var(--radius-sm);
+        padding: 7px 11px;
+        font-size: 1.5em;
+        min-width: 44px;
+        font-weight: 600;
+        color: $primary-color;
+        @include transition(0.2s);
+
+        &.is-active{
+            background: $primary-color !important;
+            color: #FFF !important;
+            border-color: $primary-color;
+        }
+
+        &:hover{
+            // background: $primary-color;
+            // color: #FFF;
+            border-color: $primary-color;
+        }
+    }
+}

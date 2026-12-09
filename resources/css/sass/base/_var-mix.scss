@@ -1,0 +1,230 @@
+@charset "utf-8";
+
+// FONTS
+
+/* 100 -> Thin  ; 200 -> ExtraLight  ;  300 -> Light  ;  400 -> Regular  ;  500 -> Medium  ;  600  -> SemiBold  ;  700  -> Bold  ;  800  -> ExtraBold  ;  900  -> Black */
+
+
+// @font-face {
+//     font-family: 'Graphik';
+//     src: url('../fonts/Graphik-Regular.woff2') format('woff2'),
+//         url('../fonts/Graphik-Regular.woff') format('woff');
+//     font-weight: normal;
+//     font-style: normal;
+//     font-display: swap;
+// }
+
+
+
+// @import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed&display=swap');
+
+
+// VARS
+
+$root-color:        #403b37;
+$primary-color:     #ff2c50;
+$secondary-color:   #403b37;
+
+$dark-color:        #303030;
+// $light-color:       #4adb00;
+$lighter-color:     #efebde;
+
+$gray-color:        #d9d8d2; // #c9c7bb
+$l-gray:            #e7e6e0;
+$ll-gray:           #f1f2f0;
+$d-gray:            #9d9b93;
+
+
+$header-height:     95px;
+
+$primary-font:      'Public Sans';
+$secondary-font:    '';
+
+$opacity-overlay: 0.45;
+
+
+
+:root {
+    --primary-color: #{$primary-color};
+    --secondary-color: #{$secondary-color};
+
+    --radius-sm: 4px;
+    --radius-md: 6px;
+    --radius-lg: 12px;
+    --radius-xl: 22px;
+
+    --ease-animation: cubic-bezier(0.38,0,.02,1);
+    // --radius-lg: 12px;
+}
+
+
+// ////////////////////////////// MIXINS
+
+// Background
+
+@mixin bg-img($img, $rep:no-repeat, $h:center, $v:top) {
+    background: url('../img/#{$img}') $rep $h $v;
+}
+
+// Animation 
+
+@mixin transition($time:0.4s, $type: 1) {
+    @if ($type == 1) {
+        transition: all $time cubic-bezier(0.38,0,.02,1);
+    } @else {
+        transition: all $time cubic-bezier(0.87,0,.1,1);
+    }
+}
+
+// Text
+
+@mixin text($color:null, $size: null, $weight: null, $align: null, $up:0, $i:0, $lh: null) {
+    color: $color;
+    font-weight: $weight;
+    font-size: $size;
+    text-align: $align;
+    line-height: $lh;
+    @if ($up == 1) {
+        text-transform: uppercase;
+    }
+    @if ($i == 1) {
+        font-style: italic;
+    }
+}
+
+// Button
+
+@mixin btn($bg:$main, $color:#fff, $border:null) {
+    background: $bg;
+    color: $color;
+    @if ($border != null) {
+        border-bottom: 3px solid $border;
+    }
+}
+
+// Size
+
+@mixin size($width,$height:$width) {
+    width: $width;
+    height: $height;
+}
+
+// Positions
+
+@mixin position($position, $t: null, $r: null, $b: null, $l: null, $z: 0) {
+    position: $position;
+    top: $t;
+    right: $r;
+    bottom: $b;
+    left: $l;
+    @if ($z != 0) {
+        z-index: $z;
+    }
+}
+
+@mixin relative($args...) {
+    @include position(relative, $args...);
+}
+
+@mixin absolute($args...) {
+    @include position(absolute, $args...);
+}
+
+@mixin fixed($args...) {
+    @include position(fixed, $args...);
+}
+
+// Centralizar Absolutes
+
+@mixin abs-center($ml, $t:null, $b:null, $z:0) {
+    position: absolute;
+    left: 50%;
+    margin-left: $ml;
+    top: $t;
+    bottom: $b;
+    @if ($z != 0) {
+        z-index: $z;
+    }
+}
+
+// Flex
+
+@mixin flex($hori:null, $vert:null, $wrap:0) {
+    display: flex;
+
+    @if($wrap == 1) {
+        flex-wrap: wrap;
+    }
+    @if($hori) {
+        align-items: $hori;
+    }
+    @if($vert) {
+        justify-content: $vert;
+    }
+}
+
+
+@mixin fs-vw($em-value, $base-width: 1920) {
+    $vw-size: ($em-value * 1000) / $base-width;
+    $vw-size-rounded: round($vw-size * 100) / 100;
+    $min-size: round($em-value * 72) / 100;
+    font-size: clamp(#{$min-size}em, #{$vw-size-rounded}vw, #{$em-value}em);
+}
+
+
+// Main Pseudos
+
+@mixin before($color:null, $w:null, $h:null, $bl:null, $bt:-50%, $o:null, $time:0.4s) {
+    &:before {
+        content:'';
+        background: $color;
+        @include size($w, $h);
+        @include absolute($t: $bt, $l: $bl);
+        @include transition($time);
+        opacity: $o;
+        // z-index: -1;
+    }
+}
+
+@mixin after($color:null, $bb:null, $bl:null, $w:35px, $h:3px) {
+    @include relative;
+    &:after {
+        content:'';
+        background: $color;
+        @include size($w, $h);
+        @include absolute($b: $bb, $l: $bl);
+        @include transition;
+    }
+}
+
+@mixin bar($color:null, $w:null, $h:null, $bl:null, $bt:-50%) {
+    background: $color;
+    @include size($w, $h);
+    @include absolute($t: $bt, $l: $bl);
+    @include transition;
+}
+
+
+@mixin optional-at-root($sel) {
+    @at-root #{if(not &, $sel, selector-append(&, $sel))} {
+        @content;
+    }
+}
+
+@mixin placeholder {
+    @include optional-at-root('::-webkit-input-placeholder') {
+        @content;
+    }
+
+    @include optional-at-root(':-moz-placeholder') {
+        @content;
+    }
+
+    @include optional-at-root('::-moz-placeholder') {
+        @content;
+    }
+
+    @include optional-at-root(':-ms-input-placeholder') {
+        @content;
+    }
+}

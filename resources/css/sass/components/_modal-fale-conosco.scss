@@ -1,0 +1,150 @@
+// -----------------------------------------------
+// Modal Fale Conosco (global)
+// Replica exata do Fancybox v4 inline modal
+// -----------------------------------------------
+
+.modal-fale-conosco-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    z-index: 1100;
+    background: rgba(24, 24, 27, .92);
+    opacity: 0;
+    visibility: hidden;
+    transition: all .25s ease;
+
+    &.is-active {
+        opacity: 1;
+        visibility: visible;
+    }
+}
+
+.modal-fale-conosco {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    z-index: 1101;
+    display: flex;
+    flex-direction: column;
+    color: #fff;
+    overflow: hidden;
+    pointer-events: none;
+    opacity: 0;
+    visibility: hidden;
+    transition: all .25s ease;
+    transform: scale(0.97) translateY(5%);
+
+    &.is-active {
+        opacity: 1;
+        visibility: visible;
+        transform: scale(1) translateY(0);
+        // pointer-events: none;
+    }
+
+    // Simula .fancybox__slide
+    &__slide {
+        flex: 0 0 auto;
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        padding: 48px 8px 8px 8px;
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        overflow: auto;
+        -webkit-overflow-scrolling: touch;
+        pointer-events: none;
+
+        // Centraliza verticalmente
+        &::before,
+        &::after {
+            content: "";
+            flex: 0 0 0;
+            margin: auto;
+        }
+
+        // @media (min-width: 1024px) {
+        //     padding: 64px 100px;
+        // }
+    }
+
+    // Simula .fancybox__content
+    &__content {
+        margin: 0;
+        padding: 36px;
+        color: #374151;
+        background: #fff;
+        position: relative;
+        align-self: center;
+        display: flex;
+        flex-direction: column;
+        z-index: 20;
+        cursor: auto;
+        pointer-events: auto;
+    }
+
+    // Simula .carousel__button.is-close dentro do content
+    &__close {
+        position: absolute;
+        top: -36px;
+        right: 0;
+        width: 36px;
+        height: 36px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0;
+        border: 0;
+        border-radius: 50%;
+        color: #fff;
+        background: transparent;
+        cursor: pointer;
+        z-index: 40;
+
+        svg {
+            width: 22px;
+            height: 22px;
+            fill: none;
+            stroke: currentColor;
+            stroke-width: 2.5;
+            stroke-linejoin: bevel;
+            stroke-linecap: round;
+            filter: drop-shadow(1px 1px 1px rgba(0,0,0,0.4));
+        }
+
+        // &:hover {
+        //     opacity: .7;
+        // }
+    }
+
+    // Botão editar dados
+    .btn-editar-dados {
+        border: 1px solid #ddd;
+        padding: 5px 12px;
+        font-size: 1.3em;
+
+        &:hover {
+            border-color: var(--color-primary);
+        }
+
+        i {
+            font-size: 1em;
+        }
+    }
+
+    // Campos readonly
+    .input[readonly] {
+        background-color: #f5f5f5;
+        color: #666;
+        cursor: default;
+    }
+}
+
+body.is-modal-fale-conosco-open {
+    overflow: hidden !important;
+    touch-action: none;
+}

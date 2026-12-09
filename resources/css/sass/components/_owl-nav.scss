@@ -1,0 +1,40 @@
+/* SET ARROWS - OWL CAROUSEL */
+
+.owl-nav{
+   button.owl-next, button.owl-prev{
+
+      // border: 1px solid #ebebeb !important;
+      // border-radius: 30px !important;
+
+      @include size(35px, 48px);
+      // @include absolute($t: 48%, $l: -80px);
+      @include transition();
+      // background-color: $d-gray !important;
+
+      img{
+         margin-top: 4px;
+         transition: all 0.3s linear;
+         // max-width: 16px;
+      }
+
+      &:hover{
+         background: none !important;
+         // transform: scale(1.1);
+
+         // img{
+         //    filter: brightness(500%);
+         // }
+      }
+   }
+
+   button.owl-next{
+      // left: initial;
+      // right: -80px;
+
+      margin-left: 60px !important;
+   }
+
+   button{
+      &:focus{ outline: none; }
+   }
+}

@@ -1,0 +1,125 @@
+
+.page-financiamento{
+    .bg{
+        @include absolute($t: 0, $l: 0);
+        @include size(950px, 100%);
+    }
+
+
+    .header-form{
+        border: 2px solid $d-gray;
+        border-top: none;
+        border-right: none;
+        border-radius: 0 0 0 6px;
+        line-height: 1.5;
+        padding: 6px 0 10px 15px;
+
+        .header-pagination{ padding: 7px 14px 6px; }
+    }
+
+    .box-form{
+        input{
+            font-size: 1.6em;
+            transition: all 0.2s linear;
+            padding: 9px 16px 6px;
+
+            &.required{ border-color: red; }
+        }
+
+        .leg{
+            font-size: 1.6em;
+            color: $d-gray;
+            margin-bottom: 18px;
+            line-height: 1.4;
+        }
+
+        .box-input-currency{
+            span{
+                @include absolute($t: 50%, $l: 15px, $z: 1);
+                transform: translateY(-43%);
+                font-size: 1.6em;
+            }
+
+            input.currency{ padding: 9px 10px 6px 45px; }
+        }
+
+        div[class^="step-"] {
+            display: none;
+
+            &.is-active { display: block; }
+        }
+    }
+
+
+
+    
+
+}
+
+
+
+.toggle {
+	cursor: pointer;
+	display: inline-block;
+    position: relative;
+
+    .toggle-checkbox:checked ~ .toggle-label {
+        opacity: 1;
+    }
+}
+
+.toggle-switch {
+	display: inline-block;
+	background: #ccc;
+	border-radius: 22px;
+	width: 86px;
+	height: 40px;
+	position: relative;
+	vertical-align: middle;
+	transition: background 0.25s;
+
+	// &:before,
+	&:after {
+		content: "";
+	}
+
+	&:before {
+        content: "\f00c";
+        font-family: FontAwesome;
+        color: $primary-color;
+        font-size: 0;
+        @include flex(center, center);
+		background: #FFF;
+		border-radius: 50%;
+        @include size(32px);
+        @include absolute($t: 4px, $l: 4px);
+		transition: left 0.25s, font-size 0.25s;
+	}
+
+	.toggle-checkbox:checked + & {
+		background: $primary-color;
+
+		&:before {
+            left: 50px;
+            font-size: 1.6em;
+        }
+	}
+
+    i{
+        @include absolute($t: 50%, $l: 50%);
+        transform: translate(-50%, -50%);
+    }
+}
+
+.toggle-checkbox {
+	position: absolute;
+	visibility: hidden;
+}
+
+.toggle-label {
+    @include absolute($t: 6px, $l: 13px);
+    color: #FFF;
+    font-size: 1.5em;
+    opacity: 0;
+    transition: opacity 0.25s;
+}

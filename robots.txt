@@ -1,0 +1,13 @@
+# robots.txt — Direto na Planta
+# Gerado em 2026-06-18 12:03:46
+
+User-agent: *
+Allow: /
+
+# Endpoints internos (não precisam ser indexados)
+Disallow: /app/
+Disallow: /temp_file/
+Disallow: /vendor/
+
+# Sitemap
+Sitemap: http://localhost/direto-na-planta/sitemap.xml

@@ -1,0 +1,50 @@
+/* ------------------------|
+|        PAGINATION        |
+| -------------------------|
+*/
+
+.pagination{
+   margin: 30px 0 0;
+   overflow: hidden;
+   padding: 30px 0 30px;
+
+   ul li{
+      display: inline-block;
+      margin: 0 7px;
+
+      a{
+         @include flex(center, center);
+         border: 1px solid #CCC;
+         color: $primary-color;
+         border-radius: 50%;
+         height: 40px;
+         width: 40px;
+
+         &:hover{
+            background: $primary-color;
+            border-color: $primary-color;
+            color: #FFF;
+         }
+
+         &.is-disabled{
+            border-color: #E0E0E0;
+            color: #E0E0E0;
+            pointer-events: none;
+         }
+
+         &.is-active{
+            border-color: $primary-color;
+            background: $primary-color;
+            color: #FFF;
+            pointer-events: none;
+         }
+      }
+   }
+
+   span{
+      font-weight: 600;
+      text-transform: uppercase;
+      color: #919191;
+      font-size: 14px;
+   }
+}

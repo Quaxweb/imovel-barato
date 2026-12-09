@@ -1,0 +1,32 @@
+/* ------------------------|
+|        bts fixed         |
+| -------------------------|
+*/
+
+.bts-fixed{
+   @include fixed($b: 10px, $r: 0, $z: 999);
+   // @include size(60px, 140px);
+   
+   a{
+      @include size(54px);
+      background-color: $gray-color;
+      margin-left: 5px;
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+
+      &:hover{
+         background-color: $primary-color;
+
+         i{
+            color: $gray-color;
+         }
+      }
+   }
+
+   i{
+      font-size: 22px;
+      color: $primary-color;
+      @include transition;
+   }
+}

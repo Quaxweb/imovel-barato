@@ -1,0 +1,58 @@
+/* ------------------------|
+|                          |
+|        EMPRESA           |
+|                          |
+| -------------------------|
+*/
+
+.section-empresa{
+
+    .img1{
+        max-width: 863px;
+    }
+
+    .selos{
+        width: 255px;
+    }
+
+    &.central-vendas{
+        background-image: linear-gradient(to bottom, #FFF 43.6%, $ll-gray 43.6%);
+    }
+
+
+
+    &.timeline{
+        .linha{
+            @include absolute($t: 17px, $l: -340px);
+            @include size(calc(100% + 680px), 1px);
+            background-image: linear-gradient(to right, rgba(#000, 0.08) 0%, rgba(#000, 0.5) 100%);
+        }
+    }
+
+    .slide-timeline{
+        figure{ border-radius: 40px 0; }
+
+        h5{
+            color: $secondary-color;
+            font-weight: 500;
+            background-color: $l-gray;
+            border-radius: 20px;
+            padding: 6px 15px 5px;
+        }
+
+        .owl-nav{
+            margin-top: 30px;
+            text-align: left;
+        }
+        .owl-stage-outer{ overflow: visible; }
+    }
+
+    &.depoimentos{
+        .img{
+            border-radius: 40px 0;
+            max-width: 270px;
+        }
+
+        .owl-nav{ margin-top: 30px; text-align: left; }
+    }
+}

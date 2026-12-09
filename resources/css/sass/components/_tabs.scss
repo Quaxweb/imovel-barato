@@ -1,0 +1,142 @@
+/* ------------------------|
+|       STYLE TABS         |
+| -------------------------|
+*/
+
+.q-tabs{
+    .tab-content{
+        display: none;
+        opacity: 0;
+        margin-top: 25px;
+        width: 100%;
+        // max-height: calc(90vh - 300px);
+        overflow-y: hidden;
+        overflow-x: hidden;
+    
+        &.is-active{
+            display: flex;
+            flex-direction: column;
+            opacity: 1;
+        }
+    
+        .tab-txt{ width: 100%; }
+    
+        .column{
+            padding-top: 12px;
+            padding-bottom: 8px;
+        }
+    }
+ 
+    .tabs-header{
+        a{
+            color: $secondary-color;
+            display: inline-block;
+            padding: 11px 0;
+            line-height: 24px;
+            font-size: 1.8em;
+            border-bottom: 1px solid #fff;
+            margin-right: 20px;
+            font-weight: 600;
+            // border-radius: 40px;
+        }
+
+        a.is-active{
+            color: $primary-color;
+            border-color: $primary-color;
+            // font-weight: bold;
+        }
+
+        .column{
+            padding-top: 5px;
+            padding-bottom: 5px;
+        }
+    }
+ 
+}
+
+
+.fancybox-caption__body{ color: #FFF; }
+
+// .fancybox-image, .fancybox-spaceball{
+//     border-radius: 16px;
+// }
+
+// FANCYBOX THEME LIGHT
+
+// .fancybox-bg {
+//     background: #fff !important;
+// }
+
+// .fancybox-toolbar,
+// .fancybox-caption,
+// .fancybox-navigation .fancybox-button {
+//     background: none;
+//     color: #333;
+// }
+
+// .fancybox-button {
+//     background: rgba(0, 0, 0, 0.05);
+//     color: #333;
+// }
+
+// .fancybox-button:hover {
+//     background: rgba(0, 0, 0, 0.1);
+// }
+
+
+
+
+// SELECT 2
+
+// .select2-container{
+//     font-size: 1.2em;
+//     font-weight: 600;
+// }
+
+// .select2-container--default.select2-container--focus .select2-selection--multiple{
+//     border-color: $secondary-color !important;
+// }
+
+// .select2-container--default .select2-selection--multiple{
+//     border-color: #EBEBEB !important;
+//     border-radius: 8px !important;
+//     padding: 12px 13px 15px 13px !important;
+// }
+
+// .select2-container--default .select2-selection--multiple .select2-selection__choice{
+//     margin-top: 0;
+//     background-color: #F7F2ED !important;
+//     color: $secondary-color;
+//     border: transparent !important;
+//     padding: 4px 4px 4px 20px !important;
+// }
+
+// .select2-container--default .select2-selection--multiple .select2-selection__choice__remove{
+//     color: $secondary-color !important;
+//     border-right: none !important;
+//     font-size: 1.4em !important;
+//     left: 2px !important;
+//     top: 1px !important;
+// }
+
+// .select2-container--open .select2-dropdown--below{
+//     overflow: hidden;
+//     border-radius: 8px !important;
+//     box-shadow: 4px 6px 20px rgba(0,0,0,0.2);
+// }
+
+// .select2-container--default .select2-results__option--selected{
+//     background-color: #F7F2ED !important;
+// }
+
+// .select2-container--default .select2-results__option--highlighted.select2-results__option--selectable{
+//     background-color: $secondary-color !important;
+// }
+
+// .select2-results__option{
+//     padding-left: 10px !important;
+// }
+
+// .select2-dropdown{
+//     border-color: #EBEBEB !important;
+// }

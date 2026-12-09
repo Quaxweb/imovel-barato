@@ -1,0 +1,30 @@
+/* ------------------------|
+|      BT WHATSAPP         |
+| -------------------------|
+*/ 
+
+.skeleton {
+	background: linear-gradient( 90deg, #f0f0f0 40%, #e6e6e6  50%, #f0f0f0 60% );
+	// background: linear-gradient( 90deg, #e0dfd9 45%, #f2f2f2 50%, #e0dfd9 55% );
+	background-size: 400%;
+	animation: skeleton 1.5s infinite linear;
+    cursor: default;
+    min-height: .6em;
+    width: 100%;
+    border-radius: var(--radius-sm);
+    text-indent: -9999px;
+
+    &.l-1{ min-height: 1.6em; }
+    &.l-2{ min-height: 2.4em; }
+    &.l-3{ min-height: 3.2em; }
+    &.l-4{ min-height: 4.0em; }
+
+    &.w-25{ width: 25%; }
+    &.w-50{ width: 50%; }
+    &.w-75{ width: 75%; }
+}
+
+@keyframes skeleton {
+	0% { background-position: 100% 100%; }
+	100% { background-position: 0 0; }
+}

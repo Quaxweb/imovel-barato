@@ -1,0 +1,1 @@
+!function(o){o(document).ready(function(){o("#form-contato").submit(function(o){o.preventDefault(),sendForm(this,"send-contato.php","obrigado").catch(console.error)})})}(window.jQuery);

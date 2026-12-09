@@ -1,0 +1,44 @@
+# Lançamentos Imobiliários em Santa Catarina - Direto na Planta
+
+> Portal imobiliário — imóveis na planta, empreendimentos, construtoras e blog.
+
+## 🏠 Imóveis na Planta
+
+- [Home](https://diretonaplanta.com.br/): Portal de lançamentos imobiliários na planta em Santa Catarina. Compare empreendimentos e encontre oportunidades para morar ou investir. Apartamentos, Studios e Lofts.
+- [Imóveis na Planta](https://diretonaplanta.com.br/imoveis-na-planta): Explore imóveis na planta, compare empreendimentos e encontre oportunidades para morar ou investir em Santa Catarina.
+- [Imóveis Lançamentos](https://diretonaplanta.com.br/imoveis-lancamentos): Acompanhe os principais lançamentos imobiliários na planta e encontre novas oportunidades para morar ou investir. Apartamentos, stúdios e lofts em Santa Catarina.
+- [Imóveis Destaques](https://diretonaplanta.com.br/imoveis-destaques): Descubra empreendimentos em destaque e conheça lançamentos imobiliários de Santa Catarina com maior visibilidade no portal.
+- [Imóvel](https://diretonaplanta.com.br/imovel): Página de detalhe do imóvel com galeria de imagens, características e mapa.
+- [Busque no Mapa](https://diretonaplanta.com.br/busque-no-mapa): Encontre imóveis na planta próximos a você usando o mapa interativo do Direto na Planta. Navegue por regiões, bairros e descubra empreendimentos na localização ideal.
+
+## 🏗️ Construtoras e Empreendimentos
+
+- [Construtoras](https://diretonaplanta.com.br/construtoras): Conheça as construtoras participantes do Direto na Planta e explore seus lançamentos imobiliários em Santa Catarina.
+- [Construtora](https://diretonaplanta.com.br/construtora): Perfil completo da construtora com empreendimentos e anúncios.
+- [Construtora - Empreendimentos](https://diretonaplanta.com.br/construtora-empreendimentos): Empreendimentos da construtora.
+- [Construtora - Emp - Anúncios](https://diretonaplanta.com.br/construtora-emp-anuncios): Anúncios de imóveis da construtora.
+
+## 📝 Blog
+
+- [Blog](https://diretonaplanta.com.br/blog): Acompanhe notícias, tendências e conteúdos sobre lançamentos imobiliários, mercado imobiliário e imóveis na planta.
+- [Post](https://diretonaplanta.com.br/post): Artigo completo do blog.
+
+## 👤 Área do Cliente
+
+- [Imóveis Visitados](https://diretonaplanta.com.br/imoveis-visitados): Os imóveis que você visitou recentemente no Direto na Planta.
+- [Cadastro - Cliente](https://diretonaplanta.com.br/cadastro-cliente): Crie sua conta gratuita no Direto na Planta e tenha acesso a funcionalidades exclusivas: favoritos, alertas de imóveis, simulações de financiamento e muito mais.
+
+## 💰 Anuncie e Financiamento
+
+- [Anuncie](https://diretonaplanta.com.br/anuncie): Anuncie seus empreendimentos no Direto na Planta e aumente a visibilidade dos seus lançamentos para compradores em Santa Catarina.
+- [Simulação de Financiamento Imobiliário](https://diretonaplanta.com.br/financiamento): Simule e entenda opções de financiamento imobiliário para comprar seu imóvel na planta com mais segurança e planejamento.
+
+## 📄 Institucional
+
+- [Sobre a Empresa](https://diretonaplanta.com.br/empresa): Página institucional com história, missão e valores.
+- [Contato](https://diretonaplanta.com.br/contato): Entre em contato com o Direto na Planta. Estamos prontos para atender suas dúvidas, sugestões e ajudar você a encontrar o imóvel ideal para o seu estilo de vida.
+- [Política de Privacidade](https://diretonaplanta.com.br/politica-de-privacidade): Conheça nossa Política de Privacidade e saiba como coletamos, utilizamos e protegemos seus dados pessoais.
+- [Política de Cookies](https://diretonaplanta.com.br/politica-de-cookies): Entenda como utilizamos cookies para melhorar sua experiência de navegação no Direto na Planta.
+- [Termos de Uso](https://diretonaplanta.com.br/termos-de-uso): Consulte os Termos de Uso do Direto na Planta e conheça as regras e condições de utilização do portal.
+- [Mapa do Site](https://diretonaplanta.com.br/mapa-do-site): Navegue pelas páginas do Direto na Planta e encontre rapidamente os lançamentos em apartamentos, studios e lofts em Santa Catarina.
+

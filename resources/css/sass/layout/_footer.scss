@@ -1,0 +1,98 @@
+/* ------------------------|
+|                          |
+|          FOOTER          |
+|                          |
+| -------------------------|
+*/
+
+footer{
+   padding-top: 60px;
+   padding-bottom: 35px;
+   overflow: hidden;
+   background: $ll-gray;
+
+   a:hover{
+      color: $primary-color;
+   }
+
+   p{
+      font-size: 1.4em;
+   }
+   
+   .logo{
+      max-width: 255px;
+   }
+
+   .h3{
+      font-size: 1.4em;
+      font-weight: 800;
+      color: $primary-color;
+   }
+
+   hr{
+      height: 1px;
+      background: rgba(#FFF,0.1);
+   }
+
+   .redes-sociais{
+      display: flex;
+      gap: 14px;
+
+      a{
+         border-radius: var(--radius-md);
+         border: 2px solid rgba(#000, .1);
+         @include size(56px);
+         min-height: 40px;
+         display: inline-flex;
+         align-items: center;
+         justify-content: center;
+         color: $primary-color;
+
+         // svg path{ fill: #FFF; }
+
+         &:hover{
+            background-color: #FFF;
+
+            // svg path{ fill: $primary-color; }
+         }
+      }
+
+      a i{ font-size: 1.9em; }
+
+      .has-svg{
+         transform: translateY(3px);
+
+         path{ transition: all 0.2s linear; }
+      }
+   }
+
+   
+
+
+   nav{
+      display: flex;
+      flex-direction: column;
+
+      a{
+         font-size: 1.4em;
+         position: relative;
+         margin-bottom: 15px;
+         // color: #FFF;
+         // font-weight: 500;
+
+         &.is-active{ color: $primary-color; }
+      }
+   }
+
+
+   .direitos{
+      font-size: 1.2em;
+      // color: #40769b;
+   }
+
+   .line-hor{
+      @include absolute($t: -10px, $l: 80px);
+      @include size(990px, 2px);
+   }
+
+}

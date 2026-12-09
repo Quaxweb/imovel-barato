@@ -1,0 +1,18 @@
+
+.page-contato{
+    .img1{
+        position: absolute;
+        max-width: 718px;
+        left: -50px;
+        bottom: -47px;
+    }
+
+    .img2{
+        @include absolute($t: 0, $l: -28px);
+        max-width: 1200px;
+    }
+
+    small{
+        line-height: 1.5;
+    }
+}

@@ -1,0 +1,71 @@
+/* ------------------------|
+|        EMPRESA           |
+| -------------------------|
+*/
+
+.page-empresa{
+
+    &.intro{
+        .img-sofa{
+            mix-blend-mode: darken;
+        }
+
+        .img1{
+            @include absolute($b: 62px, $l: -309px);
+            max-width: 1920px;
+        }
+    }
+    
+    
+    &.mvv{
+        .bg-red{
+            @include absolute($t: -80px, $l: -100px, $z: -1);
+            width: 1610px;
+            height: calc(100% + 315px);
+            background-image: linear-gradient(to bottom, $primary-color, #b61e38);
+        }
+
+        .logo-quax{
+            font-family: 'brother-1816', sans-serif;
+            letter-spacing: .7em;
+        }
+
+        .img2{ max-width: 952px; }
+
+        .line-hor{
+            left: 0;
+            width: 1060px;
+        }
+    }
+
+
+    &.vantagens{
+        background-image: linear-gradient(to bottom, #FFF 18%, $ll-gray 18%);
+
+        .bg{
+            @include absolute($t: -60px, $l: -100px);
+            width: 1610px;
+            height: calc(100% + 130px);
+        }
+
+        li{
+            display: flex;
+            border-bottom: 2px solid #c9c7bb;
+            padding: 12px 0;
+
+            img{
+                margin-right: 8px;
+                width: 22px;
+                filter: brightness(0) saturate(100%) invert(89%) sepia(14%) saturate(149%) hue-rotate(14deg) brightness(89%) contrast(92%);
+            }
+        }
+
+        .img3{
+            @include absolute($r: 5px);
+            max-width: 844px;
+        }
+
+        .line-hor{ left: 0; }
+    }
+
+}

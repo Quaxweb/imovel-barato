@@ -1,0 +1,932 @@
+// Card completo de anúncio — página Meus Anúncios
+
+// ── Card wrapper ─────────────────────────────────────────────
+
+.anuncio-card {
+    display: flex;
+    background: #fff;
+    border-radius: var(--radius-lg);
+    box-shadow: 0 0px 0px 1px rgba(0,0,0,.08);
+    overflow: hidden;
+    margin-bottom: 35px;
+    transition: box-shadow .3s ease;
+
+    &:hover {
+        box-shadow: 0 4px 16px rgba(0,0,0,.15);
+    }
+}
+
+
+// ── Coluna da imagem (esquerda) ──────────────────────────────
+
+.anuncio-card__image {
+    width: 270px;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    padding: 20px 0 20px 20px;
+}
+
+.anuncio-card__image-wrap {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1;
+    padding-bottom: 20px;
+    overflow: hidden;
+    background: $ll-gray;
+    border-radius: var(--radius-md);
+
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+}
+
+.anuncio-card__featured-badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    z-index: 2;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba($primary-color, 0.92);
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1;
+    padding: 7px 10px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba($primary-color, 0.22);
+
+    i {
+        font-size: 11px;
+    }
+}
+
+.anuncio-card__thumb-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    background: $ll-gray;
+    color: $d-gray;
+    font-size: 32px;
+}
+
+// Badge contagem de fotos
+.anuncio-card__photo-count {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: rgba(0,0,0,.55);
+    color: #fff;
+    font-size: 12px;
+    padding: 3px 8px;
+    border-radius: 20px;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+
+    i { font-size: 11px; }
+}
+
+// Faixa de preço sobre a imagem
+.anuncio-card__price {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: $l-gray;
+    font-weight: 700;
+    padding: 8px 14px 7px;
+    overflow: hidden;
+    border-radius: 0 0 var(--radius-md) var(--radius-md);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    cursor: pointer;
+    user-select: none;
+    transition: background .2s ease, color .2s ease;
+
+    // &:hover,
+    // &:focus-visible {
+    //     background: rgba($primary-color, 0.08);
+    //     color: $primary-color;
+    //     outline: none;
+    // }
+
+    .anuncio-card__price-label {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .anuncio-card__price-icon {
+        flex-shrink: 0;
+        font-size: 15px;
+        margin-top: 1px;
+    }
+}
+
+// Metadados abaixo da imagem
+.anuncio-card__image-meta {
+    &[hidden] { display: none !important; }
+    padding: 20px 0 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    flex: 1;
+}
+
+.anuncio-card__status-badge {
+    @include absolute($t: 65%, $r: 20px);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 4px;
+    width: 72px;
+    height: 72px;
+    padding: 8px;
+    border-radius: 50%;
+    transform: translateY(-50%);
+
+    i { font-size: 17px; }
+
+    small {
+        font-size: 11px;
+        line-height: 1;
+        font-weight: 700;
+    }
+
+    &.is-ativo {
+        background: #e6f7ef;
+        color: #1a7a4c;
+        box-shadow: 0 0 0 4px rgba(26,122,76,.15);
+    }
+
+    &.is-pendente {
+        background: #fff6df;
+        color: #b7791f;
+        box-shadow: 0 0 0 4px rgba(183,121,31,.15);
+    }
+
+    &.is-inativo {
+        background: #fde8e8;
+        color: #c0392b;
+        box-shadow: 0 0 0 4px rgba(192,57,43,.15);
+    }
+}
+
+
+.page-dashboard-anuncio-cadastro {
+    #title-min-notice {
+        overflow: hidden;
+        max-height: 240px;
+        opacity: 1;
+        transition: max-height 0.35s ease, opacity 0.25s ease, padding 0.35s ease;
+        will-change: max-height, opacity;
+    }
+
+    #title-min-notice.is-collapsed {
+        max-height: 0;
+        opacity: 0;
+        padding-top: 0;
+        padding-bottom: 0;
+        pointer-events: none;
+    }
+}
+
+.anuncio-card__meta-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    font-size: 12px;
+    color: #666;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+
+    li {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+    }
+
+    i {
+        width: 14px;
+        text-align: center;
+        color: $d-gray;
+        font-size: 11px;
+    }
+
+    strong { font-weight: 600; }
+}
+
+
+// ── Corpo central ────────────────────────────────────────────
+
+.anuncio-card__body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    min-width: 0;
+}
+
+.anuncio-card__header {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.anuncio-card__info {
+    flex: 1;
+    min-width: 0;
+    border: 1px solid $l-gray;
+    border-radius: var(--radius-md);
+    padding: 20px 20px 18px;
+    padding-right: 100px;
+    position: relative;
+    height: 160px; 
+
+    h3 {
+        font-size: 1.8em;
+        font-weight: 600;
+        border-radius: var(--radius-md);
+        padding: 9px 14px;
+        background: linear-gradient(to right, $ll-gray, #FFF);
+    }
+
+    h3 a {
+        color: inherit;
+        text-decoration: none;
+        &:hover { color: $primary-color; }
+    }
+}
+
+.anuncio-card.is-collapsed {
+    .anuncio-card__image {
+        width: 220px;
+        padding: 16px 0 16px 16px;
+    }
+
+    .anuncio-card__image-wrap {
+        aspect-ratio: .95;
+    }
+
+    .anuncio-card__body {
+        padding: 16px;
+    }
+
+    .anuncio-card__header {
+        margin-bottom: 0px;
+    }
+
+    .anuncio-card__info {
+        padding: 14px 14px 12px;
+        padding-right: 84px;
+    }
+
+    .anuncio-card__info h3 {
+        margin-bottom: 0;
+        padding: 6px 10px;
+    }
+
+    .anuncio-card__ref {
+        top: 18px;
+        right: 12px;
+        min-width: 72px;
+    }
+
+    .anuncio-card__status-badge {
+        top: 58%;
+        right: 14px;
+        width: 60px;
+        height: 60px;
+
+        i {
+            font-size: 15px;
+        }
+
+        small {
+            font-size: 10px;
+        }
+    }
+
+    .anuncio-card__actions {
+        margin-top: 14px;
+    }
+}
+
+.anuncio-card__address {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #777;
+    margin: 0;
+}
+
+.anuncio-card__ref {
+    @include absolute($t: 27px, $r: 16px);
+    background: $primary-color;
+    color: #fff;
+    padding: 5px 12px 4px;
+    border-radius: 20px;
+    min-width: 80px;
+}
+
+
+// ── Score de qualidade (canto direito) ───────────────────────
+
+.anuncio-card__quality {
+    &[hidden] { display: none !important; }
+    position: relative;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 18px 14px;
+    border: 1px solid $l-gray;
+    border-radius: var(--radius-md);
+    min-width: calc((100% / 4) - 6px);
+    text-align: center;
+}
+
+.anuncio-card__quality-title {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #555;
+    margin-bottom: 8px;
+
+    i { color: #f5a623; font-size: 12px; }
+}
+
+// Círculo SVG de progresso
+.quality-ring {
+    position: relative;
+    width: 70px;
+    height: 70px;
+    margin-bottom: 10px;
+
+    svg {
+        width: 100%;
+        height: 100%;
+        transform: rotate(-90deg);
+    }
+
+    circle {
+        fill: none;
+        stroke-width: 4;
+        stroke-linecap: round;
+    }
+}
+
+.quality-ring__bg {
+    stroke: $l-gray;
+}
+
+.quality-ring__fill {
+    stroke: $primary-color;
+    transition: stroke-dashoffset .6s ease;
+}
+
+.quality-ring__value {
+    position: absolute;
+    margin-top: 4px;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1;
+
+    small {
+        display: block;
+        font-size: 11px;
+        font-weight: 400;
+        color: #999;
+        margin-top: 2px;
+    }
+}
+
+// Labels do score
+.quality-label {
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.3px;
+    padding: 3px 12px;
+    border-radius: 24px;
+
+    &.is-low      { background: #fde8e8; color: #c0392b; }
+    &.is-medium   { background: #fff3cd; color: #856404; }
+    &.is-good     { background: #d4edda; color: #155724; }
+    &.is-great    { background: #cce5ff; color: #004085; }
+}
+
+// ── Tooltip "O que falta" dentro do quality ──────────────────
+
+.quality-tooltip-wrapper {
+    position: absolute;
+    top: 7px;
+    right: 8px;
+    z-index: 5;
+}
+
+.quality-tooltip-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    border: 1.5px solid #999;
+    background: #fff;
+    color: #999;
+    font-size: 11px;
+    cursor: pointer;
+    padding: 0;
+    line-height: 1;
+    transition: border-color .2s, color .2s;
+
+    &:hover,
+    &:focus-visible {
+        border-color: $primary-color;
+        color: $primary-color;
+    }
+}
+
+.quality-tooltip-content {
+    display: none;
+    position: absolute;
+    top: calc(100% + 8px);
+    right: 0;
+    width: 260px;
+    background: #fdf7d4;
+    border: 1px solid $l-gray;
+    border-radius: var(--radius-md);
+    box-shadow: 0 4px 16px rgba(0,0,0,.18);
+    padding: 14px 16px 10px;
+    z-index: 10;
+    text-align: left;
+    line-height: 1.4;
+}
+
+.quality-tooltip-title {
+    font-size: 12px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.quality-tooltip-content ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+    li {
+        font-size: 11px;
+        color: #666;
+        padding: 4px 0;
+        border-bottom: 1px solid #f0f0f0;
+
+        &:last-child { border-bottom: 0; }
+
+        &::before {
+            content: '•';
+            color: $primary-color;
+            font-weight: 700;
+            margin-right: 6px;
+        }
+    }
+}
+
+// Mostra o tooltip no hover (desktop) ou quando aberto (mobile)
+.quality-tooltip-wrapper:hover .quality-tooltip-content,
+.quality-tooltip-wrapper.is-open .quality-tooltip-content {
+    display: block;
+}
+
+
+// ── Grid de estatísticas ─────────────────────────────────────
+
+.anuncio-card__stats {
+    &[hidden] { display: none !important; }
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-bottom: 20px;
+    flex: 1;
+}
+
+.stat-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: #f9f9f7;
+    border-radius: var(--radius-md);
+    border: 1px solid $l-gray;
+    padding: 17px 8px 8px;
+    text-align: center;
+    @include transition(.4s);
+
+    &:hover {
+        border-color: $l-gray;
+        background: #fff;
+    }
+}
+
+.stat-box__icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    // background: $l-gray;
+    background: rgba($primary-color, 0.09);
+    color: #555;
+    color: $primary-color;
+    font-size: 16px;
+    margin-bottom: 8px;
+    box-shadow: 0 0 0 2px rgba($primary-color,.2);
+}
+
+.stat-box__label {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: .3px;
+    color: #888;
+    margin-bottom: 2px;
+}
+
+.stat-box__value {
+    font-size: 18px;
+    font-weight: 700;
+    color: #333;
+}
+
+.anuncio-card__actions {
+    line-height: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+
+    .anuncio-card__actions-group {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        min-width: 0;
+    }
+
+    .anuncio-card__actions-toggle {
+        margin-left: auto;
+        display: flex;
+        justify-content: flex-end;
+        flex-shrink: 0;
+    }
+
+    .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        vertical-align: middle;
+        font-size: 1.3em;
+
+        i.is-left {
+            margin-right: 6px;
+        }
+
+        span {
+            display: inline-flex;
+            align-items: center;
+        }
+    }
+
+    
+}
+
+// ── Dropdown "Mais ações" (mobile) ────────────────────────────
+
+.anuncio-card__actions-dropdown {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.js-toggle-more-actions {
+    display: none;
+}
+
+.modal-editar-preco-anuncio {
+    position: fixed;
+    inset: 0;
+    z-index: 10030;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.25s ease, visibility 0.25s ease;
+
+    &.is-active {
+        opacity: 1;
+        visibility: visible;
+        pointer-events: all;
+    }
+}
+
+.modal-editar-preco-anuncio__overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    opacity: 0;
+    transition: opacity 0.25s ease;
+}
+
+.modal-editar-preco-anuncio.is-active .modal-editar-preco-anuncio__overlay {
+    opacity: 1;
+}
+
+.modal-editar-preco-anuncio__dialog {
+    position: relative;
+    width: 100%;
+    max-width: 760px;
+    border-radius: 18px;
+    background: #fff;
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.28);
+    overflow: hidden;
+    opacity: 0;
+    transform: translateY(18px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.modal-editar-preco-anuncio.is-active .modal-editar-preco-anuncio__dialog {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.modal-editar-preco-anuncio__close {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    width: 34px;
+    height: 34px;
+    border: 0;
+    border-radius: 50%;
+    color: $gray-color;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+    transition: all 0.2s linear;
+
+    &:hover {
+        color: $primary-color;
+    }
+}
+
+.modal-editar-preco-anuncio__content {
+    padding: 28px 26px 26px;
+}
+
+.modal-editar-preco-anuncio__header {
+    padding-right: 42px;
+    margin-bottom: 8px;
+}
+
+.modal-editar-preco-anuncio__eyebrow {
+    display: inline-flex;
+    align-items: center;
+    min-height: 26px;
+    padding: 0 12px;
+    border-radius: 999px;
+    background: rgba($primary-color, 0.1);
+    color: $primary-color;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.modal-editar-preco-anuncio__title {
+    margin: 0;
+    font-size: 2.1em;
+    line-height: 1.15;
+    color: $primary-color;
+}
+
+.modal-editar-preco-anuncio__summary {
+    display: grid;
+    grid-template-columns: 140px 200px 1fr;
+    gap: 12px;
+    align-items: start;
+}
+
+.modal-editar-preco-anuncio__image {
+    position: relative;
+    aspect-ratio: 1 / 1;
+    min-height: 0;
+    border-radius: var(--radius-lg, 12px);
+    overflow: hidden;
+    background: $ll-gray;
+}
+
+.modal-editar-preco-anuncio__image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.modal-editar-preco-anuncio__image-placeholder {
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: $d-gray;
+    font-size: 32px;
+}
+
+.modal-editar-preco-anuncio__meta {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px 14px;
+    border-radius: var(--radius-lg, 12px);
+    border: 1px solid $l-gray;
+    align-self: stretch;
+
+    p {
+        margin: 0;
+        font-size: 12px;
+        line-height: 1.3;
+        color: $secondary-color;
+    }
+
+    span {
+        display: block;
+        font-size: 10px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: .04em;
+        color: $d-gray;
+        margin-bottom: 1px;
+    }
+
+    strong {
+        font-size: 14px;
+    }
+}
+
+.modal-editar-preco-anuncio__reajuste {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 14px;
+    border-radius: var(--radius-lg, 12px);
+    border: 1px solid $l-gray;
+    align-self: stretch;
+
+    .label {
+        margin-bottom: 0;
+    }
+
+    .help {
+        margin-top: 2px;
+    }
+}
+
+.modal-editar-preco-anuncio__form .help {
+    margin-top: 6px;
+}
+
+.modal-editar-preco-anuncio__form .buttons .button {
+    min-width: 130px;
+}
+
+.modal-editar-preco-anuncio__actions {
+    gap: 10px;
+}
+
+.modal-editar-preco-anuncio__actions .btn {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+
+// ── Responsivo ───────────────────────────────────────────────
+
+@media screen and (max-width: 1200px) {
+    .anuncio-card__stats {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 8px;
+    }
+
+    .anuncio-card__quality {
+        min-width: 110px;
+    }
+}
+
+@media screen and (max-width: 960px) {
+    .anuncio-card {
+        flex-direction: column;
+    }
+
+    .modal-editar-preco-anuncio {
+        padding: 12px;
+    }
+
+    .modal-editar-preco-anuncio__content {
+        padding: 18px 14px 16px;
+    }
+
+    .modal-editar-preco-anuncio__summary {
+        grid-template-columns: 1fr;
+    }
+
+    .modal-editar-preco-anuncio__title {
+        font-size: 1.7em;
+    }
+
+    .anuncio-card__image {
+        width: 100%;
+        flex-direction: row;
+    }
+
+    .anuncio-card__image-wrap {
+        width: 200px;
+        aspect-ratio: 4 / 3;
+    }
+
+    .anuncio-card__image-meta {
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    // .anuncio-card__meta-list {
+    //     flex-direction: row;
+    //     flex-wrap: wrap;
+    //     gap: 6px 14px;
+    // }
+}
+
+@media screen and (max-width: 600px) {
+    .anuncio-card__image {
+        flex-direction: column;
+    }
+
+    .anuncio-card__image-wrap {
+        width: 100%;
+    }
+
+    .anuncio-card__header {
+        flex-direction: column;
+    }
+
+    .anuncio-card__quality {
+        flex-direction: row;
+        gap: 12px;
+        min-width: auto;
+    }
+
+    .anuncio-card__stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .anuncio-card__body {
+        padding: 16px;
+    }
+
+    .anuncio-card__actions {
+        flex-wrap: wrap;
+
+        .anuncio-card__actions-toggle {
+            margin-left: 0;
+            width: 100%;
+            justify-content: flex-end;
+        }
+    }
+}
