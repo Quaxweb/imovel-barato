@@ -5,7 +5,7 @@
 
         <div class="columns mb0-mobile">
             <div class="column is-8 pl0-mobile pr0-mobile">
-                <p>Amplie sua presença no portal e apresente seus empreendimentos para um público interessado.</p>
+                <p>Anuncie seus imóveis até R$ 1 milhão e alcance quem está procurando o 1º imóvel ou uma boa oportunidade.</p>
             </div>
         </div>
 

@@ -24,9 +24,9 @@ jobs:
       - name: Deploy over explicit FTPS
         uses: SamKirkland/FTP-Deploy-Action@v4.4.0
         with:
-          server: ${{ secrets.FTP_HOST_DIRETO_NA_PLANTA }}
-          username: ${{ secrets.FTP_USER_DIRETO_NA_PLANTA }}
-          password: ${{ secrets.FTP_PASS_DIRETO_NA_PLANTA }}
+          server: ${{ secrets.FTP_HOST_IMOVEL_BARATO }}
+          username: ${{ secrets.FTP_USER_IMOVEL_BARATO }}
+          password: ${{ secrets.FTP_PASS_IMOVEL_BARATO }}
           port: 21
           protocol: ftps
           security: strict

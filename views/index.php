@@ -253,8 +253,8 @@ if (!IS_LIGHTHOUSE) include SECTIONS . 'imoveis-lancamentos.php';
         <h2>Financiamento<br class="is-hidden-tablet"> imobiliário</h2>
 
         <div class="columns">
-            <div class="column is-5-widescreen is-5-desktop is-6-tablet pr30">
-                <p class="fs-20 fs-20-mobile">Preencha seus dados e receba orientações para financiar seu imóvel na planta.</p>
+            <div class="column is-6-widescreen is-5-desktop is-6-tablet pr30">
+                <p class="fs-20 fs-20-mobile">Preencha seus dados e receba orientações para financiar seu imóvel, inclusive pelo Minha Casa Minha Vida.</p>
             </div>
         </div>
 
@@ -425,7 +425,7 @@ if (!IS_LIGHTHOUSE) include SECTIONS . 'imoveis-lancamentos.php';
     <div class="wrap">
 
         <h2 class="mb15">Conteúdos e novidades</h2>
-        <p class="fs-20 fs-20-mobile">Dicas, tendências e informações para entender melhor o mercado de imóveis na planta.</p>
+        <p class="fs-20 fs-20-mobile">Dicas, tendências e informações para você comprar bem e pagar menos pelo seu imóvel.</p>
 
         <div class="columns is-mobile is-multiline is-variable is-3-desktop is-1-tablet mt30 mt20-tablet mt20-mobile">
             <?php foreach ($qBlog as $rs) include SECTIONS . "card-blog.php"; ?>

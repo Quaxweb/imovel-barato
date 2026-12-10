@@ -19,7 +19,7 @@ $_param = [
 	// 'logo-email' 			 => IMG.'logo-email.png',
 	'logo-email' 			 => 'https://imovelbarato.com/assets/img/logo-email-mkt.png',
 	
-	'google-maps-key'		 		=> 'AIzaSyDO5tbykcYIL2zWrTfZOkm2HHnoHKf6QJU',
+	'google-maps-key'		 		=> 'AIzaSyBMEszcsqjfYI87NbydEr3ms5uE8uyHJ3s',
 	'google-maps-key-server-side' 	=> $_secrets['google-maps-key-server-side'] ?? '',
 	'google-maps-id'		 		=> '5475319acb31ead67dedf644',  // Google Maps mapId for custom styles
 

@@ -15,7 +15,7 @@ add_javascript([
 			<div class="box-form">
 
 				<h3 class="mb15 color-primary has-text-weight-semibold">Receba novidades</h3>
-				<p class="fs-18">Fique por dentro de novos lançamentos e oportunidades no mercado de imóveis na planta.</p>
+				<p class="fs-18">Fique por dentro de novos imóveis e oportunidades até R$ 1 milhão no litoral e Vale do Itajaí.</p>
 
 
 				<div class="header-form mt20 mt30-mobile">

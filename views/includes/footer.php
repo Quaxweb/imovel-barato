@@ -186,8 +186,8 @@ if (!array_filter($aPagesNotShowSearch, fn($item) => strpos($_SEO['alias'] ?? ''
                         </p> -->
 
                         <p class="color-primary fs-16 mt70 mt50-mobile">
-                            <strong>Liberdade para descobrir e acompanhar</strong><br>
-                            lançamentos das principais construtoras.
+                            <strong>Liberdade para descobrir imóveis</strong><br>
+                            até R$ 1 milhão no litoral e Vale do Itajaí.
                         </p>
 
                     </div>

@@ -16,7 +16,7 @@ $imagesEmpCache = $imagesEmpCacheLancamentos;
     <div class="wrap is-relative">
 
         <h2 class="mb10">Novos lançamentos</h2>
-        <p class="fs-20 fs-20-mobile">Empreendimentos recém-lançados<br class="is-hidden-tablet"> na região</p>
+        <p class="fs-20 fs-20-mobile">Lançamentos até R$ 1 milhão <br class="is-hidden-tablet">na região</p>
 
 
         <div class="swiper slide-imoveis swiper-imoveis mt50 mt30-tablet mt20-mobile mb90">
