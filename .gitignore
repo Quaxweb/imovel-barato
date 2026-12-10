@@ -13,3 +13,4 @@ q-admin/fonts
 vendor
 # Credenciais Google
 q-admin/ga/*.json
+app/config-secrets.php

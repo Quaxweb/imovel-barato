@@ -10,6 +10,8 @@
 */
 
 # PARAMETERS
+$_secrets = is_file(__DIR__ . '/config-secrets.php') ? require __DIR__ . '/config-secrets.php' : [];
+
 $_param = [
 	'assets-cache-bust'	 	 => false,  // forces the update of CSS/JS files in the browser (bypasses cache)
 
@@ -18,15 +20,15 @@ $_param = [
 	'logo-email' 			 => 'https://imovelbarato.com/assets/img/logo-email-mkt.png',
 	
 	'google-maps-key'		 		=> 'AIzaSyDO5tbykcYIL2zWrTfZOkm2HHnoHKf6QJU',
-	'google-maps-key-server-side' 	=> '',
+	'google-maps-key-server-side' 	=> $_secrets['google-maps-key-server-side'] ?? '',
 	'google-maps-id'		 		=> '5475319acb31ead67dedf644',  // Google Maps mapId for custom styles
 
 	'imovel-lancamento-dias' 		=> 180,
 	'anuncio-titulo-min-caracteres' => 25,
 	'anuncio-titulo-max-caracteres' => 110,
 
-	'groq-api-key'			 => '',
-	'gemini-api-key'		 => '',
+	'groq-api-key'			 => $_secrets['groq-api-key'] ?? '',
+	'gemini-api-key'		 => $_secrets['gemini-api-key'] ?? '',
 
 	'investidor-tooltip'	 => 'Empreendimentos que oferecem condições especiais para pagamento à vista, com oportunidades diferenciadas para quem busca investir.',
 ];
