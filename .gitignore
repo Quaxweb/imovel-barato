@@ -11,3 +11,5 @@ q-admin/fonts
 /app/cache/maps-local-nearby.php
 /app/cache/maps-local-nearby/
 vendor
+# Credenciais Google
+q-admin/ga/*.json
