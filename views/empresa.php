@@ -22,7 +22,7 @@ get_header();
 ">
 	<div class="wrap">
 		<h1 class="txt">
-			<span class="color-root">Um portal dedicado a imóveis na planta no</span> litoral de Santa Catarina.
+			<span class="color-root">Um portal dedicado a imóveis de até</span> R$ 1 milhão no litoral e Vale do Itajaí.
 		</h1>
 	</div>
 </div>
@@ -42,7 +42,7 @@ get_header();
 				
 				<p class="is-hidden-tablet">Tornar mais fácil encontrar e entender as melhores oportunidades em:</p>
 				
-				<h2 class="mt10 is-hidden-tablet">imóveis na planta</h2>
+				<h2 class="mt10 is-hidden-tablet">imóveis até R$ 1 milhão</h2>
 				
 				<!-- /MOBILE -->
 
@@ -60,7 +60,7 @@ get_header();
 			<div class="column is-4-widescreen is-4-desktop is-5-tablet is-12-mobile pl40-tablet">
 				<p class="mt50 is-hidden-mobile">Tornar mais fácil encontrar e entender as melhores oportunidades em:</p>
 
-				<h2 class="mt20 mb0 is-hidden-mobile">imóveis na planta</h2>
+				<h2 class="mt20 mb0 is-hidden-mobile">imóveis até R$ 1 milhão</h2>
 
 
 				<div class="is-relative mt10 is-hidden-tablet">
@@ -68,9 +68,9 @@ get_header();
 				</div>
 
 
-				<p class="mt20 mt40-mobile">Reunimos empreendimentos, informações e construtoras em um único ambiente, ajudando você a comparar opções e tomar decisões com mais segurança e clareza.</p>
+				<p class="mt20 mt40-mobile">Reunimos imóveis na planta, prontos, casas, terrenos e salas comerciais em um único ambiente, inclusive opções do Minha Casa Minha Vida, ajudando você a comparar e tomar decisões com mais segurança e clareza.</p>
 
-				<p class="mt20">Acreditamos que uma boa escolha começa com acesso à informação organizada, transparente e relevante para cada momento da sua busca.</p>
+				<p class="mt20">Acreditamos que todo mundo merece um bom imóvel, e que uma boa escolha começa com informação organizada, transparente e preço justo.</p>
 			</div>
 		</div>
 
@@ -111,7 +111,7 @@ get_header();
 					<br><br>
 					Com a experiência adquirida ao longo dos anos nesse mercado, identificamos oportunidades de melhorar a forma como empreendimentos são apresentados e encontrados online.
 					<br><br>
-					Foi a partir dessa visão que nasceu o <strong>Imóvel Barato</strong>, uma plataforma que une tecnologia e entendimento do setor para facilitar a jornada de busca por imóveis na planta.
+					Foi a partir dessa visão que nasceu o <strong>Imóvel Barato</strong>, uma plataforma que une tecnologia e entendimento do setor para facilitar a busca por imóveis de até R$ 1 milhão, conectando quem procura com corretores da região.
 				</p>
 			</div>
 		</div>
@@ -144,11 +144,11 @@ get_header();
 
 
 				<h2 class="mb15 mt130 mt80-mobile">Missão</h2>
-				<p><strong>Conectar pessoas e empreendimentos no litoral de Santa Catarina</strong> por meio de uma plataforma dedicada em imóveis na planta, com informações organizadas para facilitar a busca, a comparação e a <strong>tomada de decisão</strong>.</p>
+				<p><strong>Conectar pessoas a imóveis até R$ 1 milhão no litoral e Vale do Itajaí</strong> por meio de uma plataforma com informações organizadas para facilitar a busca, a comparação e a <strong>tomada de decisão</strong>.</p>
 
 	
 				<h2 class="mb15 mt60 mt40-tablet mt40-mobile">Visão</h2>
-				<p>Ser referência na forma como as pessoas encontram e avaliam oportunidades em <strong>imóveis na planta</strong> no litoral de Santa Catarina, seja para <strong>morar ou investir</strong>.</p>
+				<p>Ser referência na forma como as pessoas encontram e avaliam <strong>imóveis com preço justo</strong> no litoral e Vale do Itajaí, seja para <strong>morar ou investir</strong>.</p>
 			</div>
 
 
@@ -200,10 +200,10 @@ get_header();
 							<p class="fs-20">Para quem busca um imóvel</p>
 
 							<ul class="fs-16 mt15">
-								<li><?=$ic?> Encontre empreendimentos na planta em um só lugar</li>
+								<li><?=$ic?> Encontre imóveis até R$ 1 milhão em um só lugar</li>
 								<li><?=$ic?> Compare opções com mais facilidade</li>
 								<li><?=$ic?> Acesse informações claras e organizadas</li>
-								<li><?=$ic?> Descubra oportunidades disponíveis na região</li>
+								<li><?=$ic?> Descubra oportunidades, inclusive Minha Casa Minha Vida</li>
 								<li><?=$ic?> Tenha mais segurança na tomada de decisão</li>
 							</ul>
 						</div>
@@ -214,9 +214,9 @@ get_header();
 							<p class="fs-20">Para anunciantes</p>
 
 							<ul class="fs-16 mt15">
-								<li><?=$ic?> Amplie a visibilidade dos seus empreendimentos</li>
-								<li><?=$ic?> Esteja presente em um canal especializado</li>
-								<li><?=$ic?> Conecte-se com um público interessado</li>
+								<li><?=$ic?> Amplie a visibilidade dos seus imóveis</li>
+								<li><?=$ic?> Esteja presente em um portal especializado em imóveis acessíveis</li>
+								<li><?=$ic?> Conecte-se com quem está pronto para comprar</li>
 								<li><?=$ic?> Centralize a gestão das informações</li>
 								<li><?=$ic?> Acompanhe o desempenho dos seus anúncios</li>
 							</ul>
@@ -246,13 +246,13 @@ get_header();
 
 			<div class="column is-5 pr30 pr12-mobile">
 				<h2 class="mt30 mb40 mb30-mobile">
-					Projetos selecionados,<br>
+					Imóveis selecionados,<br>
 					com informações que fazem diferença.
 				</h2>
 
-				<p>No <strong>Imóvel Barato</strong>, buscamos reunir empreendimentos que estejam alinhados com a proposta do portal, apresentando informações claras, organizadas e relevantes para o usuário.
+				<p>No <strong>Imóvel Barato</strong>, reunimos imóveis de até R$ 1 milhão alinhados com a proposta do portal, apresentando informações claras, organizadas e relevantes para o usuário.
 					<br><br>
-					Acreditamos que uma boa decisão começa com acesso a dados confiáveis, por isso, trabalhamos para que cada projeto seja apresentado de forma <strong>transparente e completa</strong>.
+					Acreditamos que uma boa decisão começa com acesso a dados confiáveis, por isso trabalhamos para que cada imóvel seja apresentado de forma <strong>transparente e completa</strong>.
 				</p>
 
 				<?php if( $MOBILE ) { ?>

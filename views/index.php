@@ -366,7 +366,7 @@ if (!IS_LIGHTHOUSE) include SECTIONS . 'imoveis-lancamentos.php';
     <div class="wrap is-relative">
 
         <h2 class="mb10">Construtoras</h2>
-        <p class="fs-20 fs-20-mobile">Conheça as empresas responsáveis pelos empreendimentos disponíveis no portal.</p>
+        <p class="fs-20 fs-20-mobile">Conheça as construtoras com imóveis até R$ 1 milhão disponíveis no portal.</p>
 
 
         <div class="swiper slide-imoveis swiper-construtoras mt50 mt30-tablet mt20-mobile mb100">

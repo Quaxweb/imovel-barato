@@ -15,10 +15,12 @@ get_header();
 ">
 	<div class="wrap">
 		<h1 class="txt">
-			<span class="color-root">Conheça as construtoras que você</span> pode confiar.
+            <span class="color-root">Conheça as construtoras com imóveis</span> até R$ 1 milhão
 		</h1>
 	</div>
 </div>
+
+
 
 <section class="section-search is-simple-search is-construtoras-search is-relative z-index-1 mb30 pt0 pb0">
     <div class="wrap">

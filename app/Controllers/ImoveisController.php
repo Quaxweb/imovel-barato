@@ -411,7 +411,7 @@ class ImoveisController {
     */
     public static function buildLocationTitle($totalItems, $addressComplete, $qImoveis = []) {
 
-        $txtImoveis = $totalItems . " imóve" . ($totalItems != 1 ? "is" : "l"). ' na planta';
+        $txtImoveis = $totalItems . " imóve" . ($totalItems != 1 ? "is" : "l");
 
         if (!empty($_GET['id_empreendimento'])) {
             $empreendimentoNome = '';
@@ -495,9 +495,9 @@ class ImoveisController {
         }
 
         if (!empty($tipoNomes)) {
-            $parts[] = 'Encontre ' . implode(', ', $tipoNomes) . ' na planta';
+            $parts[] = 'Encontre ' . implode(', ', $tipoNomes);
         } else {
-            $parts[] = 'Encontre lançamentos imobiliários na planta';
+            $parts[] = 'Encontre imóveis até R$ 1 milhão';
         }
 
         // Localização
@@ -826,9 +826,9 @@ class ImoveisController {
 
                 $labelBase = '';
                 if ($tipoBusca === 'bairro' && $nomeBairro !== '') {
-                    $labelBase = $descTipoImovel . " na planta no bairro {$nomeBairro}";
+                    $labelBase = $descTipoImovel . " no bairro {$nomeBairro}";
                 } else {
-                    $labelBase = $descTipoImovel . " na planta em {$nomeCidade}";
+                    $labelBase = $descTipoImovel . " em {$nomeCidade}";
                 }
 
                 if ($quartos !== '') {
@@ -921,8 +921,8 @@ class ImoveisController {
                     $descTipoImovel = getImovelCategoria($filtrosArray['tipo_imovel']);
 
                     $data['label_full'] = $item->tipo_busca == 'bairro' && !empty($item->nome_bairro)
-                        ? $descTipoImovel." na planta no bairro {$item->nome_bairro} - {$item->nome_cidade}"
-                        : $descTipoImovel." na planta em {$item->nome_cidade}";
+                        ? $descTipoImovel." no bairro {$item->nome_bairro} - {$item->nome_cidade}"
+                        : $descTipoImovel." em {$item->nome_cidade}";
 
                     if( isset( $filtrosArray['quartos'] ) ){
                         $data['label_full'] .= " com {$filtrosArray['quartos']} quarto" . ( $filtrosArray['quartos'] > 1 ? "s" : "" );

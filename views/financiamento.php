@@ -109,10 +109,7 @@ get_header();
 ">
 	<div class="wrap">
 		<h1 class="txt">
-			<span class="color-root">
-                Prepare seu financiamento antes da
-            </span><br>
-             entrega do imóvel.
+			<span class="color-root">Planeje seu financiamento e conquiste</span> seu imóvel com tranquilidade.
 		</h1>
 	</div>
 </div>
@@ -127,7 +124,7 @@ get_header();
             <div class="column is-5">
                 <h2>Seu financiamento,<br>no momento certo</h2>
 
-                <p>A compra de um imóvel na planta acontece em etapas e o financiamento bancário geralmente entra nas fases finais do projeto.
+                <p>Seja um imóvel pronto ou na planta, entender suas condições de financiamento antes da compra faz toda a diferença, inclusive para quem pode usar o Minha Casa Minha Vida.
                 <br>
                 <br>
                 Por isso, o <strong>Imóvel Barato</strong> ajuda você a se preparar com antecedência, organizando suas informações e entendendo seu potencial de financiamento.
@@ -568,9 +565,9 @@ get_header();
 <section class="page-financiamento pt10">
 	<div class="wrap">       
 
-        <h2>Dúvidas sobre financiamento de imóveis na planta?</h2>
+        <h2>Dúvidas sobre financiamento de imóveis?</h2>
 
-        <p class="mb50 mb40-mobile">Entenda como funciona o financiamento na compra de imóveis na planta, quando ele acontece e como se preparar para essa etapa com mais segurança.</p>
+        <p class="mb50 mb40-mobile">Entenda como funciona o financiamento de imóveis prontos e na planta, e como se preparar para essa etapa com mais segurança.</p>
 
         <?php if (!empty($faqFinanciamento)) { ?>
             <?php foreach ($faqFinanciamento as $faq) { ?>
