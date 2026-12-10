@@ -1,7 +1,7 @@
 <?php
 
 $_SEO['title']       = $qConstrutora->nome_fantasia . ' - ' . TITLE_SHORT;
-$_SEO['description'] = 'Conheça a ' . $qConstrutora->nome_fantasia . ' e seus empreendimentos. Encontre o lançamento imobiliário ideal para você.';
+$_SEO['description'] = 'Conheça a ' . $qConstrutora->nome_fantasia . ' e seus imóveis até R$ 1 milhão no litoral e Vale do Itajaí. Compare empreendimentos no Imóvel Barato.';
 
 
 add_style([

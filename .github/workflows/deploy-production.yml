@@ -50,5 +50,4 @@ jobs:
             **/app/Logs/**
             **/app/logs-debug.txt
             **/*.sql
-            **/update-db.txt
             **/.ftp-deploy-sync-state.json

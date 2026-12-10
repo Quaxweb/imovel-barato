@@ -32,7 +32,10 @@ if (!empty($_GET['id_conta_corretor']) && is_numeric($_GET['id_conta_corretor'])
     $construtoraNome = !empty($construtoraNome) ? $construtoraNome : 'construtora';
 
     $_SEO['title']       = 'Mapa dos empreendimentos da ' . $construtoraNome . ' - ' . TITLE_SHORT;
-    $_SEO['description'] = 'Explore no mapa os empreendimentos da ' . $construtoraNome . '. Encontre a localização ideal para o seu próximo imóvel na planta.';
+    $_SEO['description'] = 'Explore no mapa os empreendimentos da ' . $construtoraNome . '. Encontre a localização ideal para o seu próximo imóvel.';
+} elseif ($nomeCidadeInicialMapa !== '') {
+    $_SEO['title']       = 'Imóveis no mapa em ' . $nomeCidadeInicialMapa . ' - ' . TITLE;
+    $_SEO['description'] = 'Veja no mapa os imóveis até R$ 1 milhão em ' . $localizacaoInicialMapa . ' e descubra o que fica perto de praia, centro e serviços.';
 }
 
 add_style([

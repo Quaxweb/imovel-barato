@@ -133,8 +133,8 @@ class BlogController {
         # SEO dinâmico
 
         if ($idCat) {
-            $_SEO["title"]       = "Blog" . $descCat . " - " . EMPRESA;
-            $_SEO["description"] = "Categoria" . $descCat . ' - ' . $_SEO["description"];
+            $_SEO["title"]       = get_categorias_blog_values($idCat) . " - Blog " . TITLE;
+            $_SEO["description"] = get_categorias_blog_values($idCat) . ': ' . $_SEO["description"];
         }
 
 

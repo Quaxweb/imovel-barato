@@ -308,7 +308,7 @@ class ImoveisController {
 
         if (!empty($metaTitle)) {
             global $_SEO;
-            $_SEO['title']       = $metaTitle . ' - ' .TITLE_SHORT;
+            $_SEO['title']       = $metaTitle . ' - ' . TITLE;
             $_SEO['description'] = self::buildMetaDescription($addressComplete);
         }
 
@@ -453,6 +453,17 @@ class ImoveisController {
     * @description Build dynamic meta title (same as description but without suffix)
     */
     public static function buildMetaTitle($addressComplete = '') {
+        // Só cidade/bairro: modelo fixo de SEO
+        $soLocalizacao = !empty($addressComplete)
+            && empty($_GET['tipo_imovel']) && empty($_GET['categoria'])
+            && empty($_GET['quartos']) && empty($_GET['rua']);
+
+        if ($soLocalizacao) {
+            // Bairro: "Praia Brava, Itajaí" (sem UF, para o title não ficar longo)
+            $local = !empty($_GET['bairro']) ? preg_replace('/\s+-\s+[A-Z]{2}$/', '', $addressComplete) : $addressComplete;
+            return 'Imóveis até R$ 1 milhão em ' . $local;
+        }
+
         return self::buildMetaDescription($addressComplete, '');
     }
 
@@ -464,7 +475,7 @@ class ImoveisController {
     * @param string $suffix Texto adicional no final (vazio = título, preenchido = description)
     * @return string Meta description (empty if no filters)
     */
-    public static function buildMetaDescription($addressComplete = '', $suffix = 'Compare empreendimentos e descubra oportunidades para morar ou investir.') {
+    public static function buildMetaDescription($addressComplete = '', $suffix = 'Compare preços e bairros e encontre o seu para morar ou investir.') {
 
         // Filtros que disparam descrição dinâmica
         $hasFilters = !empty($_GET['cidade']) || !empty($_GET['bairro']) || !empty($_GET['rua'])
@@ -498,6 +509,14 @@ class ImoveisController {
             $parts[] = 'Encontre ' . implode(', ', $tipoNomes);
         } else {
             $parts[] = 'Encontre imóveis até R$ 1 milhão';
+        }
+
+        // Description de cidade/bairro sem outros filtros (modelos fixos de SEO)
+        $soLocalizacao = empty($tipoNomes) && empty($_GET['quartos']) && empty($_GET['rua']);
+        if (!empty($suffix) && $soLocalizacao && !empty($addressComplete)) {
+            return !empty($_GET['bairro'])
+                ? "Imóveis até R$ 1 milhão em {$addressComplete}. Compare plantas, preços e empreendimentos e encontre o seu para morar ou investir."
+                : "Imóveis até R$ 1 milhão em {$addressComplete}: apartamentos, casas e lançamentos. Compare preços e bairros e encontre o seu. Aqui você acha.";
         }
 
         // Localização

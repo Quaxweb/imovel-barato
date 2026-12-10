@@ -345,7 +345,7 @@ if(LOCALHOST) {
 # TAG TITLE [ NOME DA EMPRESA ]
 define('EMPRESA', $qConfig->nome_empresa);
 
-define('TITLE_SHORT', 'Imóvel Barato');
+define('TITLE_SHORT', 'Portal Imóvel Barato');
 
 # DESCRIÇÃO DA EMPRESA (usada em dados estruturados Schema.org)
 define('DESCRICAO_EMPRESA', 'Imóvel Barato: o portal para encontrar imóveis com preço abaixo do mercado em Santa Catarina. Compare valores, descubra oportunidades em lançamentos e imóveis na planta e encontre o seu para morar ou investir. Aqui você acha.');

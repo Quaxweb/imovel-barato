@@ -470,7 +470,6 @@ function createImovelTitulo($data = [])
         $parts[] = $categoria . ($formatoPlantaLabel !== '' ? ' ' . $formatoPlantaLabel : '');
     }
 
-    $parts[] = 'na planta';
 
     if (!empty($bairro)) {
         $parts[] = 'no bairro ' . $bairro;
@@ -722,7 +721,7 @@ function createImovelDescriptionSEO($data = [])
 
     // Adicionar localização
     if ($bairro && $cidade) {
-        $localizacao = " na planta no bairro {$bairro}, {$cidade}";
+        $localizacao = " no bairro {$bairro}, {$cidade}";
         if (strlen($description . $localizacao) <= 220) {
             $description .= $localizacao;
         } else {

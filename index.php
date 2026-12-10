@@ -123,7 +123,7 @@ $page = null;
 
 
 if ( $pageSearch === 'index' ) {
-	$page = $db->get_row("SELECT titulo, permalink, arquivo, controller, description FROM {$tables['PAGINAS']} WHERE permalink = 'index'");
+	$page = $db->get_row("SELECT titulo, permalink, arquivo, controller, description, alias FROM {$tables['PAGINAS']} WHERE permalink = 'index'");
 }
 
 # Verificar resultados ou buscar por página alternativa
@@ -296,9 +296,35 @@ if ( !empty($returnURL) && is_array($returnURL) )
 
                 define('TITLE', $title);
 
+                # TITLE DE SEO POR PÁGINA (sem alterar o título/permalink do banco)
+                # 'base' => fica antes do " - TITLE" | 'full' => title completo, sem sufixo
+                $seoTitles = [
+                    'index'               => ['full' => 'Imóvel Barato: imóveis até R$ 1 milhão no litoral e Vale do Itajaí'],
+                    'empresa'             => ['full' => 'Sobre o Imóvel Barato'],
+                    'imoveis'             => ['base' => 'Imóveis na planta até R$ 1 milhão em SC'],
+                    'imoveis-lancamentos' => ['base' => 'Lançamentos imobiliários até R$ 1 milhão'],
+                    'imoveis-destaques'   => ['base' => 'Imóveis em destaque'],
+                    'busque-no-mapa'      => ['base' => 'Busque imóveis no mapa'],
+                    'financiamento'       => ['base' => 'Simule seu financiamento imobiliário'],
+                    'anuncie'             => ['base' => 'Anuncie seus imóveis'],
+                    'cadastro-cliente'    => ['base' => 'Crie sua conta grátis'],
+                    'esqueci-minha-senha' => ['base' => 'Recuperar senha'],
+                    'mapa-do-site'        => ['base' => 'Mapa do site'],
+                    'termos-de-uso'       => ['base' => 'Termos de uso'],
+                    'politica-de-privacidade' => ['base' => 'Política de privacidade'],
+                    'politica-de-cookies' => ['base' => 'Política de cookies'],
+                ];
+                $seoTitle = $seoTitles[$page->alias] ?? [];
+
+                if (!empty($seoTitle['full'])) {
+                    $titleSeo = $seoTitle['full'];
+                } else {
+                    $titleSeo = ISHOME ? TITLE : ($seoTitle['base'] ?? $page->titulo) . " - " . TITLE;
+                }
+
                 # SET SEO
                 $_SEO = [
-                    "title" 	  => ISHOME ? TITLE : $page->titulo . " - " . TITLE,
+                    "title" 	  => $titleSeo,
                     "page-title"  => $page->titulo,
                     "permalink"   => getRouteBase($page->permalink),
                     "description" => $page->description,
