@@ -247,7 +247,7 @@ class ImovelController {
                 setlocale(LC_NUMERIC, $localeBackup);
             }
 
-            $imageShareUrl = IMG . 'logo-direto-na-planta-full.svg';
+            $imageShareUrl = IMG . 'logo-imovel-barato.svg';
             if (!empty($qEmpreendimentoGaleria) && is_array($qEmpreendimentoGaleria)) {
                 $primeiraImagemShare = (string) ($qEmpreendimentoGaleria[0]->arquivo ?? '');
                 if ($primeiraImagemShare !== '') {
@@ -270,7 +270,7 @@ class ImovelController {
         $seoTitleBase = !empty($qImovel->seo_title) ? $qImovel->seo_title : $qImovel->titulo;
         
         $_SEO["active-og"]   = true;
-        $_SEO["image-share"] = $imageShareUrl ?? (IMG . 'logo-direto-na-planta-full.svg');
+        $_SEO["image-share"] = $imageShareUrl ?? (IMG . 'logo-imovel-barato.svg');
         $_SEO["title_share"] = abrevia(strip_tags($seoTitleBase), 53) . " - " . TITLE_SHORT;
         $_SEO["desc-share"]  = abrevia(html_entity_decode(strip_tags($qImovel->seo_description)), 300);
         

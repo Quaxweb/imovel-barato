@@ -2,7 +2,7 @@
 /*
 CPANEL (Cron Job) - executar 1x por dia:
 
-curl -s -o /dev/null "https://diretonaplanta.com.br/app/Cron/desativar-construtoras-periodo-gratuito.php?token=358616d883a27bdd42bc299a28e42217df059bdf0b39595f0c616f0c55cbfe7b"
+curl -s -o /dev/null "https://imovelbarato.com/app/Cron/desativar-construtoras-periodo-gratuito.php?token=358616d883a27bdd42bc299a28e42217df059bdf0b39595f0c616f0c55cbfe7b"
 
 */
 

@@ -45,7 +45,7 @@ if (!is_dir(TEMP . 'mpdf')) {
     @mkdir(TEMP . 'mpdf', 0777, true);
 }
 
-$logoSvg = ROOT_IMG . 'logo-direto-na-planta-full.svg';
+$logoSvg = ROOT_IMG . 'logo-imovel-barato.svg';
 $logoSrc = is_file($logoSvg) ? $logoSvg : (ROOT_IMG . 'logo-email.png');
 
 $emissao     = date('d/m/Y');
@@ -66,7 +66,7 @@ $mpdf = new \Mpdf\Mpdf([
 ]);
 
 $mpdf->SetTitle('Relatório Banner Publicidade #' . $id);
-$mpdf->SetHTMLFooter('<div style="font-size:8px; color:#9a9a9a; text-align:center; border-top:0.4px solid #e8dfdb; padding-top:3px;">Direto na Planta &middot; Relatório de desempenho &middot; página {PAGENO} de {nbpg}</div>');
+$mpdf->SetHTMLFooter('<div style="font-size:8px; color:#9a9a9a; text-align:center; border-top:0.4px solid #e8dfdb; padding-top:3px;">Imóvel Barato &middot; Relatório de desempenho &middot; página {PAGENO} de {nbpg}</div>');
 $mpdf->SetDisplayMode('fullpage');
 $mpdf->WriteHTML($html);
 

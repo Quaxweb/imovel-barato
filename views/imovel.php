@@ -199,9 +199,9 @@ get_header();
 							<span>Para Investidor</span>
 							<span class="differential-label__info" tabindex="0" aria-label="<?= e($tooltipParaInvestidor); ?>">
 								<svg width="15px" height="15px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-									<circle cx="12" cy="12" r="10" stroke="#ff2c50" stroke-width="1.5"/>
-									<path d="M12 17V11" stroke="#ff2c50" stroke-width="1.5" stroke-linecap="round"/>
-									<circle cx="1" cy="1" r="1" transform="matrix(1 0 0 -1 11 9)" fill="#ff2c50"/>
+									<circle cx="12" cy="12" r="10" stroke="#96be3d" stroke-width="1.5"/>
+									<path d="M12 17V11" stroke="#96be3d" stroke-width="1.5" stroke-linecap="round"/>
+									<circle cx="1" cy="1" r="1" transform="matrix(1 0 0 -1 11 9)" fill="#96be3d"/>
 								</svg>
 								<span class="differential-label__tooltip fs-12"><?= e($tooltipParaInvestidor); ?></span>
 							</span>
@@ -749,7 +749,7 @@ get_header();
 						<div class="column color-primary fs-20 pl10"> Para sua proteção: </div>
 					</div>
 
-					<p class="mb0 fs-14"> O Direto na Planta é uma plataforma de conexão. Pagamentos e negociações devem ocorrer exclusivamente com a construtora anunciante. Desconfie de solicitações de pagamento antecipado. </p>
+					<p class="mb0 fs-14"> O Imóvel Barato é uma plataforma de conexão. Pagamentos e negociações devem ocorrer exclusivamente com a construtora anunciante. Desconfie de solicitações de pagamento antecipado. </p>
 
 					<?php renderBtn([
 						'elm'   => "div",

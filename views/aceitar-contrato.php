@@ -67,7 +67,7 @@ if ($destaquesBonificados > 0) {
 }
 
 $tituloPagina 	= $tituloPagina ?? 'Aceitar Contrato';
-$logoUrl 		= $logoUrl ?? (IMG . 'logo-direto-na-planta-full.svg');
+$logoUrl 		= $logoUrl ?? (IMG . 'logo-imovel-barato.svg');
 $emissao 		= $emissao ?? data(date('Y-m-d H:i:s'), 'd/m/Y');
 $horaEmissao 	= $horaEmissao ?? data(date('Y-m-d H:i:s'), 'H:i');
 $assinaturaConfirmada = !empty($assinaturaConfirmada);
@@ -569,7 +569,7 @@ $ipUsuario 		  = trim((string) ($ipUsuario ?? ''));
 		<?php if (!empty($q->id)) : ?>
 			<header class="print-topbar">
 				<div class="print-logo">
-					<img src="<?= e($logoUrl); ?>" alt="Direto na Planta">
+					<img src="<?= e($logoUrl); ?>" alt="Imóvel Barato">
 				</div>
 				<div class="print-emissao">
 					<div><strong>Emissão:</strong> <?= e($emissao); ?></div>
@@ -634,7 +634,7 @@ $ipUsuario 		  = trim((string) ($ipUsuario ?? ''));
 								<div class="subline" style="font-size:13px; line-height:1.45;">Fazenda - CEP 88310-205</div>
 
 								<span class="section-label">Website</span>
-								<div class="section-value" style="font-size:13px; word-break: break-word;">www.diretonaplanta.com.br</div>
+								<div class="section-value" style="font-size:13px; word-break: break-word;">www.imovelbarato.com</div>
 							</div>
 						</td>
 					</tr>

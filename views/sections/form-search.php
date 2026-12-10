@@ -121,7 +121,7 @@
                             <?php
                                 renderBtn([
                                     'href'      => route('imoveis'),
-                                    'class'     => 'btn is-dark is-hover-white mt0 mb0 w100-mobile',
+                                    'class'     => 'btn is-secondary is-hover-white mt0 mb0 w100-mobile',
                                     'id'        => 'btn-search',
                                     'data_text' => 'Buscar',
                                     'text'      => 'Buscar'

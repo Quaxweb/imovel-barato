@@ -15,7 +15,7 @@
 			<br><br>
 
 			<h4 class="has-text-weight-semibold color-primary">1. Introdução</h4>
-			<p>Bem-vindo à Política de Cookies do Direto na Planta.</p>
+			<p>Bem-vindo à Política de Cookies do Imóvel Barato.</p>
 			<br>
 			<p>O objetivo deste documento é fornecer informações claras, acessíveis e transparentes sobre como utilizamos cookies e tecnologias semelhantes em nosso site e como isso impacta sua experiência de navegação.</p>
 			<br>
@@ -36,7 +36,7 @@
 			<br>
 			<p><strong>Cookies persistentes</strong><br>Permanecem armazenados no dispositivo até sua expiração ou exclusão manual.</p>
 			<br>
-			<p><strong>Cookies próprios</strong><br>Definidos diretamente pelo Direto na Planta.</p>
+			<p><strong>Cookies próprios</strong><br>Definidos diretamente pelo Imóvel Barato.</p>
 			<br>
 			<p><strong>Cookies de terceiros</strong><br>Definidos por parceiros ou serviços externos utilizados pelo portal.</p>
 
@@ -120,7 +120,7 @@
 			<br><br>
 
 			<h4 class="has-text-weight-semibold color-primary">8. Consentimento</h4>
-			<p>Ao acessar o Direto na Planta, o usuário poderá:</p>
+			<p>Ao acessar o Imóvel Barato, o usuário poderá:</p>
 			<p>- Aceitar todos os cookies<br>
 			- Recusar cookies não essenciais<br>
 			- Configurar suas preferências</p>
@@ -158,8 +158,8 @@
 			<br><br>
 
 			<h4 class="has-text-weight-semibold color-primary">13. Contato</h4>
-			<p>contato@diretonaplanta.com.br<br>
-				dpo@diretonaplanta.com.br
+			<p>contato@imovelbarato.com<br>
+				dpo@imovelbarato.com
 			</p>
 		</div>
 

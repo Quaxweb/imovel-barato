@@ -2,7 +2,7 @@
 /*
 CPANEL (Cron Job) - executar para atualizar o sitemap oficial:
 
-curl -s -o /dev/null "https://diretonaplanta.com.br/app/Cron/gerar-sitemap.php?token=91b2f59780a4aa860fd650c9566166818c001fdd453949d3d8fc9c8a486e2872&mode=json"
+curl -s -o /dev/null "https://imovelbarato.com/app/Cron/gerar-sitemap.php?token=91b2f59780a4aa860fd650c9566166818c001fdd453949d3d8fc9c8a486e2872&mode=json"
 
 
 O arquivo gerado fica em /sitemap.xml.
@@ -45,7 +45,7 @@ if (!$isCli) {
     header('X-Content-Type-Options: nosniff');
 }
 
-$canonicalBase = 'https://diretonaplanta.com.br';
+$canonicalBase = 'https://imovelbarato.com';
 $arquivoSitemapFinal = ROOT . '/sitemap.xml';
 $arquivoSitemapAtual = ROOT . '/sitemap.xml';
 $arquivoRelatorio = APP_LOGS . '/cron-sitemap-' . date('Y-m-d') . '.log';

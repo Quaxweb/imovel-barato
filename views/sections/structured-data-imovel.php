@@ -37,7 +37,7 @@ if (!empty($qEmpreendimentoGaleria) && is_array($qEmpreendimentoGaleria)) {
 }
 // Fallback: logo
 if ($imagemPrincipal === '') {
-    $imagemPrincipal = $siteUrl . '/assets/img/logo-direto-na-planta-full.svg';
+    $imagemPrincipal = $siteUrl . '/assets/img/logo-imovel-barato.svg';
 }
 
 // ─── Categoria ───

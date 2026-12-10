@@ -29,7 +29,7 @@ get_header();
 
         <div class="dashboard-page-header">
             <h1>Olá, <?= e($cliente->nome_exibicao ?? $cliente->nome); ?>!</h1>
-            <p>Bem-vindo à sua área exclusiva no <span class="color-primary">Direto na Planta.</span></p>
+            <p>Bem-vindo à sua área exclusiva no <span class="color-primary">Imóvel Barato.</span></p>
         </div>
 
         <?php if ($isAnunciante && ($cadastroIncompleto ?? false)) : ?>

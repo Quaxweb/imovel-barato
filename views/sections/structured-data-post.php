@@ -87,7 +87,7 @@ $article = [
         'name'  => EMPRESA,
         'logo'  => [
             '@type' => 'ImageObject',
-            'url'   => $siteUrl . '/assets/img/logo-direto-na-planta.svg',
+            'url'   => $siteUrl . '/assets/img/logo-imovel-barato.svg',
         ],
     ],
 ];

@@ -64,7 +64,7 @@ get_header();
                                         'elm'   => 'button',
                                         'text'  => 'Buscar',
                                         'icon'  => 'search',
-                                        'class' => 'is-dark is-hover-white mt0 mb0 w100',
+                                        'class' => 'is-secondary is-hover-white mt0 mb0 w100',
                                         'attrs' => [
                                             'type' => 'submit',
                                         ],

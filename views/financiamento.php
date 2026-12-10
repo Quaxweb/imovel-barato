@@ -130,7 +130,7 @@ get_header();
                 <p>A compra de um imóvel na planta acontece em etapas e o financiamento bancário geralmente entra nas fases finais do projeto.
                 <br>
                 <br>
-                Por isso, o <strong>Direto na Planta</strong> ajuda você a se preparar com antecedência, organizando suas informações e entendendo seu potencial de financiamento.
+                Por isso, o <strong>Imóvel Barato</strong> ajuda você a se preparar com antecedência, organizando suas informações e entendendo seu potencial de financiamento.
                 <br>
                 <br>
                 Preencha seus dados e descubra quais são as melhores possibilidades para o seu perfil, com mais clareza e segurança para tomar a melhor decisão.
@@ -146,7 +146,7 @@ get_header();
                 <div class="is-relative mt100 mt60-tablet mt0-mobile pt50 pt30-mobile pb30 pb10-mobile pl60 pl40-mobile pr30-mobile">
                     <div class="bg bg-gradient radius-md"></div>
 
-                    <h3 class="color-primary is-relative">No <strong>Direto na Planta</strong>,  ajudamos você a se preparar para o financiamento, facilitando seu acesso a instituições financeiras parceiras no <strong>momento certo da sua jornada.</strong></h3>
+                    <h3 class="color-primary is-relative">No <strong>Imóvel Barato</strong>,  ajudamos você a se preparar para o financiamento, facilitando seu acesso a instituições financeiras parceiras no <strong>momento certo da sua jornada.</strong></h3>
                 </div>
 
             </div>

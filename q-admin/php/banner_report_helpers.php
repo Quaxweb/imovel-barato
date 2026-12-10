@@ -6,7 +6,7 @@
 |--------------------------------------------------------------------------
 |
 | Funções auxiliares para montar o HTML do relatório mensal de um banner
-| de publicidade, no padrão visual da marca Direto na Planta (cor #ff2c50
+| de publicidade, no padrão visual da marca Imóvel Barato (cor #ff2c50
 | e logotipo oficial). O HTML resultante é renderizado em PDF pelo mPDF.
 |
 | USO EXCLUSIVO DO PAINEL ADMINISTRATIVO (q-admin).
@@ -231,7 +231,7 @@ table { border-collapse: collapse; }
 
 <table width="100%" cellpadding="0" cellspacing="0" style="border-bottom: 2px solid #e8dfdb; margin-bottom: 18px;">
     <tr>
-        <td width="60%" style="padding-bottom: 12px; vertical-align: middle;"><img src="' . bannerReportEscape($logoSrc) . '" alt="Direto na Planta" style="height: 42px; width: auto;"></td>
+        <td width="60%" style="padding-bottom: 12px; vertical-align: middle;"><img src="' . bannerReportEscape($logoSrc) . '" alt="Imóvel Barato" style="height: 42px; width: auto;"></td>
         <td width="40%" style="padding-bottom: 12px; vertical-align: middle; text-align: right; font-size: 10px; color: #70757f; line-height: 1.6;">
             <strong style="color: #222;">Relatório de Desempenho</strong><br>
             Emissão: ' . bannerReportEscape($emissao) . ' às ' . bannerReportEscape($horaEmissao) . '

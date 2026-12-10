@@ -35,7 +35,7 @@ get_header();
 
 		<div class="columns is-mobile is-multiline">
 			<div class="column is-7-tablet is-12-mobile is-relative">
-				<h2 class="mb40 mb30-mobile">O Direto na Planta nasce<br>de uma ideia simples:</h2>
+				<h2 class="mb40 mb30-mobile">O Imóvel Barato nasce<br>de uma ideia simples:</h2>
 
 
 				<!-- MOBILE -->
@@ -50,7 +50,7 @@ get_header();
 
 
 				<div class="has-text-centered has-text-left-tablet-only mt40-mobile">
-					<?=getImg('empresa/mulher.webp', 'cliente direto na planta', 'ml40 ml0-tablet ml0-mobile img-sofa is-relative z-index-1 is-pointer-off', null, null, 'empresa/mulher-mobile.webp', null, null, true); ?>
+					<?=getImg('empresa/mulher.webp', 'cliente imóvel barato', 'ml40 ml0-tablet ml0-mobile img-sofa is-relative z-index-1 is-pointer-off', null, null, 'empresa/mulher-mobile.webp', null, null, true); ?>
 
 					<?=getImg('empresa/mulher-linhas.webp', 'linhas', 'img1 is-hidden-mobile is-pointer-off', null, null, null, null, null, true); ?>
 				</div>
@@ -111,7 +111,7 @@ get_header();
 					<br><br>
 					Com a experiência adquirida ao longo dos anos nesse mercado, identificamos oportunidades de melhorar a forma como empreendimentos são apresentados e encontrados online.
 					<br><br>
-					Foi a partir dessa visão que nasceu o <strong>Direto na Planta</strong>, uma plataforma que une tecnologia e entendimento do setor para facilitar a jornada de busca por imóveis na planta.
+					Foi a partir dessa visão que nasceu o <strong>Imóvel Barato</strong>, uma plataforma que une tecnologia e entendimento do setor para facilitar a jornada de busca por imóveis na planta.
 				</p>
 			</div>
 		</div>
@@ -136,7 +136,7 @@ get_header();
 				</div>
 
 
-				<?php if( $MOBILE ) echo getImg('empresa/img2-mobile.webp', 'direto na planta', 'mt30 img2'); ?>
+				<?php if( $MOBILE ) echo getImg('empresa/img2-mobile.webp', 'imóvel barato', 'mt30 img2'); ?>
 
 				<div class="is-relative mt30 is-hidden-tablet">
 					<div class="line-hor"></div>
@@ -156,7 +156,7 @@ get_header();
 
 
 			<div class="column is-6 is-hidden-mobile">
-				<?php if( !$MOBILE ) echo getImg('empresa/img2.webp', 'direto na planta', 'img2', null, null, null, null, null, true); ?>	
+				<?php if( !$MOBILE ) echo getImg('empresa/img2.webp', 'imóvel barato', 'img2', null, null, null, null, null, true); ?>	
 				
 				<div class="is-relative mt40">
 					<div class="line-hor"></div>
@@ -190,7 +190,7 @@ get_header();
 
 
 				<div class="is-relative">
-					<h2>Para quem o Direto na Planta foi criado</h2>
+					<h2>Para quem o Imóvel Barato foi criado</h2>
 
 
 					<?php $ic = '<img src="'.IMG.'icons/check.svg" alt="check" loading="lazy">'; ?>
@@ -236,7 +236,7 @@ get_header();
 			<?php if( !$MOBILE ) { ?>
 
 			<div class="column is-5 is-relative">
-				<?=getImg('empresa/img3.webp', 'direto na planta', 'img3', null, null, null, null, null, true); ?>
+				<?=getImg('empresa/img3.webp', 'imóvel barato', 'img3', null, null, null, null, null, true); ?>
 			</div>
 
 			<?php } ?>
@@ -250,7 +250,7 @@ get_header();
 					com informações que fazem diferença.
 				</h2>
 
-				<p>No <strong>Direto na Planta</strong>, buscamos reunir empreendimentos que estejam alinhados com a proposta do portal, apresentando informações claras, organizadas e relevantes para o usuário.
+				<p>No <strong>Imóvel Barato</strong>, buscamos reunir empreendimentos que estejam alinhados com a proposta do portal, apresentando informações claras, organizadas e relevantes para o usuário.
 					<br><br>
 					Acreditamos que uma boa decisão começa com acesso a dados confiáveis, por isso, trabalhamos para que cada projeto seja apresentado de forma <strong>transparente e completa</strong>.
 				</p>
@@ -258,7 +258,7 @@ get_header();
 				<?php if( $MOBILE ) { ?>
 
 				<div class="is-relative">
-					<?=getImg('empresa/img3-mobile.webp', 'direto na planta', 'mt40 img3-mobile'); ?>
+					<?=getImg('empresa/img3-mobile.webp', 'imóvel barato', 'mt40 img3-mobile'); ?>
 				</div>
 
 				<?php } ?>

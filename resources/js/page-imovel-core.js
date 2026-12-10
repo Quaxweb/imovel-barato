@@ -718,7 +718,7 @@ var ICON_PIN = ASSETS + 'img/icons/pin-logo.png';
 				}
 
 				const codigoImovel    = String(imovelId).padStart(4, '0');
-				const mensagemWhats   = `Olá, me chamo ${nome} e tenho interesse neste imóvel que vi no Direto na Planta. Obrigado!!\n${pageUrl}\nDireto na Planta - ID: #${codigoImovel}`;
+				const mensagemWhats   = `Olá, me chamo ${nome} e tenho interesse neste imóvel que vi no Imóvel Barato. Obrigado!!\n${pageUrl}\nImóvel Barato - ID: #${codigoImovel}`;
 				const mensagemCodificada = encodeURIComponent(mensagemWhats);
 				const telefoneLimpo   = construtoraFone.replace(/\D/g, '');
 

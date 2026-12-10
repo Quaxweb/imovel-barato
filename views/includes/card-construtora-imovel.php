@@ -39,7 +39,7 @@
 
         <?php 
             $dt = $qConstrutora->criado;
-            $tempoPortal = 'Desde ' . get_mes(date('m', strtotime($dt))) . ' de ' . data($dt, 'Y') . ' no Direto na Planta.';
+            $tempoPortal = 'Desde ' . get_mes(date('m', strtotime($dt))) . ' de ' . data($dt, 'Y') . ' no Imóvel Barato.';
         ?>
 
         <p class="fs-10 color-d-gray mt3 mb0">

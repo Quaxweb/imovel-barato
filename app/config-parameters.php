@@ -15,7 +15,7 @@ $_param = [
 
 	'accept-cookies' 		 => 'accept-cookies-'.clean_string(TITLE_SHORT),
 	// 'logo-email' 			 => IMG.'logo-email.png',
-	'logo-email' 			 => 'https://diretonaplanta.com.br/assets/img/logo-email-mkt.png',
+	'logo-email' 			 => 'https://imovelbarato.com/assets/img/logo-email-mkt.png',
 	
 	'google-maps-key'		 		=> 'AIzaSyDO5tbykcYIL2zWrTfZOkm2HHnoHKf6QJU',
 	'google-maps-key-server-side' 	=> '',

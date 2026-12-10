@@ -80,9 +80,9 @@ if(LOCALHOST) {
 
 } else {
 
-	define('DB_NAME','diretonaplantaco_site');
-	define('DB_USER','diretonaplantaco_site');
-	define('DB_PASS','');
+	define('DB_NAME','imovelba_site');
+	define('DB_USER','imovelba_site');
+	define('DB_PASS','3Mcq&!^X2mwWDvEp');
 	define('DB_HOST','localhost');
 	define('PREFIX','adm_');
 
@@ -96,11 +96,6 @@ if(LOCALHOST) {
 	define('SEND_EMAIL', true);
 }
 
-
-// define('DB_NAME','quaxxcom_direto_na_planta');
-// define('DB_USER','quaxxcom_padrao');
-// define('DB_PASS','XHMfhXq=GIx');
-// define('DIR_BASE','/clientes/direto-na-planta');
 
 
 
@@ -353,7 +348,7 @@ define('EMPRESA', $qConfig->nome_empresa);
 define('TITLE_SHORT', 'Imóvel Barato');
 
 # DESCRIÇÃO DA EMPRESA (usada em dados estruturados Schema.org)
-define('DESCRICAO_EMPRESA', 'Portal de lançamentos imobiliários na planta em Santa Catarina. Compare empreendimentos e encontre oportunidades para morar ou investir. Apartamentos, Studios e Lofts.');
+define('DESCRICAO_EMPRESA', 'Imóvel Barato: o portal para encontrar imóveis com preço abaixo do mercado em Santa Catarina. Compare valores, descubra oportunidades em lançamentos e imóveis na planta e encontre o seu para morar ou investir. Aqui você acha.');
 
 
 # GOOGLE ANALYTICS
@@ -411,7 +406,7 @@ define('TIKTOK',$qConfig->tiktok);
 // ];
 
 
-define('PRIMARY_COLOR', '#ff2c50');
+define('PRIMARY_COLOR', '#96be3d');
 
 
 /*

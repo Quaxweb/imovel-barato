@@ -340,8 +340,8 @@ $csrfBannerCliente = $_SESSION['csrf_banner_cliente'];
 
 
 				<div class="column is-2-widescreen is-3-desktop is-3-tablet is-8-mobile pl5-mobile pt8 pt15-mobile">
-					<a href="<?=route('index'); ?>" title="Portal de Lançamentos Imobiliários - Direto na Planta">
-						<?=getImg('logo-direto-na-planta.svg', 'Portal de Lançamentos Imobiliários - Direto na Planta', 'logo is-block', null, null, null, '240', '39', false, '', 'eager'); ?>
+					<a href="<?=route('index'); ?>" title="Portal de Lançamentos Imobiliários - Imóvel Barato">
+						<?=getImg('logo-imovel-barato.svg', 'Portal de Lançamentos Imobiliários - Imóvel Barato', 'logo is-block', null, null, null, '240', '39', false, '', 'eager'); ?>
 					</a>
 				</div>
 
@@ -479,7 +479,7 @@ $csrfBannerCliente = $_SESSION['csrf_banner_cliente'];
 
 			<div class="bt-close-menu" role="button" tabindex="0" aria-label="Fechar menu" title="Fechar menu"> <i class="fa fa-times is-block" aria-hidden="true"></i> </div>
 
-			<?=getImg('logo-direto-na-planta.svg', 'Portal de Lançamentos Imobiliários - Direto na Planta', 'logo', null, null, null, '175', '29', false, '', 'eager'); ?>
+			<?=getImg('logo-imovel-barato.svg', 'Portal de Lançamentos Imobiliários - Imóvel Barato', 'logo', null, null, null, '175', '29', false, '', 'eager'); ?>
 
 
 			<?php if ($clienteAuthData['is_logged']) : ?>

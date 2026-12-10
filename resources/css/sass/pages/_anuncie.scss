@@ -7,7 +7,7 @@
     }
     
     .bg-red-grad{
-        background-image: linear-gradient(to bottom, $primary-color, #b61e38);
+        background-image: linear-gradient(to bottom, $primary-color, $secondary-color);
     }
 
     .card-plan{

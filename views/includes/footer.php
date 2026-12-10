@@ -157,7 +157,7 @@ if (!array_filter($aPagesNotShowSearch, fn($item) => strpos($_SEO['alias'] ?? ''
 
                 <!-- MOBILE -->
                 <div class="is-hidden-tablet mb60 mb20-mobile">
-                    <?=getImg('logo-direto-na-planta.svg', 'Direto na Planta', 'logo', null, null, null, '204', '33', false, 'Portal de Lançamentos Imobiliários - Direto na Planta'); ?>
+                    <?=getImg('logo-imovel-barato.svg', 'Imóvel Barato', 'logo', null, null, null, '204', '33', false, 'Portal de Lançamentos Imobiliários - Imóvel Barato'); ?>
                 </div>
                 <!-- /MOBILE -->
 
@@ -172,7 +172,7 @@ if (!array_filter($aPagesNotShowSearch, fn($item) => strpos($_SEO['alias'] ?? ''
 
                     <div class="column is-4-tablet is-12-mobile is-order-3-mobile pr0-tablet">
 
-                        <?=getImg('logo-direto-na-planta-full.svg', 'Direto na Planta', 'logo is-hidden-mobile', null, null, null, '255', '57', false, 'Portal de Lançamentos Imobiliários - Direto na Planta' ); ?>
+                        <?=getImg('logo-imovel-barato.svg', 'Imóvel Barato', 'logo is-hidden-mobile', null, null, null, '255', '57', false, 'Portal de Lançamentos Imobiliários - Imóvel Barato' ); ?>
 
                         <div class="mt70 mt30-mobile">
                             <p class="mb20 fs-16">Siga-nos nas redes sociais</p>
@@ -243,7 +243,7 @@ if (!array_filter($aPagesNotShowSearch, fn($item) => strpos($_SEO['alias'] ?? ''
                     <div class="column is-5-widescreen is-4-desktop is-4-tablet is-12-mobile"></div>
                         
                     <div class="column is-7-widescreen is-8-desktop is-8-tablet is-12-mobile direitos has-text-centered-mobile pl80 pl15-mobile is-relative">
-                        © 2026 . Direto na Planta . <br class="is-hidden-tablet">Todos os direitos reservados .
+                        © 2026 . Imóvel Barato . <br class="is-hidden-tablet">Todos os direitos reservados .
                         <a href="https://quax.com.br" target="_blank" title="QUAX - Sites & Sistemas" rel="noopener noreferrer">Desenvolvimento QUAX</a>
 
                         <div class="line-hor bg-primary"></div>

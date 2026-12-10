@@ -22,7 +22,7 @@
             @include absolute($t: -80px, $l: -100px, $z: -1);
             width: 1610px;
             height: calc(100% + 315px);
-            background-image: linear-gradient(to bottom, $primary-color, #b61e38);
+            background-image: linear-gradient(to bottom, $primary-color, $secondary-color);
         }
 
         .logo-quax{

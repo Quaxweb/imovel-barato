@@ -544,7 +544,7 @@ class AssinarContratoController {
 
                 if ($arquivoPdfFisico !== '' && is_file($arquivoPdfFisico)) {
                     $paginaAceiteHtml = buildContractAcceptancePageHtml([
-                        'logo_url' => IMG . 'logo-direto-na-planta-full.svg',
+                        'logo_url' => IMG . 'logo-imovel-barato.svg',
                         'nome_construtora' => (string) ($qConstrutora->razao_social ?? ''),
                         'nome_fantasia' => (string) ($q->nome_fantasia ?? ($qConstrutora->nome_fantasia ?? '')),
                         'nome_responsavel' => (string) ($q->nome_responsavel ?? ($qConstrutora->nome_responsavel ?? '')),
@@ -562,7 +562,7 @@ class AssinarContratoController {
                         $dadosContrato,
                         (string) $q->conteudo,
                         $arquivoPdfFisico,
-                        IMG . 'logo-direto-na-planta-full.svg',
+                        IMG . 'logo-imovel-barato.svg',
                         data($dataAceiteRegistrado ?? (string) ($q->assinado_em ?? $q->criado ?? date('Y-m-d H:i:s')), 'd/m/Y'),
                         data($dataAceiteRegistrado ?? (string) ($q->assinado_em ?? $q->criado ?? date('Y-m-d H:i:s')), 'H:i'),
                         $paginaAceiteHtml
@@ -596,7 +596,7 @@ class AssinarContratoController {
             'tokenAssinatura' => $token,
             'assinaturaConfirmada' => $assinaturaConfirmada,
             'ipUsuario'     => $ipUsuario,
-            'logoUrl'       => IMG . 'logo-direto-na-planta-full.svg',
+            'logoUrl'       => IMG . 'logo-imovel-barato.svg',
             'emissao'       => data($dataEmissao, 'd/m/Y'),
             'horaEmissao'   => data($dataEmissao, 'H:i'),
             'tituloPagina'  => 'Aceitar Contrato',

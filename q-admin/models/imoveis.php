@@ -397,11 +397,11 @@ if ($id && !empty($_GET['ativar_planta'])) {
 			<br>
 			<p>Olá, <strong>' . e($nome) . '</strong>.</p>
 			<p>Seu anúncio <strong>' . e($titulo) . '</strong> foi analisado e aprovado pela nossa equipe.</p>
-			<p>Ele já está publicado e visível no portal <strong>Direto na Planta</strong>.</p>
+			<p>Ele já está publicado e visível no portal <strong>Imóvel Barato</strong>.</p>
 			<br>
 			<p>Acesse o painel do cliente para acompanhar o desempenho do seu anúncio.</p>
 			<br>
-			<p>Atenciosamente,<br>Equipe Direto na Planta</p>
+			<p>Atenciosamente,<br>Equipe Imóvel Barato</p>
 		';
 
 		SendMailCliente($destinatario['email'], $assunto, $mensagem);

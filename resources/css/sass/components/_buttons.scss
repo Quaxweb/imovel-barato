@@ -92,16 +92,16 @@
         }
     }
 
-    // &.is-secondary{
-    //     // background: $primary-color;
-    //     color: $secondary-color;
-    //     border-color: $secondary-color;
+    &.is-secondary{
+        background: $secondary-color;
+        color: #FFF;
+        border-color: $secondary-color;
         
-    //     &:hover{
-    //        background: $secondary-color;
-    //        box-shadow: 0px 0px 0px 4px rgba($secondary-color, 0.12);
-    //     }
-    // }
+        &:hover{
+           background: $secondary-color;
+           box-shadow: 0px 0px 0px 4px rgba($secondary-color, 0.12);
+        }
+    }
 
 
     &.is-white{

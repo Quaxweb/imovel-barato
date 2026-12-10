@@ -733,7 +733,7 @@ get_barra_header();
 			<?php elseif (empty($cronJobs)): ?>
 				<div class="alert alert-warning show">Nenhum agendamento encontrado no cPanel.</div>
 			<?php else: ?>
-				<p class="mb20">Agendamentos ativos no servidor <strong>diretonaplanta.com.br</strong>:</p>
+				<p class="mb20">Agendamentos ativos no servidor <strong>imovelbarato.com</strong>:</p>
 				<div class="table-responsive">
 					<table class="table table-striped table-hover">
 						<thead>

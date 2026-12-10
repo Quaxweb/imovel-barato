@@ -26,7 +26,7 @@ if (!function_exists('buildContractPdfFileName')) {
 			}
 		}
 
-		return 'Contrato Direto na Planta - ' . $nomeFantasia . ' - ' . $idContrato . $sufixoData . '.pdf';
+		return 'Contrato Imóvel Barato - ' . $nomeFantasia . ' - ' . $idContrato . $sufixoData . '.pdf';
 	}
 }
 
@@ -179,7 +179,7 @@ if (!function_exists('buildContractPlanPresentation')) {
 
 if (!function_exists('buildContractAcceptancePageHtml')) {
 	function buildContractAcceptancePageHtml(array $dadosAceite): string {
-		$logoUrl = (string) ($dadosAceite['logo_url'] ?? (IMG . 'logo-direto-na-planta-full.svg'));
+		$logoUrl = (string) ($dadosAceite['logo_url'] ?? (IMG . 'logo-imovel-barato.svg'));
 		$nomeResponsavel = trim((string) ($dadosAceite['nome_responsavel'] ?? ''));
 		if ($nomeResponsavel === '') {
 			$nomeResponsavel = '-';
@@ -266,7 +266,7 @@ if (!function_exists('buildContractAcceptancePageHtml')) {
 <table width="100%" cellpadding="0" cellspacing="0" style="font-family: Arial, Helvetica, sans-serif; color: #222; border-top: 4px solid #ff2c50; margin-top: 6px; padding-top: 22px;">
 	<tr>
 		<td align="center" style="padding-bottom: 64px;">
-			<img src="' . e($logoUrl) . '" alt="Direto na Planta" style="height: 44px; width: auto; display: block; margin: 0 auto 30px;">
+			<img src="' . e($logoUrl) . '" alt="Imóvel Barato" style="height: 44px; width: auto; display: block; margin: 0 auto 30px;">
 			<div style="font-size: 12px; letter-spacing: .22em; text-transform: uppercase; color: #6d6d6d; margin-bottom: 8px;">Registro de aceite digital</div>
 		</td>
 	</tr>
@@ -294,7 +294,7 @@ if (!function_exists('buildContractAcceptancePageHtml')) {
 		</td>
 	</tr>
 	<tr>
-		<td style="padding-top: 28px; border-top: 1px solid #ece7e4; text-align: center; font-size: 10px; color: #9b9b9b;">Documento auditável gerado pelo sistema Direto na Planta.</td>
+		<td style="padding-top: 28px; border-top: 1px solid #ece7e4; text-align: center; font-size: 10px; color: #9b9b9b;">Documento auditável gerado pelo sistema Imóvel Barato.</td>
 	</tr>
 </table>';
 	}
@@ -383,7 +383,7 @@ table { border-collapse: collapse; }
 <body>
 <table width="100%" cellpadding="0" cellspacing="0" style="border-bottom: 2px solid #e8dfdb; margin-bottom: 14px;">
 	<tr>
-		<td width="65%" style="padding-bottom: 10px; vertical-align: middle;"><img src="' . e($logoUrl) . '" alt="Direto na Planta" style="height: 46px; width: auto; display: block;"></td>
+		<td width="65%" style="padding-bottom: 10px; vertical-align: middle;"><img src="' . e($logoUrl) . '" alt="Imóvel Barato" style="height: 46px; width: auto; display: block;"></td>
 		<td width="35%" style="padding-bottom: 10px; vertical-align: middle; text-align: right; font-size: 10px; color: #70757f; line-height: 1.5;"><strong style="color: #222;">Emissão:</strong> ' . e($emissao) . ' às ' . e($horaEmissao) . '</td>
 	</tr>
 </table>
@@ -422,7 +422,7 @@ table { border-collapse: collapse; }
 				<tr><td style="font-size: 11px; font-weight: bold; padding-bottom: 3px;">Av. Sete de Setembro, 1439 - Sala 107</td></tr>
 				<tr><td style="font-size: 10px; color: #70757f; padding-bottom: 14px;">Fazenda - CEP 88310-205</td></tr>
 				<tr><td style="font-size: 10px; font-weight: bold; color: #70757f; text-transform: uppercase; padding-bottom: 4px;">Website</td></tr>
-				<tr><td style="font-size: 11px; font-weight: bold;">www.diretonaplanta.com.br</td></tr>
+				<tr><td style="font-size: 11px; font-weight: bold;">www.imovelbarato.com</td></tr>
 			</table>
 		</td>
 	</tr>

@@ -26,7 +26,7 @@ class ConstrutoraMailer {
                 <li>Acesse <a href="' . HTTP . '/entrar">' . HTTP . '/entrar</a></li>
                 <li>Em seguida, clique em <strong>"Esqueci a minha senha"</strong> e insira seu e-mail de cadastro, depois clique em <strong>"Enviar"</strong>.</li>
                 <li>Você receberá um e-mail com um link para definir sua senha de acesso. Recomendamos usar um bloco de notas para anotar a senha na hora de acessar.</li>
-                <li>Entre novamente em <strong>diretonaplanta.com.br/entrar</strong> e, em seguida, insira seu e-mail e a senha escolhida.</li>
+                <li>Entre novamente em <strong>imovelbarato.com/entrar</strong> e, em seguida, insira seu e-mail e a senha escolhida.</li>
             </ol>
             <p>Fique atento: o código para a criação da nova senha é temporário e dura apenas <strong>5 minutos</strong>. Se não houver definição da senha dentro do prazo estabelecido, será necessário refazer os passos e criar um novo link.</p>
         ';
@@ -138,7 +138,7 @@ class ConstrutoraMailer {
 
                     ' . $blocoVencimento . '
 
-                <p><strong style="color:' . PRIMARY_COLOR . ';">CANCELAMENTO:</strong><br>O cancelamento não ocorre automaticamente. Para cancelar, é necessário solicitar cancelamento para o e-mail <a href="mailto:cancelamento@diretonaplanta.com.br">cancelamento@diretonaplanta.com.br</a>.</p>
+                <p><strong style="color:' . PRIMARY_COLOR . ';">CANCELAMENTO:</strong><br>O cancelamento não ocorre automaticamente. Para cancelar, é necessário solicitar cancelamento para o e-mail <a href="mailto:cancelamento@imovelbarato.com">cancelamento@imovelbarato.com</a>.</p>
 
                 <p style="margin:28px 0;">
                     <a href="' . e($aceiteUrl) . '" style="background:' . PRIMARY_COLOR . ';color:#fff;padding:14px 22px;text-decoration:none;border-radius:4px;width:100%;box-sizing:border-box;text-align:center;font-size:1.25em;font-weight:bold;display:inline-block;">ACEITAR CONTRATO</a>

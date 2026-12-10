@@ -35,9 +35,9 @@ get_header();
 <section class="page-anuncie">
 	<div class="wrap">
 
-        <div aria-label="Por que anunciar no Direto na Planta?">
+        <div aria-label="Por que anunciar no Imóvel Barato?">
 
-            <h2>Por que anunciar<br class="is-hidden-tablet"> no Direto na Planta?</h2>
+            <h2>Por que anunciar<br class="is-hidden-tablet"> no Imóvel Barato?</h2>
 
             <div class="columns is-mobile is-multiline is-variable is-2 mt50 mt30-tablet mt20-mobile">
                 <div class="column is-3-widescreen is-3-desktop is-6-tablet is-12-mobile">
@@ -209,11 +209,11 @@ get_header();
 
 
 
-        <div aria-label="Benefícios de Anunciar no Direto na Planta">
+        <div aria-label="Benefícios de Anunciar no Imóvel Barato">
 
             <h2 class="mt50 mt90-mobile">Benefícios para o anunciante</h2>
 
-            <p>Anunciar no <strong>Direto na Planta</strong> é mais do que ganhar visibilidade, é ampliar sua presença digital e gerar novas oportunidades de negócio.</p>
+            <p>Anunciar no <strong>Imóvel Barato</strong> é mais do que ganhar visibilidade, é ampliar sua presença digital e gerar novas oportunidades de negócio.</p>
             <p>Com o portal, seu anúncio se conecta a compradores com interesse real, fortalece sua estratégia comercial e acompanha os resultados de forma clara e organizada.</p>
 
 
@@ -344,7 +344,7 @@ get_header();
 
             <div class="column is-7-tablet is-12-mobile is-relative">
                 <p>
-                Preencha seus dados e conheça como o <strong>Direto na Planta</strong><br class="is-hidden-mobile"> pode gerar novas oportunidades para o seu negócio.
+                Preencha seus dados e conheça como o <strong>Imóvel Barato</strong><br class="is-hidden-mobile"> pode gerar novas oportunidades para o seu negócio.
                 </p> 
 
                 <?=getImg('anuncie/anuncie-agora.webp', '', 'img1 is-hidden-mobile', null, null, null, null, null, true); ?>

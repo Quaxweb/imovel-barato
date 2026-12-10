@@ -142,27 +142,27 @@ if (!function_exists('buildBannerPosicoesVisualHtml')) {
 
         $meta = [
             $T => [
-                'pagina' => 'home', 'pagina_nome' => 'Página inicial', 'url' => 'diretonaplanta.com.br',
+                'pagina' => 'home', 'pagina_nome' => 'Página inicial', 'url' => 'imovelbarato.com',
                 'local' => 'No topo da home, logo abaixo do menu de navegação.',
                 'comportamento' => 'Exibe 1 banner por vez (sorteado quando há vários ativos).',
             ],
             $D => [
-                'pagina' => 'home', 'pagina_nome' => 'Página inicial', 'url' => 'diretonaplanta.com.br',
+                'pagina' => 'home', 'pagina_nome' => 'Página inicial', 'url' => 'imovelbarato.com',
                 'local' => 'Na seção central da home, com dois banners lado a lado.',
                 'comportamento' => 'Mostra 2 banners ao mesmo tempo; com 3+ ativos, sorteia 2 por carregamento.',
             ],
             $B => [
-                'pagina' => 'home', 'pagina_nome' => 'Página inicial', 'url' => 'diretonaplanta.com.br',
+                'pagina' => 'home', 'pagina_nome' => 'Página inicial', 'url' => 'imovelbarato.com',
                 'local' => 'Na parte inferior da home, logo antes do rodapé.',
                 'comportamento' => 'Exibe 1 banner por vez (sorteado quando há vários ativos).',
             ],
             $F => [
-                'pagina' => 'financiamento', 'pagina_nome' => 'Página de Financiamento', 'url' => 'diretonaplanta.com.br/financiamento',
+                'pagina' => 'financiamento', 'pagina_nome' => 'Página de Financiamento', 'url' => 'imovelbarato.com/financiamento',
                 'local' => 'No topo da página de Financiamento, acima do conteúdo.',
                 'comportamento' => 'Público segmentado: visitantes interessados em financiamento.',
             ],
             $I => [
-                'pagina' => 'imoveis', 'pagina_nome' => 'Listagem de Imóveis', 'url' => 'diretonaplanta.com.br/imoveis',
+                'pagina' => 'imoveis', 'pagina_nome' => 'Listagem de Imóveis', 'url' => 'imovelbarato.com/imoveis',
                 'local' => 'Intercalado entre os imóveis da listagem, a cada 5 anúncios.',
                 'comportamento' => 'Pode ser segmentado por cidade, bairro e nº de quartos.',
             ],

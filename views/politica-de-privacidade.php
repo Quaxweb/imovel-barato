@@ -16,21 +16,21 @@
 
 			<h4 class="has-text-weight-semibold color-primary">1. Identificação do controlador</h4>
 
-			<p> Esta Política de Privacidade aplica-se ao portal Direto na Planta, operado por:</p> <br>
+			<p> Esta Política de Privacidade aplica-se ao portal Imóvel Barato, operado por:</p> <br>
 
 			<p>QUAX Serviços de Apoio Administrativo e Preparo de Documentos Ltda.<br>
 
 			CNPJ: 13.314.895/0001-80<br>
 			Endereço: Av. Sete de Setembro, 1439 - Sala 107, Fazenda, Itajaí/SC<br>
-			E-mail: contato@diretonaplanta.com.br<br><br>
+			E-mail: contato@imovelbarato.com<br><br>
 
 			Para assuntos relacionados à proteção de dados:<br>
-			dpo@diretonaplanta.com.br</p>
+			dpo@imovelbarato.com</p>
 
 			<br><br>
 
 			<h4 class="has-text-weight-semibold color-primary">2. Objetivo desta Política</h4>
-			<p>Esta Política tem como objetivo explicar, de forma clara e transparente, como os dados pessoais dos usuários são coletados, utilizados, armazenados, compartilhados e protegidos no uso do portal Direto na Planta, em conformidade com a Lei Geral de Proteção de Dados (LGPD).</p>
+			<p>Esta Política tem como objetivo explicar, de forma clara e transparente, como os dados pessoais dos usuários são coletados, utilizados, armazenados, compartilhados e protegidos no uso do portal Imóvel Barato, em conformidade com a Lei Geral de Proteção de Dados (LGPD).</p>
 
 			<br><br>
 
@@ -92,7 +92,7 @@
 
 
 			<h4 class="has-text-weight-semibold color-primary">6. Funcionamento do portal e uso dos dados</h4>
-			<p>O Direto na Planta atua como um ambiente digital que organiza informações sobre empreendimentos imobiliários na planta.</p>
+			<p>O Imóvel Barato atua como um ambiente digital que organiza informações sobre empreendimentos imobiliários na planta.</p>
 			<br>
 			<p>Ao utilizar o portal, o usuário poderá:</p>
 			<p>- Demonstrar interesse em empreendimentos<br>
@@ -173,13 +173,13 @@
 			- Revogar o consentimento<br>
 			- Solicitar portabilidade dos dados</p>
 			<br>
-		Solicitações podem ser feitas pelo e-mail: dpo@diretonaplanta.com.br</p>
+		Solicitações podem ser feitas pelo e-mail: dpo@imovelbarato.com</p>
 
 			<br><br>
 
 
 			<h4 class="has-text-weight-semibold color-primary">13. Limitação de responsabilidade</h4>
-			<p>O Direto na Planta atua exclusivamente como portal de divulgação de empreendimentos imobiliários.</p>
+			<p>O Imóvel Barato atua exclusivamente como portal de divulgação de empreendimentos imobiliários.</p>
 			<p>Não garantimos:</p>
 			<p>- Exatidão das informações dos empreendimentos<br>
 			- Valores anunciados<br>
@@ -196,7 +196,7 @@
 			<p>- Autoriza o compartilhamento de seus dados<br>
 			- Concorda em ser contatado por construtoras, parceiros e corretores anunciantes<br>
 			- Reconhece o uso comercial das informações fornecidas</p>
-			<p>O usuário declara ciência de que seus dados poderão ser utilizados também pelo próprio portal Direto na Planta para fins de comunicação, marketing e relacionamento.</p>
+			<p>O usuário declara ciência de que seus dados poderão ser utilizados também pelo próprio portal Imóvel Barato para fins de comunicação, marketing e relacionamento.</p>
 			<p>O portal não se responsabiliza pela forma de contato realizada por terceiros.</p>
 
 			<br><br>
@@ -208,7 +208,7 @@
 			- Poderão ser utilizados para análise de perfil<br>
 			- Poderão gerar contato comercial</p>
 			<br>
-			<p>O Direto na Planta não:</p>
+			<p>O Imóvel Barato não:</p>
 			<p>- Concede crédito<br>
 			- Garante aprovação de financiamento<br>
 			- Define condições financeiras</p>
@@ -232,8 +232,8 @@
 
 			<h4 class="has-text-weight-semibold color-primary">18. Contato</h4>
 			<p>Para dúvidas ou solicitações:</p>
-		<p>contato@diretonaplanta.com.br<br>
-		dpo@diretonaplanta.com.br</p>
+		<p>contato@imovelbarato.com<br>
+		dpo@imovelbarato.com</p>
 		</div>
 
 		<br>

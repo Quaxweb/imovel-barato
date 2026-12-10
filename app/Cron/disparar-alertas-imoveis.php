@@ -2,7 +2,7 @@
 /*
 CPANEL (Cron Job) - executar 1x por dia:
 
-curl -s -o /dev/null "https://diretonaplanta.com.br/app/Cron/disparar-alertas-imoveis.php?token=664bfcebbf3bd3e6c78978004f6695a136cae77dc93fb4e0cf37f3747854386c"
+curl -s -o /dev/null "https://imovelbarato.com/app/Cron/disparar-alertas-imoveis.php?token=664bfcebbf3bd3e6c78978004f6695a136cae77dc93fb4e0cf37f3747854386c"
 
 */
 

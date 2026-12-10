@@ -15,13 +15,13 @@
             <br><br>
 
             <h4 class="has-text-weight-semibold color-primary">1. Aceitação dos Termos</h4>
-            <p>Ao acessar e utilizar o portal Direto na Planta, o usuário declara que leu, compreendeu e concorda integralmente com estes Termos de Uso.</p>
+            <p>Ao acessar e utilizar o portal Imóvel Barato, o usuário declara que leu, compreendeu e concorda integralmente com estes Termos de Uso.</p>
             <p>Caso não concorde com qualquer disposição, o uso do portal deve ser imediatamente interrompido.</p>
 
             <br><br>
 
             <h4 class="has-text-weight-semibold color-primary">2. Natureza da Plataforma</h4>
-            <p>O Direto na Planta é um portal digital de divulgação de empreendimentos imobiliários na planta, com o objetivo de organizar informações, facilitar a busca e aproximar usuários de construtoras.</p>
+            <p>O Imóvel Barato é um portal digital de divulgação de empreendimentos imobiliários na planta, com o objetivo de organizar informações, facilitar a busca e aproximar usuários de construtoras.</p>
             <p>O portal não atua como:</p>
             <p>- Imobiliária<br>
             - Corretora de imóveis<br>
@@ -52,14 +52,14 @@
             - Possui capacidade legal para fornecê-las<br>
             - Está ciente do uso dessas informações</p>
             <br>
-            <p>O Direto na Planta não se responsabiliza por dados incorretos inseridos pelo usuário.</p>
+            <p>O Imóvel Barato não se responsabiliza por dados incorretos inseridos pelo usuário.</p>
 
             <br><br>
 
             <h4 class="has-text-weight-semibold color-primary">5. Informações dos empreendimentos</h4>
             <p>Todas as informações apresentadas no portal são fornecidas por construtoras ou parceiros corretores imobiliários.</p>
             <br>
-            <p>O Direto na Planta não garante:</p>
+            <p>O Imóvel Barato não garante:</p>
             <p>- Exatidão das informações<br>
             - Atualização em tempo real<br>
             - Disponibilidade de unidades<br>
@@ -80,7 +80,7 @@
             - Imagens e materiais utilizados<br>
             - Veracidade dos dados</p>
             <br>
-            <p>O Direto na Planta não realiza controle editorial prévio sobre os conteúdos publicados.</p>
+            <p>O Imóvel Barato não realiza controle editorial prévio sobre os conteúdos publicados.</p>
 
             <br><br>
 
@@ -93,7 +93,7 @@
             - Divulgar valores irreais (“preço isca”)</p>
             <br>
             <p>Os anunciantes são responsáveis por manter as informações atualizadas, incluindo disponibilidade das unidades.</p>
-            <p>O Direto na Planta não garante a disponibilidade dos imóveis anunciados.</p>
+            <p>O Imóvel Barato não garante a disponibilidade dos imóveis anunciados.</p>
             <p>Não é permitida a duplicação indevida de anúncios com o objetivo de manipular visibilidade ou resultados de busca.</p>
             <p>Anúncios distintos de um mesmo empreendimento são permitidos quando representarem diferentes tipologias, plantas ou unidades.</p>
 
@@ -106,14 +106,14 @@
             - Não compartilhará os dados com terceiros sem base legal<br>
             - Não fará uso abusivo, excessivo ou inadequado dos contatos</p>
             <br>
-            <p>O Direto na Planta não se responsabiliza pela conduta dos anunciantes após o recebimento dos leads.</p>
+            <p>O Imóvel Barato não se responsabiliza pela conduta dos anunciantes após o recebimento dos leads.</p>
 
             <br><br>
 
             <h4 class="has-text-weight-semibold color-primary">9. Geração de leads e contato comercial</h4>
             <p>Ao preencher formulários no portal, o usuário:</p>
             <p>- Autoriza o compartilhamento de seus dados<br>
-            - Concorda em ser contatado por construtoras, parceiros, corretores imobiliários e pelo próprio portal Direto na Planta<br>
+            - Concorda em ser contatado por construtoras, parceiros, corretores imobiliários e pelo próprio portal Imóvel Barato<br>
             - Autoriza o recebimento de comunicações comerciais, informativas e promocionais por e-mail, telefone, WhatsApp ou outros meios de contato fornecidos<br>
             - Reconhece o uso de seus dados para fins de marketing, relacionamento e campanhas do portal</p>
             <br>
@@ -127,7 +127,7 @@
             <br><br>
 
             <h4 class="has-text-weight-semibold color-primary">10. Financiamento imobiliário</h4>
-            <p>O Direto na Planta poderá disponibilizar funcionalidades relacionadas a financiamento.</p>
+            <p>O Imóvel Barato poderá disponibilizar funcionalidades relacionadas a financiamento.</p>
             <br>
             <p>Entretanto:</p>
             <p>- Não concede crédito<br>
@@ -148,7 +148,7 @@
             - Espaços publicitários<br>
             - Visibilidade dentro da plataforma</p>
             <br>
-            <p>O Direto na Planta não garante:</p>
+            <p>O Imóvel Barato não garante:</p>
             <p>- Geração de leads<br>
             - Volume de acessos<br>
             - Resultados comerciais<br>
@@ -159,7 +159,7 @@
             <br><br>
 
             <h4 class="has-text-weight-semibold color-primary">11.1 Ordenação de anúncios e visibilidade</h4>
-            <p>O Direto na Planta poderá adotar critérios técnicos, comerciais e estratégicos para definição da ordem de exibição dos anúncios.</p>
+            <p>O Imóvel Barato poderá adotar critérios técnicos, comerciais e estratégicos para definição da ordem de exibição dos anúncios.</p>
             <p>A visibilidade dos empreendimentos poderá variar conforme:</p>
             <p>- Plano contratado pelo anunciante<br>
             - Contratação de recursos adicionais de destaque<br>
@@ -185,7 +185,7 @@
             <h4 class="has-text-weight-semibold color-primary">13. Publicidade e anúncios de terceiros</h4>
             <p>O portal poderá exibir anúncios de terceiros.</p>
             <br>
-            <p>O Direto na Planta:</p>
+            <p>O Imóvel Barato:</p>
             <p>- Não se responsabiliza pelo conteúdo dos anúncios<br>
             - Não valida produtos ou serviços anunciados<br>
             - Não garante resultados das campanhas</p>
@@ -209,7 +209,7 @@
             <p>O portal poderá utilizar serviços de terceiros para funcionamento da plataforma.</p>
             <br>
             <p>Os serviços do portal poderão envolver o uso de ferramentas de terceiros, incluindo plataformas de análise de dados, marketing e automação, podendo haver tratamento de dados por essas tecnologias.</p>
-            <p>O Direto na Planta não se responsabiliza por:</p>
+            <p>O Imóvel Barato não se responsabiliza por:</p>
             <p>- Falhas técnicas externas<br>
             - Indisponibilidade de serviços<br>
             - Imprecisão de dados fornecidos por terceiros</p>
@@ -217,7 +217,7 @@
             <br><br>
 
             <h4 class="has-text-weight-semibold color-primary">16. Disponibilidade da plataforma</h4>
-            <p>O Direto na Planta não garante:</p>
+            <p>O Imóvel Barato não garante:</p>
             <p>- Funcionamento contínuo<br>
             - Ausência de falhas<br>
             - Disponibilidade ininterrupta</p>
@@ -230,7 +230,7 @@
             <br><br>
 
             <h4 class="has-text-weight-semibold color-primary">17. Penalidades</h4>
-            <p>O Direto na Planta poderá, a qualquer momento:</p>
+            <p>O Imóvel Barato poderá, a qualquer momento:</p>
             <p>- Remover anúncios<br>
             - Suspender usuários<br>
             - Restringir acessos<br>
@@ -240,7 +240,7 @@
             <p>- Violação destes Termos<br>
             - Uso indevido da plataforma<br>
             - Risco ao funcionamento do sistema</p>
-            <p>O Direto na Planta poderá, a seu exclusivo critério, remover conteúdos, restringir funcionalidades ou encerrar contas sempre que identificar riscos à segurança, uso indevido da plataforma ou descumprimento das regras estabelecidas.</p>
+            <p>O Imóvel Barato poderá, a seu exclusivo critério, remover conteúdos, restringir funcionalidades ou encerrar contas sempre que identificar riscos à segurança, uso indevido da plataforma ou descumprimento das regras estabelecidas.</p>
 
             <br><br>
 
@@ -258,8 +258,8 @@
 
             <h4 class="has-text-weight-semibold color-primary">20. Contato</h4>
             <p>Para dúvidas ou solicitações:</p>
-            <p>contato@diretonaplanta.com.br
-                <br>dpo@diretonaplanta.com.br
+            <p>contato@imovelbarato.com
+                <br>dpo@imovelbarato.com
             </p>
 
 		</div>

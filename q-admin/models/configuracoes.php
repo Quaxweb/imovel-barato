@@ -290,7 +290,7 @@ if (isset($_GET['gerar_llms_txt']) && $_GET['gerar_llms_txt'] == 1) {
 			'financiamento'  => 'Simulador de financiamento imobiliário com cálculo de parcelas.',
 		],
 		'📄 Institucional' => [
-			'empresa'                 => 'Sobre a Direto na Planta — história, missão e valores.',
+			'empresa'                 => 'Sobre a Imóvel Barato — história, missão e valores.',
 			'contato'                 => 'Fale conosco — formulário de contato.',
 			'politica-de-privacidade' => 'Política de privacidade e proteção de dados.',
 			'politica-de-cookies'     => 'Política de uso de cookies.',
@@ -313,7 +313,7 @@ if (isset($_GET['gerar_llms_txt']) && $_GET['gerar_llms_txt'] == 1) {
 		}
 
 		$baseUrl = HTTP;
-		$titulo  = EMPRESA ?: 'Direto na Planta';
+		$titulo  = EMPRESA ?: 'Imóvel Barato';
 
 		$out  = "# {$titulo}\n\n";
 		$out .= "> Portal imobiliário — imóveis na planta, empreendimentos, construtoras e blog.\n\n";
@@ -358,7 +358,7 @@ if (isset($_GET['gerar_llms_txt']) && $_GET['gerar_llms_txt'] == 1) {
 				$cleanUrl = trim(str_replace('//', '/', $cleanUrl), '/');
 				$url = ($key === 'index') ? rtrim($baseUrl, '/') . '/' : rtrim($baseUrl, '/') . '/' . $cleanUrl;
 				$title = $page->titulo ?: $key;
-				$desc = !empty($page->description) ? $page->description : 'Página pública do Direto na Planta.';
+				$desc = !empty($page->description) ? $page->description : 'Página pública do Imóvel Barato.';
 
 				$out .= "- [{$title}]({$url}): {$desc}\n";
 			}
@@ -402,7 +402,7 @@ if($_GET['gerar_robots_txt']=='erro') {
 if (isset($_GET['gerar_robots_txt']) && $_GET['gerar_robots_txt'] == 1) {
 
 	try {
-		$out  = "# robots.txt — Direto na Planta\n";
+		$out  = "# robots.txt — Imóvel Barato\n";
 		$out .= "# Gerado em " . date('Y-m-d H:i:s') . "\n\n";
 		$out .= "User-agent: *\n";
 		$out .= "Allow: /\n\n";

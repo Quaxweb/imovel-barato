@@ -72,7 +72,7 @@ function get_header_gestor() {
 	$_html[] = '		<meta charset="utf-8" />';
 	$_html[] = '		<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">';
 	$_html[] = '		<meta name="robots" content="noindex,nofollow" />';
-	$_html[] = '		<title>Dashboard - Direto na Planta</title>';
+	$_html[] = '		<title>Dashboard - Imóvel Barato</title>';
 	$_html[] = '		<link rel="icon" href="'.ASSETS_GESTOR.'img/favicon.ico" type="image/x-icon">';
 	$_html[] = '		<link rel="shortcut icon" type="image/x-icon" href="'.ASSETS_GESTOR.'img/favicon.ico">';
 	$_html[] = '		<script type="text/javascript"> var HTTP_GESTOR = \''.HTTP_GESTOR.'\'</script>';
@@ -110,7 +110,7 @@ function get_header_gestor() {
 	$_html[] = '		<nav class="navbar navbar-inverse navbar-fixed-top noPrint " role="navigation">';
 	$_html[] = '			<div class="container-fluid">';
 	$_html[] = '				<div class="navbar-header waypoint animation_left_d1 animated">';
-	$_html[] = '  					<img src="'.ASSETS_GESTOR.'img/logo-direto-na-planta-full-light.svg" class="logo-gestor" alt="Direto na Planta">';
+	$_html[] = '  					<img src="'.ASSETS_GESTOR.'img/logo-imovel-barato-light.svg" class="logo-gestor" alt="Imóvel Barato">';
 	$_html[] = '					<button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">';
 	$_html[] = '						<span class="sr-only">Toggle navigation</span>';
 	$_html[] = '						<span class="icon-bar"></span>';
@@ -118,7 +118,7 @@ function get_header_gestor() {
 	$_html[] = '						<span class="icon-bar"></span>';
 	$_html[] = '					</button>';
 	$_html[] = '					<a class="showMenu"><i class="fa fa-bars" aria-hidden="true"></i></a>';
-	$_html[] = '					<a class="navbar-brand">Dashboard - Direto na Planta</a>';
+	$_html[] = '					<a class="navbar-brand">Dashboard - Imóvel Barato</a>';
 	$_html[] = '				</div>';
 
 	$_html[] = '				<div class="navbar-collapse collapse">';
@@ -684,7 +684,7 @@ if (!function_exists('gerarContratoConstrutora')) {
 			$dadosContrato,
 			$conteudoContrato,
 			$arquivoPdfFisico,
-			ASSETS_GESTOR . 'img/logo-direto-na-planta-full.svg',
+			ASSETS_GESTOR . 'img/logo-imovel-barato.svg',
 			data(date('Y-m-d H:i:s'), 'd/m/Y'),
 			data(date('Y-m-d H:i:s'), 'H:i')
 		);

@@ -185,7 +185,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 								</div>
 
 								<br>
-								<h1>Direto na Planta</h1>
+								<h1>Imóvel Barato</h1>
 								<p class="text-center">Por favor, digite seus dados de login.</p>
 								<br>
 

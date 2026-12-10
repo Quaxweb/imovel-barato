@@ -1,7 +1,7 @@
 <div class="banner-promo is-junte-se mt110 mt80-tablet mt70-mobile mb50">
     <div class="wrap pl60 pl40-tablet pt40 pt30-tablet pl40-mobile pr40-mobile is-relative has-text-centered-mobile">
 
-        <h2 class="mb15 mb10-tablet">Faça parte do<br class="is-hidden-tablet"> Direto na Planta</h2>
+        <h2 class="mb15 mb10-tablet">Faça parte do<br class="is-hidden-tablet"> Imóvel Barato</h2>
 
         <div class="columns mb0-mobile">
             <div class="column is-8 pl0-mobile pr0-mobile">

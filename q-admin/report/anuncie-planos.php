@@ -6,7 +6,7 @@
 |--------------------------------------------------------------------------
 |
 | Gera um PDF com os planos de anúncio disponíveis no portal,
-| no padrão visual da marca Direto na Planta (cor #ff2c50 e logotipo).
+| no padrão visual da marca Imóvel Barato (cor #ff2c50 e logotipo).
 | Acessar via: /q-admin/report/anuncie-planos.php
 |
 */
@@ -42,7 +42,7 @@ $white     = '#ffffff';
 $border    = '#e8dfdb';
 
 // ── Logo ────────────────────────────────────────────────────────────────
-$logoSvg = ROOT_IMG . 'logo-direto-na-planta-full.svg';
+$logoSvg = ROOT_IMG . 'logo-imovel-barato.svg';
 $logoEmail = ROOT_IMG . 'logo-email.png';
 $logoSrc = is_file($logoSvg) ? $logoSvg : $logoEmail;
 
@@ -286,7 +286,7 @@ table { border-collapse: collapse; }
 <table width="100%" cellpadding="0" cellspacing="0" style="border-bottom: 2px solid ' . $border . '; margin-bottom: 16px;">
     <tr>
         <td width="55%" style="padding-bottom: 10px; vertical-align: middle;">
-            <img src="' . apEsc($logoSrc) . '" alt="Direto na Planta" style="height: 38px; width: auto;">
+            <img src="' . apEsc($logoSrc) . '" alt="Imóvel Barato" style="height: 38px; width: auto;">
         </td>
         <td width="45%" style="padding-bottom: 10px; vertical-align: middle; text-align: right; font-size: 9px; color: ' . $gray . '; line-height: 1.6;">
             <strong style="color: #222; font-size: 14px;">Planos de Anúncio</strong><br>
@@ -299,7 +299,7 @@ table { border-collapse: collapse; }
 <table width="100%" cellpadding="0" cellspacing="0" style="margin-bottom: 16px;">
     <tr>
         <td style="border-left: 4px solid ' . $primary . '; padding: 2px 0 2px 12px;">
-            <div style="font-size: 9px; text-transform: uppercase; letter-spacing: .12em; color: ' . $primary . '; font-weight: bold; padding-bottom: 2px;">Direto na Planta</div>
+            <div style="font-size: 9px; text-transform: uppercase; letter-spacing: .12em; color: ' . $primary . '; font-weight: bold; padding-bottom: 2px;">Imóvel Barato</div>
             <div style="font-size: 18px; font-weight: bold; color: #1a1f2e;">Escolha o plano ideal para sua construtora</div>
         </td>
     </tr>
@@ -309,7 +309,7 @@ table { border-collapse: collapse; }
 <table width="100%" cellpadding="0" cellspacing="0" style="margin-bottom: 16px;">
     <tr>
         <td style="padding-bottom: 8px;">
-            <div class="section-title" style="color: ' . $primary . ';">Por que anunciar no Direto na Planta?</div>
+            <div class="section-title" style="color: ' . $primary . ';">Por que anunciar no Imóvel Barato?</div>
         </td>
     </tr>
 </table>
@@ -350,8 +350,8 @@ $mpdf = new \Mpdf\Mpdf([
     'default_font'  => 'Arial',
 ]);
 
-$mpdf->SetTitle('Planos de Anúncio - Direto na Planta');
-$mpdf->SetHTMLFooter('<div style="font-size:8px; color:#9a9a9a; text-align:center; border-top:0.4px solid #e8dfdb; padding-top:3px;">Direto na Planta &middot; Planos de Anúncio &middot; página {PAGENO} de {nbpg}</div>');
+$mpdf->SetTitle('Planos de Anúncio - Imóvel Barato');
+$mpdf->SetHTMLFooter('<div style="font-size:8px; color:#9a9a9a; text-align:center; border-top:0.4px solid #e8dfdb; padding-top:3px;">Imóvel Barato &middot; Planos de Anúncio &middot; página {PAGENO} de {nbpg}</div>');
 $mpdf->SetDisplayMode('fullpage');
 $mpdf->WriteHTML($html);
 
@@ -360,5 +360,5 @@ while (ob_get_level() > 0) {
     ob_end_clean();
 }
 
-$mpdf->Output('Planos de Anuncio - Direto na Planta.pdf', \Mpdf\Output\Destination::INLINE);
+$mpdf->Output('Planos de Anuncio - Imóvel Barato.pdf', \Mpdf\Output\Destination::INLINE);
 exit;

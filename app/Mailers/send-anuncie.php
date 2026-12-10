@@ -123,7 +123,7 @@ if ( $_POST )
 
 
 
-	$emilReplyTo = 'anuncie@diretonaplanta.com.br';
+	$emilReplyTo = 'anuncie@imovelbarato.com';
 
 	# SEND TO CLIENTE
 
@@ -144,7 +144,7 @@ if ( $_POST )
 	$msgCliente .= '</ul>';
 	$msgCliente .= '<p>Por favor me diga <strong>qual o melhor horário para te retornar</strong>.</p>';
 	$msgCliente .= '<p>Abraços e boas vendas!</p>';
-	$msgCliente .= '<p>anuncie@diretonaplanta.com.br</p>';
+	$msgCliente .= '<p>anuncie@imovelbarato.com</p>';
 
 	SendMailCliente($contatoEmail, $assunto, $msgCliente, false, $emilReplyTo);
 	
