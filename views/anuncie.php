@@ -43,8 +43,8 @@ get_header();
                 <div class="column is-3-widescreen is-3-desktop is-6-tablet is-12-mobile">
                     <div class="box-anuncie pd30 bg-gradient radius-md">
                         <?=getImg('icons/processo.svg'); ?>
-                        <p class="mt20 fs-18 has-text-weight-bold">Publico qualificado</p>
-                        <p class="mt15">Compradores com interesse real em imóveis na planta, pesquisando e comparando opções na região.</p>
+                        <p class="mt20 fs-18 has-text-weight-bold">Público qualificado</p>
+                        <p class="mt15">Compradores procurando imóveis de até R$ 1 milhão no litoral e no Vale do Itajaí, que pesquisam e comparam opções na região.</p>
                     </div>
                 </div>
 
@@ -52,23 +52,23 @@ get_header();
                     <div class="box-anuncie pd30 bg-gradient radius-md">
                         <?=getImg('icons/direto.svg'); ?>
                         <p class="mt20 fs-18 has-text-weight-bold">Canal de visibilidade</p>
-                        <p class="mt15">Amplie sua presença digital e fortaleça sua estratégia comercial junto ao mercado.</p>
+                        <p class="mt15">Seus imóveis aparecem para quem busca por cidade, bairro, preço e tipo: na planta, prontos, casas, terrenos e Minha Casa Minha Vida.</p>
                     </div>
                 </div>
 
                 <div class="column is-3-widescreen is-3-desktop is-6-tablet is-12-mobile">
                     <div class="box-anuncie pd30 bg-gradient radius-md">
                         <?=getImg('icons/inf-completas.svg'); ?>
-                        <p class="mt20 fs-18 has-text-weight-bold">Apresentação profissional dos empreendimentos</p>
-                        <p class="mt15">Informações completas, organizadas e pensadas para facilitar a decisão do cliente.</p>
+                        <p class="mt20 fs-18 has-text-weight-bold">Apresentação profissional dos imóveis</p>
+                        <p class="mt15">Fotos, plantas e informações organizadas para o cliente decidir com mais segurança.</p>
                     </div>
                 </div>
 
                 <div class="column is-3-widescreen is-3-desktop is-6-tablet is-12-mobile">
                     <div class="box-anuncie pd30 bg-gradient radius-md">
                         <?=getImg('icons/leads.svg'); ?>
-                        <p class="mt20 fs-18 has-text-weight-bold">Potencial de geração de leads</p>
-                        <p class="mt15">Aumente suas oportunidades com um público já interessado e em fase de decisão.</p>
+                        <p class="mt20 fs-18 has-text-weight-bold">Geração de contatos</p>
+                        <p class="mt15">Receba contatos de compradores já interessados e em fase de decisão.</p>
                     </div>
                 </div>
             </div>
@@ -83,10 +83,10 @@ get_header();
 
         <div aria-label="Planos de Anúncio">
 
-            <h2 class="mt50">Escolha o plano ideal para a sua empresa.</h2>
+            <h2 class="mt50">Escolha o plano ideal para anunciar.</h2>
 
-            <p>Encontre o nível de visibilidade ideal para seus empreendimentos e amplie suas oportunidades no portal.<br>
-            Se precisar de uma estratégia personalizada, fale com nosso time.</p>
+            <p>Encontre o nível de visibilidade certo para seus imóveis e amplie suas oportunidades no portal.<br>
+            Se precisar de algo personalizado, fale com nosso time.</p>
 
 
             <div class="columns mt110 mt30-mobile is-multiline is-variable is-2 list-plans">
@@ -213,8 +213,8 @@ get_header();
 
             <h2 class="mt50 mt90-mobile">Benefícios para o anunciante</h2>
 
-            <p>Anunciar no <strong>Imóvel Barato</strong> é mais do que ganhar visibilidade, é ampliar sua presença digital e gerar novas oportunidades de negócio.</p>
-            <p>Com o portal, seu anúncio se conecta a compradores com interesse real, fortalece sua estratégia comercial e acompanha os resultados de forma clara e organizada.</p>
+            <p>Anunciar no <strong>Imóvel Barato</strong> é colocar seus imóveis na frente de quem está procurando exatamente o que você tem para vender.</p>
+            <p>Seu anúncio chega a compradores com interesse real, e você acompanha os resultados de forma clara e organizada.</p>
 
 
 
@@ -226,12 +226,12 @@ get_header();
 
                     <div class="column is-4-widescreen is-5-desktop is-5-tablet is-12-mobile pl40-mobile pr40-mobile">
 
-                        <h3 class="fs-20 mb30 color-white has-text-weight-semibold">Analytics e Relatórios</h3>
+                        <h3 class="fs-20 mb30 color-white has-text-weight-semibold">Relatórios e desempenho</h3>
                         <div class="columns is-mobile is-variable is-1 mb0">
                             <div class="column is-narrow"> <?=getImg('icons/check-yellow.svg'); ?> </div>
                             <div class="column"> 
                                 <p class="has-text-weight-normal">
-                                    Acompanhe visualizações, contatos e desempenho dos seus empreendimentos em tempo real. Informações que ajudam na tomada de decisão.
+                                    Acompanhe visualizações, contatos e o desempenho dos seus anúncios em tempo real. São informações que ajudam você a decidir onde investir.
                                 </p>
                             </div>
                         </div>
@@ -240,12 +240,12 @@ get_header();
 
 
 
-                        <h3 class="fs-20 mb30 color-white has-text-weight-semibold">Otimização de investimento em marketing</h3>
+                        <h3 class="fs-20 mb30 color-white has-text-weight-semibold">Mais retorno no seu marketing</h3>
                         <div class="columns is-mobile is-variable is-1 mb0">
                             <div class="column is-narrow"> <?=getImg('icons/check-yellow.svg'); ?> </div>
                             <div class="column"> 
                                 <p class="has-text-weight-normal">
-                                    Amplie sua presença digital com um canal direto de visibilidade, complementando suas estratégias comerciais e aumentando eficiência nos investimentos.
+                                    Um canal direto para mostrar seus imóveis, que complementa suas redes sociais e indicações e faz seu investimento render mais.
                                     <br class="is-hidden-mobile">
                                     
                                 </p>
@@ -256,13 +256,12 @@ get_header();
 
 
 
-                        <h3 class="fs-20 mb30 color-white has-text-weight-semibold">Gestão Centralizada</h3>
+                        <h3 class="fs-20 mb30 color-white has-text-weight-semibold">Gestão centralizada</h3>
                         <div class="columns is-mobile is-variable is-1 mb0">
                             <div class="column is-narrow"> <?=getImg('icons/check-yellow.svg'); ?> </div>
                             <div class="column"> 
                                 <p class="has-text-weight-normal">
-                                    Atualize empreendimentos, valores e informações sempre que necessário.
-                                    Tudo em um único ambiente, de forma simples e prática.
+                                    Atualize imóveis, valores e informações sempre que precisar, em um só lugar, de forma simples e prática.
                                 </p>
                             </div>
                         </div>
@@ -284,19 +283,19 @@ get_header();
                             <div class="column is-narrow"> <?=getImg('icons/check-yellow.svg'); ?> </div>
                             <div class="column"> 
                                 <p class="has-text-weight-normal">
-                                    Receba contatos de usuários que já estão pesquisando imóveis na planta e comparando opções na região.
+                                    Receba contatos de quem já está pesquisando imóveis de até R$ 1 milhão e comparando opções na região.
                                 </p>
                             </div>
                         </div>
                         <hr class="mt5 mb30">
 
 
-                        <h3 class="fs-20 mb30 color-white has-text-weight-semibold">Maior Visibilidade</h3>
+                        <h3 class="fs-20 mb30 color-white has-text-weight-semibold">Mais visibilidade</h3>
                         <div class="columns is-mobile is-variable is-1 mb0">
                             <div class="column is-narrow"> <?=getImg('icons/check-yellow.svg'); ?> </div>
                             <div class="column"> 
                                 <p class="has-text-weight-normal">
-                                    Destaque seus empreendimentos em um portal especializado em lançamentos imobiliários no litoral de Santa Catarina.
+                                    Destaque seus imóveis em um portal especializado em imóveis de até R$ 1 milhão no litoral e no Vale do Itajaí.
                                     <br class="is-hidden-mobile">
                                     <br class="is-hidden-mobile">
                                 </p>
@@ -305,12 +304,12 @@ get_header();
                         <hr class="mt5 mb30">
 
 
-                        <h3 class="fs-20 mb30 color-white has-text-weight-semibold">Suporte Especializado</h3>
+                        <h3 class="fs-20 mb30 color-white has-text-weight-semibold">Suporte especializado</h3>
                         <div class="columns is-mobile is-variable is-1 mb0">
                             <div class="column is-narrow"> <?=getImg('icons/check-yellow.svg'); ?> </div>
                             <div class="column"> 
                                 <p class="has-text-weight-normal">
-                                    Conte com uma equipe preparada para orientar sua empresa e ajudar a potencializar resultados dentro do portal.
+                                    Conte com uma equipe preparada para orientar você e ajudar a melhorar seus resultados no portal.
                                 </p>
                             </div>
                         </div>
