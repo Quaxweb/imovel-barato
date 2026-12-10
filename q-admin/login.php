@@ -84,6 +84,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 		<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
 
 		<style type="text/css">
+			:root{ --primary-color: #96be3d; }
+			.btn-login{ background: var(--primary-color) !important; border-color: var(--primary-color) !important; }
 			body{
 				background: #161d31;
 				padding-top: 0;
